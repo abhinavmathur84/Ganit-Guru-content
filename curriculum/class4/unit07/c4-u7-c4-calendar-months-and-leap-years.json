@@ -31,7 +31,7 @@
       "id": "c4-u7-c4-calendar-months-and-leap-years-p2",
       "level": "warmup",
       "type": "number",
-      "prompt": "Which month has 28 days in a normal year?",
+      "prompt": "Which month has only 28 days in a normal year, fewer than every other month?",
       "answer": "February",
       "explanation": "February is the shortest month."
     },
@@ -63,7 +63,7 @@
       "id": "c4-u7-c4-calendar-months-and-leap-years-p6",
       "level": "core",
       "type": "word",
-      "prompt": "Kavya's birthday is on 25 June. Her cousin's birthday is on 10 July. How many days are there between the two birthdays?",
+      "prompt": "Kavya's birthday is on 25 June. Her cousin's birthday is on 10 July. How many days later is 10 July than 25 June?",
       "answer": "15",
       "explanation": "25 June to 30 June is 5 days. Then 10 more days reach 10 July. 5 + 10 = 15."
     },

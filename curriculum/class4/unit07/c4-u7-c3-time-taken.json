@@ -57,7 +57,7 @@
       "type": "number",
       "prompt": "A bus leaves at 9:45 and arrives at 11:15. How long is the journey?",
       "answer": "1 hour 30 minutes",
-      "explanation": "9:45 to 10:00 is 15 minutes. 10:00 to 11:00 is 1 hour. 11:00 to 11:15 is 15 minutes. 15 + 15 = 30 minutes."
+      "explanation": "9:45 to 10:00 is 15 minutes. 10:00 to 11:00 is 1 hour. 11:00 to 11:15 is 15 minutes. 15 minutes + 1 hour + 15 minutes = 1 hour 30 minutes."
     },
     {
       "id": "c4-u7-c3-time-taken-p6",
