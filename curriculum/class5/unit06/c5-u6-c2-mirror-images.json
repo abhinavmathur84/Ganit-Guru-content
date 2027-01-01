@@ -1,0 +1,143 @@
+{
+  "id": "c5-u6-c2-mirror-images",
+  "class": 5,
+  "unit": 6,
+  "unitTitle": "Symmetry and Area",
+  "ncertReference": "Symmetrical Designs (reference name only)",
+  "order": 2,
+  "title": "Mirror images and completing a pattern",
+  "explanation": "A mirror line works like a fold. Each point has a mirror image on the other side of the line. The point and its image are the same distance from the line, and they are at the same height. To finish a symmetric pattern, copy each square to the other side at the same distance from the mirror line.",
+  "altExplanation": "Think of the mirror line as a river. If a tree stands 3 steps from the river on one bank, its reflection appears 3 steps from the river on the other bank. It never moves up or down. It only jumps across.",
+  "example": "A dot is 2 squares left of a vertical mirror line. Its image is 2 squares right of the line, in the same row.",
+  "visual": {
+    "concrete": "Put a small mirror upright on a line drawn on paper and place a counter 2 squares away. See the reflection the same distance behind the mirror.",
+    "pictorial": "On squared paper draw a vertical line. Colour 3 squares on the left and colour the matching squares on the right.",
+    "abstract": "Distance to the line on the left = distance to the line on the right. Distance between a dot and its image = 2 times its distance from the line."
+  },
+  "why": {
+    "prompt": "A dot is 3 squares from a mirror line. Why is the dot 6 squares away from its own image?",
+    "answer": "The dot is 3 squares from the line and the image is 3 squares on the other side. Together that is 3 + 3 = 6 squares."
+  },
+  "problems": [
+    {
+      "id": "c5-u6-c2-mirror-images-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A dot is 3 squares to the left of a mirror line. How many squares to the right of the line is its image?",
+      "answer": "3",
+      "explanation": "The image is the same distance from the line on the other side."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A dot is 5 squares from a mirror line. How far is the dot from its image?",
+      "answer": "10",
+      "explanation": "5 + 5 = 10 squares."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "The left half of a symmetric pattern has 4 coloured squares and none are on the mirror line. How many squares are coloured in the whole pattern?",
+      "answer": "8",
+      "explanation": "The right half matches: 4 + 4 = 8."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A dot is 2 squares left of a mirror line. How many squares apart are the dot and its image?",
+      "answer": "4",
+      "explanation": "2 + 2 = 4."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A dot and its mirror image are 14 squares apart. How far is the dot from the mirror line?",
+      "answer": "7",
+      "explanation": "Half of 14 is 7."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Kabir colours 9 squares to the left of the mirror line and 3 squares exactly on the line. The pattern is symmetric. How many squares are coloured in all?",
+      "answer": "21",
+      "explanation": "The 9 squares are copied to the right side, so 9 + 9 = 18. Add the 3 on the line: 18 + 3 = 21."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A dot is 3 squares left of a vertical mirror line and 2 squares above the bottom row. Where is its image?",
+      "answer": "3 squares right of the line and 2 squares above the bottom row",
+      "explanation": "A vertical mirror only swaps left and right. The height stays the same."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "The left half of a pattern has 6 coloured squares in row 1, 4 in row 2 and 2 in row 3. None are on the mirror line. How many coloured squares does the whole pattern have?",
+      "answer": "24",
+      "explanation": "The left half has 6 + 4 + 2 = 12. The whole has 12 + 12 = 24."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tia says the mirror image of a dot that is 3 squares left of the line is also 3 squares left of the line, just upside down. Spot the mistake.",
+      "answer": "The image is on the other side of the line, 3 squares to the right, and it is not upside down.",
+      "explanation": "A mirror line swaps the two sides at the same distance. A vertical mirror does not change the height."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A dot is 4 squares left of a vertical mirror line. How far is the dot from its mirror image?",
+      "options": [
+        "2 squares",
+        "4 squares",
+        "6 squares",
+        "8 squares",
+        "10 squares"
+      ],
+      "points": 3,
+      "answer": "8 squares",
+      "explanation": "The image is 4 squares right of the line, so 4 + 4 = 8."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Dot A is 2 squares left of a vertical mirror line and dot B is 5 squares right of it. How far apart are the mirror images of A and B?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "10",
+        "14"
+      ],
+      "points": 4,
+      "answer": "7",
+      "explanation": "A's image is 2 right of the line and B's image is 5 left of it. They are on opposite sides, so 2 + 5 = 7."
+    },
+    {
+      "id": "c5-u6-c2-mirror-images-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A dot is 3 squares left of a vertical mirror line. The mirror line is then moved 2 squares to the left. By how many squares does the dot's image move?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "6"
+      ],
+      "points": 5,
+      "answer": "4",
+      "explanation": "Put the old line at 0. The dot is at -3 and its image at +3. The new line is at -2, the dot is 1 square left of it, so the image is at -1. The image moved from +3 to -1, which is 4 squares."
+    }
+  ]
+}

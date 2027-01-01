@@ -1,0 +1,143 @@
+{
+  "id": "c5-u7-c1-multiples",
+  "class": 5,
+  "unit": 7,
+  "unitTitle": "Number Patterns",
+  "ncertReference": "Animal Jumps (reference name only)",
+  "order": 1,
+  "title": "Multiples",
+  "explanation": "The multiples of a number are what you get when you skip count by that number. The multiples of 4 are 4, 8, 12, 16 and so on. A multiple of 4 is a number that is in the 4 times table. Every number has endless multiples. A number that is a multiple of two numbers at once is called a common multiple.",
+  "altExplanation": "Picture a frog that starts at 0 and jumps 4 steps every time. It lands on 4, 8, 12, 16 and so on. Every place where it lands is a multiple of 4. A place it skips over is not a multiple of 4.",
+  "example": "Multiples of 6: 6, 12, 18, 24, 30. Is 30 a multiple of 6? Yes, because 6 x 5 = 30. Is 27 a multiple of 6? No, because the 6 times table goes 24, 30 and skips 27.",
+  "visual": {
+    "concrete": "Place counters on a number line and jump 3 at a time, marking every landing spot.",
+    "pictorial": "Draw a number line from 0 to 30 and circle 3, 6, 9, 12 and so on.",
+    "abstract": "Multiples of n: n x 1, n x 2, n x 3, and so on."
+  },
+  "why": {
+    "prompt": "Why is 0 never counted as the first multiple of a number when we list the multiples of 5?",
+    "answer": "We start the list at the first jump, 5 x 1 = 5. The frog starts standing at 0 and has not jumped yet, so the list begins at 5."
+  },
+  "problems": [
+    {
+      "id": "c5-u7-c1-multiples-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write the first 5 multiples of 4.",
+      "answer": "4, 8, 12, 16, 20",
+      "explanation": "Skip count by 4."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Is 35 a multiple of 5?",
+      "answer": "Yes",
+      "explanation": "5 x 7 = 35."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is the 7th multiple of 3?",
+      "answer": "21",
+      "explanation": "3 x 7 = 21."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is the smallest multiple of 6 that is greater than 40?",
+      "answer": "42",
+      "explanation": "The multiples of 6 go 36, 42. 42 is the first above 40."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many multiples of 9 are there from 1 to 50?",
+      "answer": "5",
+      "explanation": "9, 18, 27, 36 and 45. The next one, 54, is above 50."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A bus leaves every 15 minutes. The first bus is at 8:00. How many buses leave from 8:00 to 9:00, counting both 8:00 and 9:00?",
+      "answer": "5",
+      "explanation": "8:00, 8:15, 8:30, 8:45 and 9:00."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Find the number between 1 and 20 that is a multiple of both 4 and 6.",
+      "answer": "12",
+      "explanation": "Multiples of 4: 4, 8, 12, 16. Multiples of 6: 6, 12, 18. Only 12 is in both."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "How many numbers from 1 to 50 are multiples of both 3 and 5?",
+      "answer": "3",
+      "explanation": "They are the multiples of 15: 15, 30 and 45."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sam says 27 is a multiple of 6 because 6 x 4 = 24 and that is close. Spot the mistake.",
+      "answer": "Close is not enough. The multiples of 6 are 24, 30, so 27 is not one of them. 27 divided by 6 leaves 3 over.",
+      "explanation": "A multiple must be exactly in the times table."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these is NOT a multiple of 7?",
+      "options": [
+        "14",
+        "21",
+        "42",
+        "48",
+        "63"
+      ],
+      "points": 3,
+      "answer": "48",
+      "explanation": "7 x 6 = 42 and 7 x 7 = 49, so 48 is skipped."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is the smallest number that is a multiple of both 8 and 12?",
+      "options": [
+        "4",
+        "20",
+        "24",
+        "48",
+        "96"
+      ],
+      "points": 4,
+      "answer": "24",
+      "explanation": "Multiples of 8: 8, 16, 24. Multiples of 12: 12, 24. The first match is 24."
+    },
+    {
+      "id": "c5-u7-c1-multiples-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many multiples of 7 are there between 100 and 200?",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "points": 5,
+      "answer": "14",
+      "explanation": "The first is 7 x 15 = 105 and the last is 7 x 28 = 196. From 15 to 28 there are 14 multiples."
+    }
+  ]
+}

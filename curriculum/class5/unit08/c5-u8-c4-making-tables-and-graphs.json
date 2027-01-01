@@ -1,0 +1,143 @@
+{
+  "id": "c5-u8-c4-making-tables-and-graphs",
+  "class": 5,
+  "unit": 8,
+  "unitTitle": "Maps and Data",
+  "ncertReference": "Data Through Pictures (reference name only)",
+  "order": 4,
+  "title": "Making tables and bar graphs",
+  "explanation": "To make a graph, first ask a question and collect answers. Count the answers with tally marks, where each group of five is four lines with one line across them. Write the counts in a table. Choose a scale that fits, such as one square for 2 or 5 children. Then draw one bar for each choice and give the graph a title.",
+  "altExplanation": "A survey is like sorting a bag of mixed beads. Put one tally mark for every bead of a colour, then count up each pile. Then turn each pile into a tower of squares so everyone can compare at a glance.",
+  "example": "A class votes for a favourite colour: red 7, blue 10, green 4, yellow 9. With one square for 1 child, the blue bar is 10 squares tall. With one square for 2 children, the blue bar is 5 squares tall.",
+  "visual": {
+    "concrete": "Ask 10 friends for their favourite fruit and make a pile of counters for each answer.",
+    "pictorial": "Make tally marks, then make a table of the counts.",
+    "abstract": "Count / scale = number of squares in the bar."
+  },
+  "why": {
+    "prompt": "Why would one square for 1 child be a poor scale for a class of 400 children?",
+    "answer": "The bars would be hundreds of squares tall and would not fit on a page. A bigger scale such as 1 square for 20 children keeps the bars short enough to compare."
+  },
+  "problems": [
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A tally shows 1 group of five and 1 extra line. What number is it?",
+      "answer": "6",
+      "explanation": "5 + 1 = 6."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A tally shows 3 groups of five and 2 extra lines. What number is it?",
+      "answer": "17",
+      "explanation": "15 + 2 = 17."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "On a bar graph, 1 square stands for 2 cats. A bar is 5 squares tall. How many cats is that?",
+      "answer": "10",
+      "explanation": "5 x 2 = 10."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A bar graph uses 1 square for 6 children. How many squares tall is the bar for 18 children?",
+      "answer": "3",
+      "explanation": "18 divided by 6 is 3."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A bar graph uses 1 square for 10 people. How many squares tall is the bar for 80 people?",
+      "answer": "8",
+      "explanation": "80 divided by 10 is 8."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "In a survey the tally is: red 7, blue 10, green 4 and yellow 9. How many children took the survey?",
+      "answer": "30",
+      "explanation": "7 + 10 + 4 + 9 = 30."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "In a survey the tally is: red 7, blue 10, green 4 and yellow 9. How many more children chose blue than green?",
+      "answer": "6",
+      "explanation": "10 - 4 = 6."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A graph has bars for 15, 30 and 45 with 1 square for 5. How many squares are used altogether?",
+      "answer": "18",
+      "explanation": "3 + 6 + 9 = 18."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Asha draws the bar for 12 children with 1 square for 3 children, but she colours 12 squares. Spot the mistake.",
+      "answer": "Each square stands for 3 children, so the bar needs 12 divided by 3 = 4 squares.",
+      "explanation": "The number of squares is the amount divided by the scale."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A tally chart shows 4 groups of five and 3 extra lines. What number does it show?",
+      "options": [
+        "20",
+        "23",
+        "24",
+        "27",
+        "43"
+      ],
+      "points": 3,
+      "answer": "23",
+      "explanation": "4 x 5 = 20 and 20 + 3 = 23."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A bar graph uses 1 square for 4 children. The bars are 3, 5 and 2 squares tall. How many children are shown altogether?",
+      "options": [
+        "10",
+        "20",
+        "30",
+        "40",
+        "44"
+      ],
+      "points": 4,
+      "answer": "40",
+      "explanation": "3 + 5 + 2 = 10 squares. 10 x 4 = 40."
+    },
+    {
+      "id": "c5-u8-c4-making-tables-and-graphs-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "On a bar graph 1 square stands for 5 children. Mira's bar is 3 squares taller than Jay's bar. Together they have 35 children. How many children does Jay have?",
+      "options": [
+        "5",
+        "10",
+        "15",
+        "20",
+        "25"
+      ],
+      "points": 5,
+      "answer": "10",
+      "explanation": "Mira has 3 x 5 = 15 more than Jay. If Jay has J, then J + (J + 15) = 35, so 2J = 20 and J = 10. Mira has 25."
+    }
+  ]
+}

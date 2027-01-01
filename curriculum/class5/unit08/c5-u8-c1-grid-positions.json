@@ -1,0 +1,143 @@
+{
+  "id": "c5-u8-c1-grid-positions",
+  "class": 5,
+  "unit": 8,
+  "unitTitle": "Maps and Data",
+  "ncertReference": "Maps and Locations (reference name only)",
+  "order": 1,
+  "title": "Finding places on a grid map",
+  "explanation": "A grid map splits a place into squares. Columns have letters and go across. Rows have numbers and go up from the bottom. The name of a square is its column letter and then its row number, like C3. Two squares in the same column have the same letter. Two squares in the same row have the same number.",
+  "altExplanation": "Think of a seat in a cinema. You need the seat letter and the row number to find it. A grid map name works the same way. First go along to the letter, then go up to the number.",
+  "example": "On a grid, the school is at C3. Find column C, then go up to row 3. The square where they meet is the school.",
+  "visual": {
+    "concrete": "Draw a grid on the floor with chalk, label it A to E across and 1 to 5 up, and stand on C3.",
+    "pictorial": "Draw a 5 by 5 grid on paper and put a star on C3.",
+    "abstract": "Name = column letter + row number, for example C3."
+  },
+  "why": {
+    "prompt": "Why do we need two things, a letter and a number, to name a square?",
+    "answer": "One thing only tells you a whole column or a whole row. Where the column and the row cross there is just one square."
+  },
+  "problems": [
+    {
+      "id": "c5-u8-c1-grid-positions-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A square is in column C and row 2. What is its name?",
+      "answer": "C2",
+      "explanation": "Column letter first, then row number."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "The bus stop is at B3. Is B the column or the row?",
+      "answer": "The column",
+      "explanation": "Letters name the columns and numbers name the rows."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "The library is at E2 and the post office is at E5. How many squares apart are they?",
+      "answer": "3",
+      "explanation": "They are in the same column. Row 2 to row 5 is 3 squares."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many squares do you walk from A1 to D1 along the bottom row?",
+      "answer": "3",
+      "explanation": "A to B, B to C and C to D are 3 moves."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "You start at B2, go 2 squares right and then 3 squares up. Which square are you on?",
+      "answer": "D5",
+      "explanation": "Right 2 moves B to D. Up 3 moves row 2 to row 5."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "The treasure is at D4. Raj starts at A1, walks right until he is in column D and then walks up until he is in row 4. How many squares does he walk altogether?",
+      "answer": "6",
+      "explanation": "3 squares right and 3 squares up: 3 + 3 = 6."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "The house is at E3 and the school is at C5. Anu walks only along the grid, going sideways or up and down, with no diagonal steps. What is the smallest number of squares she walks?",
+      "answer": "4",
+      "explanation": "2 squares left and 2 squares up: 2 + 2 = 4."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A grid has columns A to E and rows 1 to 4. How many squares does it have?",
+      "answer": "20",
+      "explanation": "5 columns x 4 rows = 20."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Nikhil says B3 and C3 are in the same column because both have a 3. Spot the mistake.",
+      "answer": "The 3 is the row number. B3 and C3 are in the same row but different columns.",
+      "explanation": "Letters show the column, numbers show the row."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A is at B2. Move 1 square right and 2 squares up. Where are you?",
+      "options": [
+        "C3",
+        "C4",
+        "B4",
+        "D4",
+        "C2"
+      ],
+      "points": 3,
+      "answer": "C4",
+      "explanation": "Right moves B to C. Up 2 moves 2 to 4."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Three corners of a rectangle are at A1, A3 and C1. What is the fourth corner?",
+      "options": [
+        "A4",
+        "B3",
+        "C2",
+        "C3",
+        "D3"
+      ],
+      "points": 4,
+      "answer": "C3",
+      "explanation": "The fourth corner is in column C (like C1) and row 3 (like A3)."
+    },
+    {
+      "id": "c5-u8-c1-grid-positions-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A robot starts at A1 and can only move one square right or one square up each step. How many different routes take it to C3?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "points": 5,
+      "answer": "6",
+      "explanation": "It needs 2 steps right (R) and 2 steps up (U). The routes are RRUU, RURU, RUUR, URRU, URUR, UURR. That is 6."
+    }
+  ]
+}

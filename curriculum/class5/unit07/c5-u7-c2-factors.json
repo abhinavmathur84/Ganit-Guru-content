@@ -1,0 +1,143 @@
+{
+  "id": "c5-u7-c2-factors",
+  "class": 5,
+  "unit": 7,
+  "unitTitle": "Number Patterns",
+  "ncertReference": "Animal Jumps (reference name only)",
+  "order": 2,
+  "title": "Factors",
+  "explanation": "A factor of a number divides it exactly, with nothing left over. The factors of 12 are 1, 2, 3, 4, 6 and 12. Factors come in pairs that multiply to give the number: 1 x 12, 2 x 6 and 3 x 4. Every number has 1 and itself as factors.",
+  "altExplanation": "Think of putting 12 sweets into equal rows. You can make 1 row of 12, 2 rows of 6, 3 rows of 4, 4 rows of 3, 6 rows of 2 or 12 rows of 1. The numbers of rows and the numbers in each row are the factors.",
+  "example": "Factors of 18: 1 x 18, 2 x 9 and 3 x 6. So the factors are 1, 2, 3, 6, 9 and 18.",
+  "visual": {
+    "concrete": "Arrange 12 counters in equal rows in every way you can.",
+    "pictorial": "Draw each rectangle of dots that holds exactly 12 dots.",
+    "abstract": "List the factor pairs: 1 x 12, 2 x 6, 3 x 4."
+  },
+  "why": {
+    "prompt": "Why do factors of a number always come in pairs?",
+    "answer": "If 3 x 4 = 12, then 3 and 4 are both factors. Each factor has a partner that it multiplies with to make the number."
+  },
+  "problems": [
+    {
+      "id": "c5-u7-c2-factors-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "List all the factors of 12.",
+      "answer": "1, 2, 3, 4, 6, 12",
+      "explanation": "1 x 12, 2 x 6 and 3 x 4."
+    },
+    {
+      "id": "c5-u7-c2-factors-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Is 4 a factor of 20?",
+      "answer": "Yes",
+      "explanation": "4 x 5 = 20."
+    },
+    {
+      "id": "c5-u7-c2-factors-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "List all the factors of 10.",
+      "answer": "1, 2, 5, 10",
+      "explanation": "1 x 10 and 2 x 5."
+    },
+    {
+      "id": "c5-u7-c2-factors-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many factors does 18 have?",
+      "answer": "6",
+      "explanation": "1, 2, 3, 6, 9 and 18."
+    },
+    {
+      "id": "c5-u7-c2-factors-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write all the factor pairs of 24.",
+      "answer": "1 x 24, 2 x 12, 3 x 8, 4 x 6",
+      "explanation": "Try 1, 2, 3, 4 and find each partner. 5 does not divide 24."
+    },
+    {
+      "id": "c5-u7-c2-factors-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "20 children line up in equal rows. How many different numbers of rows can they make, counting 1 row and 20 rows?",
+      "answer": "6",
+      "explanation": "The number of rows must be a factor of 20: 1, 2, 4, 5, 10 and 20."
+    },
+    {
+      "id": "c5-u7-c2-factors-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "What is the biggest number that is a factor of both 12 and 18?",
+      "answer": "6",
+      "explanation": "Factors of 12: 1, 2, 3, 4, 6, 12. Factors of 18: 1, 2, 3, 6, 9, 18. Common: 1, 2, 3, 6."
+    },
+    {
+      "id": "c5-u7-c2-factors-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Which of 16, 18, 20 and 24 has the most factors?",
+      "answer": "24",
+      "explanation": "16 has 5, 18 has 6, 20 has 6 and 24 has 8 (1, 2, 3, 4, 6, 8, 12, 24)."
+    },
+    {
+      "id": "c5-u7-c2-factors-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Leela says the factors of 15 are 1, 3 and 5 only. Spot the mistake.",
+      "answer": "She forgot 15 itself. Every number is a factor of itself. The factors of 15 are 1, 3, 5 and 15.",
+      "explanation": "1 x 15 = 15, so 15 is in the list."
+    },
+    {
+      "id": "c5-u7-c2-factors-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number is a factor of both 16 and 24?",
+      "options": [
+        "3",
+        "5",
+        "8",
+        "12",
+        "32"
+      ],
+      "points": 3,
+      "answer": "8",
+      "explanation": "16 = 8 x 2 and 24 = 8 x 3."
+    },
+    {
+      "id": "c5-u7-c2-factors-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these numbers has exactly 3 factors?",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "points": 4,
+      "answer": "9",
+      "explanation": "9 has 1, 3 and 9. The others have 4, 4, 4 and 6 factors."
+    },
+    {
+      "id": "c5-u7-c2-factors-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is the smallest number that has exactly 6 factors?",
+      "options": [
+        "8",
+        "10",
+        "12",
+        "16",
+        "18"
+      ],
+      "points": 5,
+      "answer": "12",
+      "explanation": "12 has 1, 2, 3, 4, 6, 12. Smaller numbers 8 and 10 have 4 factors each, and all numbers below 12 have fewer than 6."
+    }
+  ]
+}

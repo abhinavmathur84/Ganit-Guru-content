@@ -1,0 +1,143 @@
+{
+  "id": "c5-u6-c3-area-counting-squares",
+  "class": 5,
+  "unit": 6,
+  "unitTitle": "Symmetry and Area",
+  "ncertReference": "Grandmother's Quilt (reference name only)",
+  "order": 3,
+  "title": "Area by counting squares",
+  "explanation": "Area tells how much flat space a shape covers. To find it, count the square units that fit inside. Two half squares make one whole square. Different shapes can have the same area. Area is written in square units, for example 12 square units.",
+  "altExplanation": "Think of covering a table with square stickers that do not overlap and leave no gaps. The number of stickers you need is the area. A bigger number of stickers means a bigger area.",
+  "example": "A shape covers 5 whole squares and 2 half squares. The 2 halves make 1 more whole square, so the area is 5 + 1 = 6 square units.",
+  "visual": {
+    "concrete": "Cover a small book with sticky notes of the same size and count the notes.",
+    "pictorial": "Draw a shape on squared paper. Mark each square you count with a dot so you do not count it twice.",
+    "abstract": "Area = number of squares. Example: 3 rows of 4 squares is 12 square units."
+  },
+  "why": {
+    "prompt": "A long thin strip 8 squares by 1 square and a square block 3 squares by 3 squares are on a table. Why is the block bigger even though the strip is longer?",
+    "answer": "Area counts all the squares covered. The strip covers 8 squares and the block covers 9 squares, so the block covers more."
+  },
+  "problems": [
+    {
+      "id": "c5-u6-c3-area-counting-squares-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A rectangle is 3 squares wide and 2 squares tall. How many squares does it cover?",
+      "answer": "6",
+      "explanation": "2 rows of 3: 3 + 3 = 6 square units."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A shape covers 7 whole squares. What is its area?",
+      "answer": "7 square units",
+      "explanation": "The area is the number of squares."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Shape A covers 8 squares and shape B covers 5 squares. How many more squares does A cover?",
+      "answer": "3",
+      "explanation": "8 - 5 = 3."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A shape is a block of 4 squares by 2 squares with 2 extra squares stuck on top. What is its area?",
+      "answer": "10",
+      "explanation": "4 x 2 = 8, and 8 + 2 = 10 square units."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A shape has 6 whole squares and 4 half squares. What is its area?",
+      "answer": "8 square units",
+      "explanation": "4 half squares make 2 whole squares. 6 + 2 = 8."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Rohan covers a mat with square tiles in 5 rows of 4 tiles. How many tiles does he use?",
+      "answer": "20",
+      "explanation": "5 rows of 4: 4 + 4 + 4 + 4 + 4 = 20."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A shape has 10 whole squares and 6 half squares. What is its area?",
+      "answer": "13 square units",
+      "explanation": "6 halves make 3 squares. 10 + 3 = 13."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Shape A is a rectangle 6 squares by 2 squares. Shape B is a rectangle 3 squares by 4 squares. Which one has the larger area?",
+      "answer": "Neither. Both have an area of 12 square units",
+      "explanation": "6 x 2 = 12 and 3 x 4 = 12."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Priya says a strip 8 squares long and 1 square wide has a bigger area than a 3 by 3 square because it is longer. Spot the mistake.",
+      "answer": "The strip has area 8 and the 3 by 3 square has area 9, so the square is bigger. Area depends on the number of squares, not on the length alone.",
+      "explanation": "8 x 1 = 8 and 3 x 3 = 9."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A shape is made of 12 squares. Then 5 squares are taken away. What is the area of the new shape?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "17"
+      ],
+      "points": 3,
+      "answer": "7",
+      "explanation": "12 - 5 = 7."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A rectangle 4 squares by 3 squares and a rectangle 5 squares by 2 squares are placed side by side without overlapping. What is the total area?",
+      "options": [
+        "12",
+        "20",
+        "22",
+        "24",
+        "30"
+      ],
+      "points": 4,
+      "answer": "22",
+      "explanation": "4 x 3 = 12 and 5 x 2 = 10. 12 + 10 = 22."
+    },
+    {
+      "id": "c5-u6-c3-area-counting-squares-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A 4 by 4 grid of squares is drawn. How many squares of any size can you find in it (1 by 1, 2 by 2, 3 by 3 and 4 by 4)?",
+      "options": [
+        "16",
+        "20",
+        "25",
+        "30",
+        "32"
+      ],
+      "points": 5,
+      "answer": "30",
+      "explanation": "1 by 1: 16. 2 by 2: 9. 3 by 3: 4. 4 by 4: 1. Total 16 + 9 + 4 + 1 = 30."
+    }
+  ]
+}
