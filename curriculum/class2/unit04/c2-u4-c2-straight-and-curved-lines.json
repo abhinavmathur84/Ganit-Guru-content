@@ -1,0 +1,135 @@
+{
+  "id": "c2-u4-c2-straight-and-curved-lines",
+  "class": 2,
+  "unit": 4,
+  "unitTitle": "Flat Shapes, Lines and Patterns",
+  "ncertReference": "Playing with Lines (reference name only)",
+  "order": 2,
+  "title": "Straight and curved lines",
+  "explanation": "A straight line does not bend. The edge of a ruler is straight. A curved line bends, like a rainbow. Letters are made of lines too. The letter T has only straight lines. The letter O has only a curved line. The letter S is made of a curved line.",
+  "altExplanation": "Stretch a string tight between two hands. It makes a straight line. Let it loose and it curls into a curved line. A road that goes straight ahead is like a straight line, and a road that winds around a hill is like a curved line.",
+  "example": "Nia draws a wavy line by hand and a line using a ruler. The ruler line is straight and the wavy line is curved.",
+  "visual": {
+    "concrete": "Pull a piece of string tight to make a straight line. Loosen it to make a curve.",
+    "pictorial": "Draw one straight line with a ruler and one curved line by hand.",
+    "abstract": "straight: no bend. curved: bends."
+  },
+  "why": {
+    "prompt": "Why does a ruler help us draw a straight line?",
+    "answer": "The edge of a ruler is straight and does not bend. If we draw along it, the line does not bend either."
+  },
+  "problems": [
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p1",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Is the edge of a ruler straight or curved?",
+      "answer": "straight",
+      "explanation": "A ruler edge does not bend."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p2",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Is a rainbow made of a straight line or a curved line?",
+      "answer": "curved",
+      "explanation": "A rainbow bends."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p3",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Is the letter S made of straight lines or a curved line?",
+      "answer": "a curved line",
+      "explanation": "S bends like a snake."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p4",
+      "level": "core",
+      "type": "word",
+      "prompt": "Which letter has only straight lines: O, T or S?",
+      "answer": "T",
+      "explanation": "T is made of 2 straight lines."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many straight lines does the letter A have?",
+      "answer": "3",
+      "explanation": "Two slanting lines and one line across the middle."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Nia draws a wavy line by hand and a line with a ruler. Which line is straight?",
+      "answer": "the line drawn with the ruler",
+      "explanation": "The ruler keeps the line from bending."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Leo says the letter C is made of a straight line. Spot the mistake.",
+      "answer": "C is a curved line. It bends and has no straight part",
+      "explanation": "The letter C bends all the way, so it is a curved line."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "The letter D is made of some straight and some curved lines. How many straight lines and how many curved lines does it have?",
+      "answer": "1 straight line and 1 curved line",
+      "explanation": "D has one straight line on the left and one curved line on the right."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which letter is made only of curved lines?",
+      "options": [
+        "E",
+        "L",
+        "O",
+        "T",
+        "H"
+      ],
+      "points": 3,
+      "answer": "O",
+      "explanation": "O is round with no straight part."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many straight lines are in the letter E?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "points": 4,
+      "answer": "4",
+      "explanation": "E has one tall straight line and three short straight lines. 1 + 3 = 4."
+    },
+    {
+      "id": "c2-u4-c2-straight-and-curved-lines-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which word is made only of straight lines?",
+      "options": [
+        "OX",
+        "LIT",
+        "SUN",
+        "BOX",
+        "CAT"
+      ],
+      "points": 5,
+      "answer": "LIT",
+      "explanation": "L, I and T have only straight lines. The others have a letter with a curve: O, S, U, B, C."
+    }
+  ]
+}

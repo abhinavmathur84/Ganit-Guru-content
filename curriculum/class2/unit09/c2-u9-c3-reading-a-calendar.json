@@ -1,0 +1,135 @@
+{
+  "id": "c2-u9-c3-reading-a-calendar",
+  "class": 2,
+  "unit": 9,
+  "unitTitle": "Time",
+  "ncertReference": "Which Season is it? (reference name only)",
+  "order": 3,
+  "title": "Reading a calendar",
+  "explanation": "A calendar shows the days of a month in rows of 7, one row for each week. Each row goes Monday to Sunday or Sunday to Saturday. 1 week later is 7 days later, so the same day of the week has a date 7 more. If the 5th is a Tuesday, the 12th is a Tuesday too. Some months have 30 days, some 31, and February has 28 or 29.",
+  "altExplanation": "Look at a calendar on the wall. Put your finger on the 5th. Move your finger straight down one row. You land on the 12th, the same day of the week. Moving down one row always adds 7. Moving right one box adds 1.",
+  "example": "Rita's party is 2 weeks after the 6th. Two weeks is 14 days, so 6 + 14 = 20. The party is on the 20th.",
+  "visual": {
+    "concrete": "Use a real calendar page. Point to the 5th and move down one row each time.",
+    "pictorial": "Draw a table with 7 boxes across for the days and 4 rows. Write the dates and colour every Tuesday.",
+    "abstract": "the same day again after 7 days: 5, 12, 19, 26"
+  },
+  "why": {
+    "prompt": "Why are dates that are in the same column on a calendar the same day of the week?",
+    "answer": "Each row is one week of 7 days. So going down one row adds 7 days and brings us to the same day of the week."
+  },
+  "problems": [
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "2 weeks have how many days?",
+      "answer": "14",
+      "explanation": "7 + 7 = 14."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p2",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "The 5th of the month is a Tuesday. What day is the 6th?",
+      "answer": "Wednesday",
+      "explanation": "The day after Tuesday is Wednesday."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p3",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which month has fewer days, February or March?",
+      "answer": "February",
+      "explanation": "February has 28 or 29 days. March has 31."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p4",
+      "level": "core",
+      "type": "word",
+      "prompt": "The 1st of a month is a Monday. What day is the 3rd?",
+      "answer": "Wednesday",
+      "explanation": "Monday is the 1st, Tuesday the 2nd, Wednesday the 3rd."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Today is the 10th. What date is it 7 days later?",
+      "answer": "17th",
+      "explanation": "10 + 7 = 17."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Rita's party is 2 weeks after the 6th. On which date is the party?",
+      "answer": "the 20th",
+      "explanation": "2 weeks is 14 days. 6 + 14 = 20."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Dev says that 1 week after the 12th is the 18th. Spot the mistake.",
+      "answer": "1 week is 7 days. 12 + 7 = 19. So it is the 19th",
+      "explanation": "The 18th is 6 days later, not 7."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A month has 30 days. Today is the 22nd. How many more days are left in the month?",
+      "answer": "8",
+      "explanation": "30 - 22 = 8."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The 1st of a month is a Sunday. What day is the 15th?",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Friday"
+      ],
+      "points": 3,
+      "answer": "Sunday",
+      "explanation": "15 - 1 = 14 days later is exactly 2 weeks later, so it is a Sunday again."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Today is the 9th and it is a Thursday. What day is the 13th?",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Friday",
+        "Saturday"
+      ],
+      "points": 4,
+      "answer": "Monday",
+      "explanation": "The 10th is Friday, the 11th Saturday, the 12th Sunday and the 13th Monday."
+    },
+    {
+      "id": "c2-u9-c3-reading-a-calendar-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The 3rd of a month is a Tuesday. How many Tuesdays are there from the 1st to the 20th?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "points": 5,
+      "answer": "3",
+      "explanation": "The Tuesdays are the 3rd, the 10th and the 17th. The next is the 24th. So there are 3."
+    }
+  ]
+}

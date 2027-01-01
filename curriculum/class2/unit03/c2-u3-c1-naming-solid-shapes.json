@@ -1,0 +1,135 @@
+{
+  "id": "c2-u3-c1-naming-solid-shapes",
+  "class": 2,
+  "unit": 3,
+  "unitTitle": "Solid Shapes",
+  "ncertReference": "Shapes Around Us (reference name only)",
+  "order": 1,
+  "title": "Naming solid shapes",
+  "explanation": "Solid shapes are things you can hold. A cube has square sides, like a dice. A cuboid is like a brick or a shoe box. A sphere is round like a ball. A cylinder is like a tin can. A cone has a round flat bottom and a point at the top, like a party hat.",
+  "altExplanation": "Look around a kitchen. The round orange is a sphere. The box of tea is a cuboid. The steel glass is a cylinder. The ice-cream cone is a cone. A sugar cube is a cube. Many objects around us have one of these five shapes.",
+  "example": "Rita sees a football, a matchbox and a tin can. The football is a sphere, the matchbox is a cuboid and the tin can is a cylinder.",
+  "visual": {
+    "concrete": "Put a ball, a dice, a tin can, a shoe box and a party hat on the table. Sort them by shape.",
+    "pictorial": "Draw each object and write its shape name under it: sphere, cube, cylinder, cuboid, cone.",
+    "abstract": "cube, cuboid, sphere, cylinder, cone"
+  },
+  "why": {
+    "prompt": "Why is a shoe box a cuboid and not a cube?",
+    "answer": "A cube has all faces the same size and all are squares. A shoe box has faces of different sizes, so it is a cuboid."
+  },
+  "problems": [
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p1",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which solid shape is a ball?",
+      "answer": "sphere",
+      "explanation": "A ball is round all over. That is a sphere."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p2",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "A dice is shaped like which solid shape?",
+      "answer": "cube",
+      "explanation": "All the faces of a dice are equal squares."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p3",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "A tin of soup is shaped like which solid shape?",
+      "answer": "cylinder",
+      "explanation": "A tin has two round flat ends and a curved side."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p4",
+      "level": "core",
+      "type": "word",
+      "prompt": "Name the shape of a brick.",
+      "answer": "cuboid",
+      "explanation": "A brick has flat faces of different sizes."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Name the shape of a party hat.",
+      "answer": "cone",
+      "explanation": "A party hat has a round bottom and a point."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Rita sees a football, a matchbox and a tin can. Name the shape of each in the same order.",
+      "answer": "sphere, cuboid, cylinder",
+      "explanation": "A football is round, a matchbox is like a brick, a tin can is a cylinder."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Jo says a book is a cube because it has flat faces. Spot the mistake.",
+      "answer": "A cube has all faces the same size squares. A book has faces of different sizes, so it is a cuboid",
+      "explanation": "Flat faces alone do not make a cube. A cube needs every face to be the same square."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A box has 6 flat faces. Every face is a square of the same size. Which shape is the box?",
+      "answer": "cube",
+      "explanation": "Only a cube has 6 faces that are all the same square."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which object is shaped like a cone?",
+      "options": [
+        "a dice",
+        "an ice-cream cone",
+        "a ball",
+        "a tin can",
+        "a brick"
+      ],
+      "points": 3,
+      "answer": "an ice-cream cone",
+      "explanation": "An ice-cream cone has a point at one end and a round opening at the other."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which solid shape has no flat face?",
+      "options": [
+        "cube",
+        "cuboid",
+        "cylinder",
+        "cone",
+        "sphere"
+      ],
+      "points": 4,
+      "answer": "sphere",
+      "explanation": "A sphere is curved all over. Cylinders and cones each have at least one flat face."
+    },
+    {
+      "id": "c2-u3-c1-naming-solid-shapes-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which pair of shapes both have a curved surface and a flat face?",
+      "options": [
+        "cube and cuboid",
+        "sphere and cube",
+        "cylinder and cone",
+        "sphere and cone",
+        "cube and cylinder"
+      ],
+      "points": 5,
+      "answer": "cylinder and cone",
+      "explanation": "A cylinder and a cone both have flat faces and a curved surface. A sphere has no flat face. A cube has no curved surface."
+    }
+  ]
+}

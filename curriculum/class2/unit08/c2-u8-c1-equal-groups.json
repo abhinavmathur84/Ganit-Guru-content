@@ -1,0 +1,135 @@
+{
+  "id": "c2-u8-c1-equal-groups",
+  "class": 2,
+  "unit": 8,
+  "unitTitle": "Equal Groups and Sharing",
+  "ncertReference": "Grouping and Sharing (reference name only)",
+  "order": 1,
+  "title": "Equal groups and repeated addition",
+  "explanation": "Equal groups means every group has the same number of things. 3 plates with 4 oranges on each plate are 3 equal groups of 4. To find the total, add the same number again and again: 4 + 4 + 4 = 12. This is called repeated addition. Before you add, check that every group is the same size.",
+  "altExplanation": "Think of egg cartons. Each carton holds the same number of eggs. If 4 cartons hold 6 eggs each, you add 6 four times: 6, 12, 18, 24. The count goes up by the same step each time. Equal groups always give a regular count.",
+  "example": "Tara puts 4 flowers in each of 3 vases. 4 + 4 + 4 = 12. She has 12 flowers.",
+  "visual": {
+    "concrete": "Put 12 counters on the table. Make 3 piles with 4 in each pile.",
+    "pictorial": "Draw 3 circles and 4 dots in each circle.",
+    "abstract": "4 + 4 + 4 = 12"
+  },
+  "why": {
+    "prompt": "Why can 2 + 2 + 5 not be written as equal groups?",
+    "answer": "In equal groups every group must have the same number. 5 is not the same as 2, so the groups are not equal."
+  },
+  "problems": [
+    {
+      "id": "c2-u8-c1-equal-groups-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "3 plates have 2 apples on each plate. How many apples are there in all?",
+      "answer": "6",
+      "explanation": "2 + 2 + 2 = 6."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "2 + 2 + 2 + 2 = ?",
+      "answer": "8",
+      "explanation": "Four groups of 2 make 8."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "5 + 5 + 5 has how many groups of 5?",
+      "answer": "3",
+      "explanation": "There are three 5s."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 4 groups of 3 as repeated addition and give the total.",
+      "answer": "3 + 3 + 3 + 3 = 12",
+      "explanation": "Four 3s added together make 12."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "5 bags have 2 balls in each bag. How many balls are there?",
+      "answer": "10",
+      "explanation": "2 + 2 + 2 + 2 + 2 = 10."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Tara puts 4 flowers in each of 3 vases. How many flowers does she use?",
+      "answer": "12",
+      "explanation": "4 + 4 + 4 = 12."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Uma says 2 + 2 + 5 is 3 equal groups of 2. Spot the mistake.",
+      "answer": "The last group is 5, not 2. The groups are not equal. The total is 9",
+      "explanation": "Equal groups need the same number in each group."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A spider has 8 legs. How many legs do 2 spiders have?",
+      "answer": "16",
+      "explanation": "8 + 8 = 16."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which one shows equal groups?",
+      "options": [
+        "2 + 2 + 3",
+        "4 + 4 + 4",
+        "5 + 5 + 6",
+        "1 + 2 + 3",
+        "3 + 3 + 4"
+      ],
+      "points": 3,
+      "answer": "4 + 4 + 4",
+      "explanation": "4 + 4 + 4 has the same number three times."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A shop puts 3 pencils in each of 5 boxes. It also has 2 loose pencils. How many pencils are there in all?",
+      "options": [
+        "10",
+        "15",
+        "16",
+        "17",
+        "20"
+      ],
+      "points": 4,
+      "answer": "17",
+      "explanation": "5 boxes of 3 is 3 + 3 + 3 + 3 + 3 = 15. 15 + 2 = 17."
+    },
+    {
+      "id": "c2-u8-c1-equal-groups-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Raj has 3 bags with 4 marbles in each bag. Mia has 4 bags with 3 marbles in each bag. Who has more marbles?",
+      "options": [
+        "Raj",
+        "Mia",
+        "they have the same",
+        "Raj has 2 more",
+        "Mia has 1 more"
+      ],
+      "points": 5,
+      "answer": "they have the same",
+      "explanation": "Raj has 4 + 4 + 4 = 12 and Mia has 3 + 3 + 3 + 3 = 12. They have the same."
+    }
+  ]
+}

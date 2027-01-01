@@ -1,0 +1,135 @@
+{
+  "id": "c2-u7-c1-comparing-lengths",
+  "class": 2,
+  "unit": 7,
+  "unitTitle": "Measurement",
+  "ncertReference": "Rani's Gift (reference name only)",
+  "order": 1,
+  "title": "Comparing lengths with hand spans and clips",
+  "explanation": "We can compare how long things are. We say longer, shorter or taller. To measure, we can use a small unit such as a hand span, a pencil or a paper clip. Start at the same place, leave no gaps and do not overlap. Always use the same unit when you compare two things.",
+  "altExplanation": "Measure your desk with your hand. Count the hand spans: 5. Now a friend measures the same desk and gets 6. The desk did not change. Your friend's hand is smaller, so more hand spans fit. Small units give a bigger count. That is why a fixed unit, like a centimetre, is needed.",
+  "example": "A table is 7 hand spans long and a desk is 5 hand spans long. The table is 2 hand spans longer.",
+  "visual": {
+    "concrete": "Line up paper clips along a pencil with no gaps. Count the clips.",
+    "pictorial": "Draw a pencil and draw paper clips below it, one after another. Write the count.",
+    "abstract": "6 clips is less than 9 clips, so the shorter thing is the 6-clip one"
+  },
+  "why": {
+    "prompt": "Why must we use the same unit to compare two lengths?",
+    "answer": "A hand span and a footstep are different sizes. 5 hand spans and 5 steps are not the same length. If we use the same unit, a bigger number means longer."
+  },
+  "problems": [
+    {
+      "id": "c2-u7-c1-comparing-lengths-p1",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which is taller: a giraffe or a cat?",
+      "answer": "giraffe",
+      "explanation": "A giraffe is much taller."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p2",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which is longer: a pencil or a bus?",
+      "answer": "bus",
+      "explanation": "A bus is much longer."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p3",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "A ribbon is 6 clips long. Another ribbon is 9 clips long. Which ribbon is longer?",
+      "answer": "the 9-clip ribbon",
+      "explanation": "9 is more than 6."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A table is 7 hand spans long and a desk is 5 hand spans long. How many hand spans longer is the table?",
+      "answer": "2",
+      "explanation": "7 - 5 = 2."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Three lines are 3 clips, 8 clips and 5 clips long. Put them in order from shortest to longest.",
+      "answer": "3 clips, 5 clips, 8 clips",
+      "explanation": "3 is less than 5 and 5 is less than 8."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Mina measures with pencils. Her book is 2 pencils long and her bag is 3 pencils long. Which is shorter?",
+      "answer": "the book",
+      "explanation": "2 is less than 3."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Zed measured a rope with 10 steps. Sia measured a string with 8 hand spans. Zed says his rope is longer because 10 > 8. Spot the mistake.",
+      "answer": "They used different units. A step is longer than a hand span, so we cannot compare 10 and 8",
+      "explanation": "To compare we must measure both with the same unit."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A table is 9 hand spans long when Ravi measures it. Rani has a smaller hand. Will Rani count more or fewer hand spans?",
+      "answer": "more",
+      "explanation": "Smaller hand spans mean more of them fit along the table."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which ribbon is the longest?",
+      "options": [
+        "6 clips",
+        "9 clips",
+        "4 clips",
+        "8 clips",
+        "7 clips"
+      ],
+      "points": 3,
+      "answer": "9 clips",
+      "explanation": "9 is the biggest number, so the 9-clip ribbon is the longest."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A rope is 12 hand spans long. A stick is 7 hand spans long. How many more hand spans is the rope?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "19"
+      ],
+      "points": 4,
+      "answer": "5",
+      "explanation": "12 - 7 = 5."
+    },
+    {
+      "id": "c2-u7-c1-comparing-lengths-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The red ribbon is longer than the blue ribbon. The blue ribbon is longer than the green ribbon. Which ribbon is the shortest?",
+      "options": [
+        "red",
+        "blue",
+        "green",
+        "red and blue",
+        "cannot tell"
+      ],
+      "points": 5,
+      "answer": "green",
+      "explanation": "Red is longer than blue, and blue is longer than green. So green is the shortest."
+    }
+  ]
+}

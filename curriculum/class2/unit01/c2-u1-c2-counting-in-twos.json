@@ -1,0 +1,135 @@
+{
+  "id": "c2-u1-c2-counting-in-twos",
+  "class": 2,
+  "unit": 1,
+  "unitTitle": "Counting in Groups",
+  "ncertReference": "A Day at the Beach (reference name only)",
+  "order": 2,
+  "title": "Counting in twos",
+  "explanation": "Counting in twos means we jump 2 each time: 2, 4, 6, 8, 10 and so on. Each number is 2 more than the one before. Things that come in pairs, like shoes, eyes or wheels on a bicycle, are easy to count in twos.",
+  "altExplanation": "Think of children standing in pairs to walk to class. Each new pair adds 2 more children. After 1 pair there are 2, after 2 pairs there are 4, after 3 pairs there are 6. Say the numbers out loud as you clap: 2, 4, 6, 8.",
+  "example": "Lin has 4 pairs of socks. She counts 2, 4, 6, 8. She has 8 socks.",
+  "visual": {
+    "concrete": "Put 10 counters in a row. Touch them two at a time and say 2, 4, 6, 8, 10.",
+    "pictorial": "Draw 5 pairs of shoes. Under each pair write how many shoes so far: 2, 4, 6, 8, 10.",
+    "abstract": "2, 4, 6, 8, 10: add 2 each time"
+  },
+  "why": {
+    "prompt": "Why does counting in twos make us say 2, 4, 6 and not 1, 2, 3?",
+    "answer": "Each jump is a pair, which is 2 things. After one pair we have 2, after two pairs we have 4. We skip the single numbers in between."
+  },
+  "problems": [
+    {
+      "id": "c2-u1-c2-counting-in-twos-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Count in twos: 2, 4, 6, __",
+      "answer": "8",
+      "explanation": "6 + 2 = 8."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many shoes are in 3 pairs of shoes?",
+      "answer": "6",
+      "explanation": "2, 4, 6. Three pairs make 6 shoes."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Fill the gap: 10, 12, __, 16",
+      "answer": "14",
+      "explanation": "12 + 2 = 14."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Count in twos starting from 2. What is the 7th number you say?",
+      "answer": "14",
+      "explanation": "2, 4, 6, 8, 10, 12, 14. The 7th number is 14."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Count backwards in twos: 20, 18, 16, __, __",
+      "answer": "14, 12",
+      "explanation": "Take away 2 each time. 16 - 2 = 14 and 14 - 2 = 12."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Each bicycle has 2 wheels. How many wheels do 6 bicycles have?",
+      "answer": "12",
+      "explanation": "Count in twos six times: 2, 4, 6, 8, 10, 12."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Kabir counts in twos: 2, 4, 6, 9, 10. Spot the mistake and write the right list.",
+      "answer": "9 should be 8. The list is 2, 4, 6, 8, 10",
+      "explanation": "Every step adds 2. 6 + 2 = 8, not 9."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Mia has 16 socks. They are all in pairs. How many pairs of socks does she have?",
+      "answer": "8",
+      "explanation": "Count in twos to 16: 2, 4, 6, 8, 10, 12, 14, 16. That took 8 numbers, so there are 8 pairs."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number do you say when you count in twos starting from 2?",
+      "options": [
+        "9",
+        "11",
+        "13",
+        "14",
+        "15"
+      ],
+      "points": 3,
+      "answer": "14",
+      "explanation": "2, 4, 6, 8, 10, 12, 14. Only 14 is in the list."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Lin counts in twos and says 6. She says 3 more numbers. What is the last number she says?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "points": 4,
+      "answer": "12",
+      "explanation": "After 6 she says 8, 10, 12. The last number is 12."
+    },
+    {
+      "id": "c2-u1-c2-counting-in-twos-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Raj counts in twos from 2 and stops at 20. How many numbers does he say?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "20"
+      ],
+      "points": 5,
+      "answer": "10",
+      "explanation": "2, 4, 6, 8, 10, 12, 14, 16, 18, 20. That is 10 numbers."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "c2-u4-c1-circle-square-rectangle-triangle",
+  "class": 2,
+  "unit": 4,
+  "unitTitle": "Flat Shapes, Lines and Patterns",
+  "ncertReference": "Shadow Story (Togalu) (reference name only)",
+  "order": 1,
+  "title": "Circle, square, rectangle and triangle",
+  "explanation": "Flat shapes can be drawn on paper. A circle is round and has no corners. A triangle has 3 sides and 3 corners. A square has 4 sides that are all equal and 4 corners. A rectangle has 4 sides and 4 corners. Its opposite sides are equal. Most rectangles have two long sides and two short sides.",
+  "altExplanation": "Trace the bottom of a tin can and you get a circle. Trace the face of a dice and you get a square. Trace the face of a brick and you get a rectangle. Fold a square piece of paper corner to corner and you make a triangle. Count the straight sides and the corners to tell them apart.",
+  "example": "Kiran draws one circle, one square and one triangle. The circle has no straight sides. The square has 4 and the triangle has 3. He has drawn 7 straight sides.",
+  "visual": {
+    "concrete": "Trace the faces of solid shapes on paper. Name each shape you get.",
+    "pictorial": "Draw a circle, a triangle, a square and a rectangle. Write the number of sides and corners under each.",
+    "abstract": "circle: 0 sides. triangle: 3. square: 4 equal. rectangle: 4."
+  },
+  "why": {
+    "prompt": "Why is a square a special kind of rectangle?",
+    "answer": "A square has 4 sides and 4 corners, like a rectangle. Its opposite sides are equal, and in a square all the sides are equal too."
+  },
+  "problems": [
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many sides does a triangle have?",
+      "answer": "3",
+      "explanation": "A triangle has 3 straight sides."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p2",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which flat shape is round?",
+      "answer": "circle",
+      "explanation": "A circle is round with no corners."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many corners does a square have?",
+      "answer": "4",
+      "explanation": "A square has 4 corners."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p4",
+      "level": "core",
+      "type": "word",
+      "prompt": "Which shape has no corners: circle, square or triangle?",
+      "answer": "circle",
+      "explanation": "A circle is round and has no corners."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Which shape has 4 equal sides and 4 corners?",
+      "answer": "square",
+      "explanation": "All four sides of a square are equal."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Kiran draws a circle, a square and a triangle. How many straight sides does he draw in all?",
+      "answer": "7",
+      "explanation": "Circle 0, square 4, triangle 3. 0 + 4 + 3 = 7."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Mo says a triangle has 4 sides because he counted the bottom twice. Spot the mistake.",
+      "answer": "A triangle has 3 sides. Each side should be counted once",
+      "explanation": "Count each straight side one time. A triangle has 3 sides and 3 corners."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "I have 4 corners. Opposite sides of mine are equal but not all my sides are equal. Which shape am I?",
+      "answer": "rectangle",
+      "explanation": "A square would have all 4 sides equal. A shape with only opposite sides equal is a rectangle."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which shape has 3 corners?",
+      "options": [
+        "circle",
+        "square",
+        "triangle",
+        "rectangle",
+        "cone"
+      ],
+      "points": 3,
+      "answer": "triangle",
+      "explanation": "A triangle has 3 corners."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Anu draws 2 triangles and 1 square. How many corners do all the shapes have together?",
+      "options": [
+        "7",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "points": 4,
+      "answer": "10",
+      "explanation": "Each triangle has 3 corners, so 3 + 3 = 6. The square has 4. 6 + 4 = 10."
+    },
+    {
+      "id": "c2-u4-c1-circle-square-rectangle-triangle-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "I have as many sides as corners. I have more than 3 corners. All my sides are equal. Which shape am I?",
+      "options": [
+        "triangle",
+        "rectangle",
+        "square",
+        "circle",
+        "cube"
+      ],
+      "points": 5,
+      "answer": "square",
+      "explanation": "A square has 4 sides, 4 corners, and all sides are equal. A rectangle has unequal sides. A triangle has only 3 corners."
+    }
+  ]
+}
