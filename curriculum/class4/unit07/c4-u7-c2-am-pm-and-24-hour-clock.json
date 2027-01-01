@@ -1,0 +1,143 @@
+{
+  "id": "c4-u7-c2-am-pm-and-24-hour-clock",
+  "class": 4,
+  "unit": 7,
+  "unitTitle": "Time",
+  "ncertReference": "Ticking Clocks and Turning Calendar (reference name only)",
+  "order": 2,
+  "title": "a.m., p.m. and the 24-hour clock",
+  "explanation": "A day has 24 hours, but a clock face shows only 12, so the short hand goes around twice in a day. Times from midnight to noon are a.m. Times from noon to midnight are p.m. The 24-hour clock counts 0 to 23 instead. For an afternoon or evening time, add 12 to the hour: 3 p.m. is 15:00. Midnight is 00:00 and noon is 12:00.",
+  "example": "7 p.m. is 7 + 12 = 19, so it is 19:00 on the 24-hour clock.",
+  "altExplanation": "Imagine the day as a long line from 00:00 to 24:00. The first 12 hours are the morning, with the same numbers on both clocks. After noon, the 24-hour clock keeps counting: 13, 14, 15 and so on, while the 12-hour clock starts again at 1.",
+  "visual": {
+    "concrete": "Use a toy clock. Go around once for the morning and again for the afternoon.",
+    "pictorial": "Draw a line from 0 to 24 and mark noon at 12.",
+    "abstract": "p.m. hour + 12 = 24-hour time (for 1 to 11 p.m.)."
+  },
+  "why": {
+    "prompt": "Why do we add 12 to afternoon hours on the 24-hour clock?",
+    "answer": "A 12-hour clock goes around twice in a day. The second time around, each hour is 12 hours later in the day, so we add 12."
+  },
+  "problems": [
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Is 6:30 in the morning written a.m. or p.m.?",
+      "answer": "a.m.",
+      "explanation": "Morning times are a.m."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write 2 p.m. on the 24-hour clock.",
+      "answer": "14:00",
+      "explanation": "2 + 12 = 14."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write 09:00 using a.m. or p.m.",
+      "answer": "9 a.m.",
+      "explanation": "Times before noon are a.m."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 8:45 p.m. on the 24-hour clock.",
+      "answer": "20:45",
+      "explanation": "8 + 12 = 20, and the minutes stay the same."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 17:20 using a.m. or p.m.",
+      "answer": "5:20 p.m.",
+      "explanation": "17 - 12 = 5, and it is after noon."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Aarav eats dinner at 7:30 p.m. Write this time on the 24-hour clock.",
+      "answer": "19:30",
+      "explanation": "7 + 12 = 19."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Write 12:10 a.m., just after midnight, on the 24-hour clock.",
+      "answer": "00:10",
+      "explanation": "Midnight is 00:00, so ten minutes later is 00:10."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A train leaves at 22:15. Write its time using a.m. or p.m.",
+      "answer": "10:15 p.m.",
+      "explanation": "22 - 12 = 10."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Zoya says 1 p.m. is 1:00 on the 24-hour clock. Spot the mistake.",
+      "answer": "For afternoon times, add 12. 1 p.m. is 13:00.",
+      "explanation": "1:00 on the 24-hour clock is 1 a.m."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which time is the same as 6:15 p.m.?",
+      "options": [
+        "06:15",
+        "16:15",
+        "18:15",
+        "20:15",
+        "24:15"
+      ],
+      "points": 3,
+      "answer": "18:15",
+      "explanation": "6 + 12 = 18, so 6:15 p.m. is 18:15."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A film starts at 15:40. The next show starts 2 hours later. At what time does the next show start?",
+      "options": [
+        "3:40 p.m.",
+        "4:40 p.m.",
+        "5:40 p.m.",
+        "6:40 p.m.",
+        "7:40 p.m."
+      ],
+      "points": 4,
+      "answer": "5:40 p.m.",
+      "explanation": "15:40 plus 2 hours is 17:40. 17 - 12 = 5, so it is 5:40 p.m."
+    },
+    {
+      "id": "c4-u7-c2-am-pm-and-24-hour-clock-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these times is the latest?",
+      "options": [
+        "9:15 p.m.",
+        "21:50",
+        "10:05 p.m.",
+        "19:45",
+        "8:59 p.m."
+      ],
+      "points": 5,
+      "answer": "10:05 p.m.",
+      "explanation": "In 24-hour form: 21:15, 21:50, 22:05, 19:45 and 20:59. The latest is 22:05."
+    }
+  ]
+}

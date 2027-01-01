@@ -1,0 +1,143 @@
+{
+  "id": "c4-u7-c1-clock-minutes-past-and-to",
+  "class": 4,
+  "unit": 7,
+  "unitTitle": "Time",
+  "ncertReference": "Ticking Clocks and Turning Calendar (reference name only)",
+  "order": 1,
+  "title": "Reading the clock: minutes past and to",
+  "explanation": "The short hand shows the hour and the long hand shows the minutes. Each number on the clock means 5 minutes, so count in fives: 1 is 5, 2 is 10, 3 is 15, and so on. When the long hand is on 12, it is o'clock. On 3 it is 15 minutes past. On 6 it is half past. On 9 it is 45 minutes past, which is also 15 minutes to the next hour.",
+  "example": "The long hand is on 4 and the short hand is just past 7. 4 x 5 = 20, so the time is 7:20, or twenty minutes past seven.",
+  "altExplanation": "Think of the clock face as a pizza cut into 12 slices. One whole turn of the long hand is 60 minutes. The first half of the turn (12 to 6) counts minutes past the hour. The second half counts minutes to the next hour. To find minutes to, take the minutes away from 60.",
+  "visual": {
+    "concrete": "Use a toy clock. Move the long hand to 1, 2, 3 and say 5, 10, 15 minutes.",
+    "pictorial": "Draw a clock face with the long hand on 8. Write 8 x 5 = 40 next to it.",
+    "abstract": "Minutes = number the long hand points to x 5."
+  },
+  "why": {
+    "prompt": "Why is each number on the clock worth 5 minutes?",
+    "answer": "There are 60 minutes in one full turn and 12 numbers around the clock. 60 divided by 12 is 5."
+  },
+  "problems": [
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "The long hand points to 3. How many minutes past the hour is it?",
+      "answer": "15",
+      "explanation": "3 x 5 = 15."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "The long hand points to 7. How many minutes past the hour is it?",
+      "answer": "35",
+      "explanation": "7 x 5 = 35."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "The short hand points exactly at 5 and the long hand points at 12. What time is it?",
+      "answer": "5 o'clock",
+      "explanation": "The long hand on 12 means o'clock."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "The short hand is between 9 and 10 and the long hand points to 9. Write the time.",
+      "answer": "9:45",
+      "explanation": "9 x 5 = 45 minutes past 9."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "It is 15 minutes to 4. Write the time with digits.",
+      "answer": "3:45",
+      "explanation": "15 minutes to 4 is 45 minutes past 3."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Class starts at 8:10. At which number is the long hand at that time?",
+      "answer": "2",
+      "explanation": "10 minutes is 2 x 5, so the long hand is on 2."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Write twenty-five minutes to 6 with digits.",
+      "answer": "5:35",
+      "explanation": "60 - 25 = 35, so it is 35 minutes past 5."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Maya's bus is due when the long hand is on 8 and the short hand is between 7 and 8. What time is the bus due?",
+      "answer": "7:40",
+      "explanation": "8 x 5 = 40 minutes past 7."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tom says when the long hand is on 6 and the short hand is between 2 and 3, the time is 2:06. Spot the mistake.",
+      "answer": "The long hand on 6 means 6 x 5 = 30 minutes. The time is 2:30, not 2:06.",
+      "explanation": "Each number is worth 5 minutes."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The long hand points to 10 and the short hand is between 4 and 5. What time is it?",
+      "options": [
+        "4:10",
+        "4:50",
+        "5:10",
+        "5:50",
+        "4:05"
+      ],
+      "points": 3,
+      "answer": "4:50",
+      "explanation": "10 x 5 = 50 minutes past 4."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "It is 6:25 and the long hand is on 5. After how many minutes will the long hand point to 9?",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "30"
+      ],
+      "points": 4,
+      "answer": "20",
+      "explanation": "9 x 5 = 45, so the time will be 6:45. From 6:25 to 6:45 is 20 minutes."
+    },
+    {
+      "id": "c4-u7-c1-clock-minutes-past-and-to-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The clock shows twenty minutes to 7. Add the number the long hand points to and the smaller number that the short hand is between. What is the sum?",
+      "options": [
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "points": 5,
+      "answer": "14",
+      "explanation": "Twenty to 7 is 6:40. The long hand is on 8. The short hand is between 6 and 7. 8 + 6 = 14."
+    }
+  ]
+}

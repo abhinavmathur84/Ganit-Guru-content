@@ -1,0 +1,143 @@
+{
+  "id": "c4-u7-c4-calendar-months-and-leap-years",
+  "class": 4,
+  "unit": 7,
+  "unitTitle": "Time",
+  "ncertReference": "Ticking Clocks and Turning Calendar (reference name only)",
+  "order": 4,
+  "title": "The calendar, months and leap years",
+  "explanation": "A week has 7 days and a year has 12 months. January, March, May, July, August, October and December have 31 days. April, June, September and November have 30 days. February has 28 days, but 29 days in a leap year. A leap year comes every 4 years and has 366 days. Seven days later is always the same day of the week.",
+  "example": "If 1 March is a Monday, then 8 March is a Monday too, since 7 days later is the same weekday.",
+  "altExplanation": "Make a fist and count months on your knuckles and the dips between them. Every knuckle month has 31 days, and every dip month has 30, except February. To find a day of the week, count in sevens, and then count on the rest.",
+  "visual": {
+    "concrete": "Look at a real calendar and count the days in each month.",
+    "pictorial": "Draw a row of 7 boxes for the week and colour the same weekday each time.",
+    "abstract": "7 days = 1 week. A normal year has 365 days. A leap year has 366 days."
+  },
+  "why": {
+    "prompt": "Why do we need a leap year?",
+    "answer": "The Earth takes about 365 and a quarter days to go around the Sun. The extra quarters add up to about one day every 4 years, so we add 29 February."
+  },
+  "problems": [
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many days are in April?",
+      "answer": "30",
+      "explanation": "April has 30 days."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which month has 28 days in a normal year?",
+      "answer": "February",
+      "explanation": "February is the shortest month."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many months of the year have 31 days?",
+      "answer": "7",
+      "explanation": "January, March, May, July, August, October and December."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Today is Wednesday. What day is it 10 days later?",
+      "answer": "Saturday",
+      "explanation": "7 days later is Wednesday. 3 more days is Saturday."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Which of these is a leap year: 2023, 2024 or 2025?",
+      "answer": "2024",
+      "explanation": "A leap year comes every 4 years, and 2024 is a multiple of 4."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Kavya's birthday is on 25 June. Her cousin's birthday is on 10 July. How many days are there between the two birthdays?",
+      "answer": "15",
+      "explanation": "25 June to 30 June is 5 days. Then 10 more days reach 10 July. 5 + 10 = 15."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "In a normal year, 1 January is a Monday. What day of the week is 1 February?",
+      "answer": "Thursday",
+      "explanation": "January has 31 days. 31 = 4 weeks and 3 days. Monday plus 3 days is Thursday."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A school camp starts on 28 February in a leap year and lasts 3 days, counting 28 February as day 1. On which date does the camp end?",
+      "answer": "1 March",
+      "explanation": "Day 1 is 28 Feb. Day 2 is 29 Feb. Day 3 is 1 March."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Arun says every month has 30 or 31 days, so February has 30 days. Spot the mistake.",
+      "answer": "February has only 28 days, or 29 in a leap year. It is the one month with fewer than 30 days.",
+      "explanation": "February is the special month."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "In a normal year, how many days are there in January and February together?",
+      "options": [
+        "57",
+        "58",
+        "59",
+        "60",
+        "61"
+      ],
+      "points": 3,
+      "answer": "59",
+      "explanation": "31 + 28 = 59."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Today is Tuesday, 5 May. What day of the week will it be on 30 May?",
+      "options": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday",
+        "Monday"
+      ],
+      "points": 4,
+      "answer": "Saturday",
+      "explanation": "30 - 5 = 25 days later. 25 = 3 weeks and 4 days. Tuesday plus 4 days is Saturday."
+    },
+    {
+      "id": "c4-u7-c4-calendar-months-and-leap-years-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A normal year (365 days) starts on a Sunday. On which day does the next year start?",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "points": 5,
+      "answer": "Monday",
+      "explanation": "365 = 52 weeks and 1 day. So the next year starts 1 day later in the week: Monday."
+    }
+  ]
+}

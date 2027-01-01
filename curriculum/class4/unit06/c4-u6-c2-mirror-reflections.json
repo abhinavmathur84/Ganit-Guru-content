@@ -1,0 +1,143 @@
+{
+  "id": "c4-u6-c2-mirror-reflections",
+  "class": 4,
+  "unit": 6,
+  "unitTitle": "Symmetry",
+  "ncertReference": "Fun with Symmetry (reference name only)",
+  "order": 2,
+  "title": "Mirror images",
+  "explanation": "A mirror shows a reflection. The reflection has the same size and shape as the real thing, but it is flipped. A dot that is 3 cm in front of a mirror looks 3 cm behind the mirror. The mirror line works like a fold line: the real picture and its reflection are twins on each side.",
+  "example": "The letter b next to a mirror on its right side shows the letter d in the mirror.",
+  "altExplanation": "Stand a small card upright next to a mirror. Look at the card and at its picture in the mirror. Left and right swap, but up and down stay the same. The distance from the mirror is the same for the card and its picture.",
+  "visual": {
+    "concrete": "Put a small mirror next to a drawing of the letter b and look at the reflection.",
+    "pictorial": "Draw a dotted mirror line. Draw a dot 2 squares to its left and its twin 2 squares to its right.",
+    "abstract": "A point that is n squares from the mirror has its reflection n squares on the other side."
+  },
+  "why": {
+    "prompt": "Why does the reflection look as far behind the mirror as the real thing is in front?",
+    "answer": "The mirror works like a fold line. When a paper is folded, each point lands on its twin at the same distance from the fold, just on the other side."
+  },
+  "problems": [
+    {
+      "id": "c4-u6-c2-mirror-reflections-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A mirror stands on the right side of the letter b, like a fold line going up and down. Which letter do you see in the mirror?",
+      "answer": "d",
+      "explanation": "The mirror flips left and right, so b looks like d."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A dot is 3 cm in front of a mirror. How far behind the mirror does its reflection appear?",
+      "answer": "3 cm",
+      "explanation": "The reflection is as far behind the mirror as the dot is in front."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "True or false: a reflection in a mirror is the same size as the real shape.",
+      "answer": "True",
+      "explanation": "A mirror flips a shape but does not make it bigger or smaller."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A dot is 5 cm from a mirror. How far apart are the dot and its reflection?",
+      "answer": "10 cm",
+      "explanation": "5 cm to the mirror and 5 cm behind it: 5 + 5 = 10 cm."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "On a grid, the mirror line goes up and down in the middle. A dot is 2 squares to the left of the line. Where is its reflection?",
+      "answer": "2 squares to the right of the line",
+      "explanation": "The reflection is the same distance from the line, on the other side."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Nina's toy car is 12 cm in front of a mirror. How far is the toy car from its reflection?",
+      "answer": "24 cm",
+      "explanation": "The reflection is 12 cm behind the mirror. 12 + 12 = 24 cm."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "The word WOW is held next to a mirror that stands up and down on its right. Does the reflection read WOW? Answer yes or no.",
+      "answer": "Yes",
+      "explanation": "W and O both look the same when flipped, and the word reads the same both ways."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "On a grid, a mirror line goes up and down. Dot A is 3 squares to the left of the line. Dot B is 1 square to the right of the line. Both dots are reflected. How many squares apart are the two reflections?",
+      "answer": "4",
+      "explanation": "The reflection of A is 3 squares right of the line. The reflection of B is 1 square left of it. 3 + 1 = 4."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Anu says the reflection of a dot that is 4 cm in front of a mirror is 4 cm from the dot. Spot the mistake.",
+      "answer": "The reflection is 4 cm behind the mirror, so it is 4 + 4 = 8 cm from the dot.",
+      "explanation": "Count the distance in front of the mirror and the distance behind it."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A mirror stands on the right side of a card showing the letter b. Which letter do you see in the mirror?",
+      "options": [
+        "b",
+        "d",
+        "p",
+        "q",
+        "9"
+      ],
+      "points": 3,
+      "answer": "d",
+      "explanation": "A mirror on the side swaps left and right. So b looks like d."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Sita stands 2 m in front of a large mirror. She walks 1 m towards the mirror. How far is she now from her own reflection?",
+      "options": [
+        "1 m",
+        "2 m",
+        "3 m",
+        "4 m",
+        "6 m"
+      ],
+      "points": 4,
+      "answer": "2 m",
+      "explanation": "Now she is 1 m from the mirror and her reflection is 1 m behind it. 1 + 1 = 2 m."
+    },
+    {
+      "id": "c4-u6-c2-mirror-reflections-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "On a grid a mirror line goes up and down. Dot A is 2 squares left of the line and dot B is 5 squares left of the line. B is reflected to B'. How many squares is A from B'?",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "10",
+        "14"
+      ],
+      "points": 5,
+      "answer": "7",
+      "explanation": "B' is 5 squares right of the line. A is 2 squares left of the line. 2 + 5 = 7."
+    }
+  ]
+}
