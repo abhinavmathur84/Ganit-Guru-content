@@ -1,0 +1,143 @@
+{
+  "id": "c3-u8-c1-sorting",
+  "class": 3,
+  "unit": 8,
+  "unitTitle": "Data",
+  "ncertReference": "Fun at Class Party!; The Surajkund Fair (reference name only)",
+  "order": 1,
+  "title": "Sorting things into groups",
+  "explanation": "Sorting means putting things into groups using one rule, like colour, shape or size. Every thing goes into exactly one group. After sorting, count each group and then add the groups to find the total. Sorting makes it easy to see which group is biggest.",
+  "altExplanation": "Think of your school bag. Books go in one place, pencils in another, and your lunch box in a third. The rule is what kind of thing it is. When you sort, ask one question about each thing and put it in the group the answer points to. If a thing could go in two groups, your rule needs to change.",
+  "example": "A bag has 9 buttons. We sort them by colour: 3 red, 2 blue and 4 green. Now we can count each group, and 3 + 2 + 4 = 9.",
+  "visual": {
+    "concrete": "Sort real buttons or coins into cups by colour.",
+    "pictorial": "Draw a circle for each group and put a tally mark for each thing inside.",
+    "abstract": "3 + 2 + 4 = 9"
+  },
+  "why": {
+    "prompt": "Why must a sorting rule put each thing in only one group?",
+    "answer": "If a thing fits two groups, we might count it twice and get the wrong total."
+  },
+  "problems": [
+    {
+      "id": "c3-u8-c1-sorting-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Sort by colour: red, blue, red, red, blue. How many are red?",
+      "answer": "3",
+      "explanation": "Count the red ones: three."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Sort by shape: circle, square, circle, triangle, circle. How many circles are there?",
+      "answer": "3",
+      "explanation": "Count the circles: three."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Rule: has wheels. Which of these does NOT fit: bicycle, car, boat?",
+      "answer": "boat",
+      "explanation": "A boat has no wheels."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A bag has 4 red, 3 blue and 5 green balls. How many balls are there in all?",
+      "answer": "12",
+      "explanation": "4 + 3 + 5 = 12."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "In that bag (4 red, 3 blue, 5 green), how many more green balls than blue balls are there?",
+      "answer": "2",
+      "explanation": "5 - 3 = 2."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "10 children sort themselves by lunch: 4 have rice, 3 have roti and the rest have sandwiches. How many have sandwiches?",
+      "answer": "3",
+      "explanation": "4 + 3 = 7 and 10 - 7 = 3."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Sort the numbers 3, 8, 12, 15, 20 into even and odd. How many are even?",
+      "answer": "3",
+      "explanation": "8, 12 and 20 are even."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A fruit seller sorts 20 fruits: 8 apples, 7 mangoes and the rest bananas. How many bananas are there?",
+      "answer": "5",
+      "explanation": "8 + 7 = 15 and 20 - 15 = 5."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Leo sorts toys into 'red toys' and 'cars'. A red car fits in both groups. Spot the problem.",
+      "answer": "The groups overlap. Pick one rule, like colour, so every toy fits in only one group.",
+      "explanation": "A good rule puts every thing in exactly one group."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "15 children were sorted by pet. 6 have a dog, 5 have a cat and the rest have a fish. Each child has exactly one pet. How many have a fish?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "points": 3,
+      "answer": "4",
+      "explanation": "6 + 5 = 11 and 15 - 11 = 4."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Sort the numbers 1 to 10 by the rule 'is in the 5 table'. How many numbers do NOT fit the rule?",
+      "options": [
+        "2",
+        "5",
+        "6",
+        "8",
+        "10"
+      ],
+      "points": 4,
+      "answer": "8",
+      "explanation": "Only 5 and 10 are in the 5 table. 10 - 2 = 8."
+    },
+    {
+      "id": "c3-u8-c1-sorting-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "There are 12 cards. Each is red or blue, and a circle or a square. 3 are red circles, 2 are red squares and 4 are blue circles. How many cards are blue squares?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "points": 5,
+      "answer": "3",
+      "explanation": "3 + 2 + 4 = 9 cards are accounted for. 12 - 9 = 3 are blue squares."
+    }
+  ]
+}

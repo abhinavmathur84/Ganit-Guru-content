@@ -1,0 +1,143 @@
+{
+  "id": "c3-u10-c3-calendar",
+  "class": 3,
+  "unit": 10,
+  "unitTitle": "Money and Time",
+  "ncertReference": "Give and Take; Time Goes On (reference name only)",
+  "order": 3,
+  "title": "The calendar: days, weeks and months",
+  "explanation": "A calendar shows the days, weeks and months of the year. There are 7 days in a week: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday and Sunday. There are 12 months in a year, from January to December. Most months have 30 or 31 days. February is the short month with 28 days. One day is 24 hours.",
+  "example": "On a calendar page the 5th is a Monday. The 6th is a Tuesday. The 12th is a Monday again, because 7 days later brings the same day of the week.",
+  "altExplanation": "Think of the week as a merry-go-round with 7 seats, one for each day. After Sunday it starts again at Monday. After 7 days you sit in the same seat. The year is a bigger ride with 12 seats, one for each month.",
+  "visual": {
+    "concrete": "Use a paper calendar. Put a counter on today and move it one box for each day. Count 7 boxes and see the same day name.",
+    "pictorial": "Draw a grid with 7 columns for the days of the week and rows for the weeks. Fill in the dates 1, 2, 3 and so on.",
+    "abstract": "5 + 7 = 12, so the same weekday comes back. 12 months = 1 year."
+  },
+  "why": {
+    "prompt": "Why does the same weekday come back after exactly 7 days?",
+    "answer": "A week has 7 days. After 7 days the days start again from the beginning, so we land on the same day name."
+  },
+  "problems": [
+    {
+      "id": "c3-u10-c3-calendar-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many days are in a week?",
+      "answer": "7",
+      "explanation": "Monday to Sunday is 7 days."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many months are in a year?",
+      "answer": "12",
+      "explanation": "January to December is 12 months."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which day comes after Saturday?",
+      "answer": "Sunday",
+      "explanation": "Saturday is followed by Sunday."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Which month comes just before July?",
+      "answer": "June",
+      "explanation": "The order is May, June, July."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Today is Wednesday. Ria's cousin comes in 2 days. On which day does the cousin come?",
+      "answer": "Friday",
+      "explanation": "Thursday is 1 day later. Friday is 2 days later."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p6",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many days are in 2 weeks?",
+      "answer": "14",
+      "explanation": "7 + 7 = 14."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Aman's birthday is on the 9th. Mira's birthday is 1 week later. On which date is Mira's birthday?",
+      "answer": "The 16th",
+      "explanation": "1 week is 7 days. 9 + 7 = 16."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Today is Tuesday the 10th. What day of the week is the 24th?",
+      "answer": "Tuesday",
+      "explanation": "24 is 14 days after 10, which is 2 weeks. The weekday is the same."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Neha says: 'Monday comes after Sunday, so 8 days after Monday is Monday again.' Spot the mistake.",
+      "answer": "7 days after Monday is Monday again. 8 days after Monday is Tuesday",
+      "explanation": "A week is 7 days. One more day takes us to Tuesday."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Today is Friday. What day will it be 3 days later?",
+      "options": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Saturday"
+      ],
+      "points": 3,
+      "answer": "Monday",
+      "explanation": "Saturday, Sunday, Monday. That is 3 days."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "In a month the 5th is a Thursday. What day of the week is the 1st of that month?",
+      "options": [
+        "Saturday",
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "points": 4,
+      "answer": "Sunday",
+      "explanation": "Count back from Thursday the 5th: the 4th is Wednesday, the 3rd is Tuesday, the 2nd is Monday, the 1st is Sunday."
+    },
+    {
+      "id": "c3-u10-c3-calendar-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A month has 30 days. Its 3rd day is a Wednesday. How many Wednesdays are in that month?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "points": 5,
+      "answer": "4",
+      "explanation": "Wednesdays fall on the 3rd, 10th, 17th and 24th. The next would be the 31st, but the month ends on the 30th."
+    }
+  ]
+}

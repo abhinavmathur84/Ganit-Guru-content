@@ -1,0 +1,127 @@
+{
+  "id": "c3-u2-c2-hundreds-to-200",
+  "class": 3,
+  "unit": 2,
+  "unitTitle": "Tens, Ones and Hundreds up to 200",
+  "ncertReference": "Double Century (reference name only)",
+  "order": 2,
+  "title": "Hundreds: numbers from 100 to 200",
+  "explanation": "Ten tens make one hundred. After 99 comes 100. A number like 134 means 1 hundred, 3 tens and 4 ones. We say it as 'one hundred thirty-four'.",
+  "example": "A shop has 1 bundle of 100 straws and 25 loose straws. That is 100 + 25 = 125 straws.",
+  "altExplanation": "Count on a long road: 97, 98, 99, and one more step makes a new big group, 100. Think of 100 as one full tray of 10 rows of 10. For 134, you have the full tray (100) and then you count 34 more steps along the road: 3 rows of 10 and 4 more.",
+  "visual": {
+    "concrete": "Use 10 bundles of ten sticks and tie them into one big bundle of 100.",
+    "pictorial": "Draw one big square for 100, bars for tens and dots for ones.",
+    "abstract": "134 = 100 + 30 + 4"
+  },
+  "why": {
+    "prompt": "Why does 100 have two zeros?",
+    "answer": "There are 0 tens and 0 ones. The zeros hold the empty places so the 1 stays in the hundreds place."
+  },
+  "problems": [
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many tens make 100?",
+      "answer": "10",
+      "explanation": "10 tens = 100."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write the number: 100 + 5",
+      "answer": "105",
+      "explanation": "1 hundred, 0 tens and 5 ones."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What number comes right after 199?",
+      "answer": "200",
+      "explanation": "199 + 1 = 200."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write in numbers: one hundred thirty-four.",
+      "answer": "134",
+      "explanation": "1 hundred, 3 tens and 4 ones."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Break 168 into hundreds, tens and ones.",
+      "answer": "100 + 60 + 8",
+      "explanation": "The digits 1, 6 and 8 are in hundreds, tens and ones."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A shop has 1 bundle of 100 straws and 25 loose straws. How many straws in all?",
+      "answer": "125",
+      "explanation": "100 + 25 = 125."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Which is bigger, 99 or 101? Say why.",
+      "answer": "101. It has 1 hundred and 99 has none",
+      "explanation": "A number with a hundreds digit is bigger than any 2-digit number."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Use the digits 1, 9 and 7 once each. Make the biggest number that is smaller than 200.",
+      "answer": "197",
+      "explanation": "The hundreds digit must be 1. Then put 9 before 7."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Kabir wrote 'one hundred five' as 1005. Spot the mistake and fix it.",
+      "answer": "He added an extra zero. It is 105",
+      "explanation": "1 hundred, 0 tens, 5 ones is 105."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is the smallest 3-digit number that has three different digits?",
+      "options": [
+        "100",
+        "101",
+        "102",
+        "120",
+        "123"
+      ],
+      "points": 3,
+      "answer": "102",
+      "explanation": "100 and 101 repeat a digit. 102 has 1, 0, 2, all different."
+    },
+    {
+      "id": "c3-u2-c2-hundreds-to-200-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many numbers are there from 100 to 120 if you count both 100 and 120?",
+      "options": [
+        "19",
+        "20",
+        "21",
+        "22",
+        "23"
+      ],
+      "points": 4,
+      "answer": "21",
+      "explanation": "From 100 to 119 is 20 numbers. Add 120 and you get 21."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "c3-u10-c1-money-add-subtract",
+  "class": 3,
+  "unit": 10,
+  "unitTitle": "Money and Time",
+  "ncertReference": "Give and Take; Time Goes On (reference name only)",
+  "order": 1,
+  "title": "Add and subtract money",
+  "explanation": "We use money to buy things. To find the total cost we add. To find what is left or the change we subtract. Write the money sign before the number, like {cur}5. Add and subtract money in the same way as other numbers.",
+  "example": "A pencil costs {cur}6 and an eraser costs {cur}4. Together they cost {cur}6 + {cur}4 = {cur}10. If you pay with a {cur}10 note for the pencil, you get {cur}10 - {cur}6 = {cur}4 back.",
+  "altExplanation": "Think of your money as a pile of tokens. Buying something means giving away as many tokens as its price. The tokens left in your pile are your change. Adding means putting two piles of tokens together and counting them all.",
+  "visual": {
+    "concrete": "Use play coins. Count out {cur}6 and {cur}4 and push them together. Count them all.",
+    "pictorial": "Draw coins as circles with the amount inside. Join the circles for {cur}6 and {cur}4 and write the total.",
+    "abstract": "{cur}6 + {cur}4 = {cur}10 and {cur}10 - {cur}6 = {cur}4"
+  },
+  "why": {
+    "prompt": "Why do we get change when we pay with more money than the price?",
+    "answer": "We pay more to be sure it is enough. The shop gives back what is extra: the money we paid minus the price."
+  },
+  "problems": [
+    {
+      "id": "c3-u10-c1-money-add-subtract-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "{cur}5 + {cur}3 = __",
+      "answer": "{cur}8",
+      "explanation": "5 + 3 = 8."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "{cur}10 - {cur}4 = __",
+      "answer": "{cur}6",
+      "explanation": "10 - 4 = 6."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "{cur}2 + {cur}2 + {cur}2 = __",
+      "answer": "{cur}6",
+      "explanation": "2 + 2 + 2 = 6."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p4",
+      "level": "core",
+      "type": "word",
+      "prompt": "Aman buys a ball for {cur}12 and a top for {cur}8. How much does he pay in all?",
+      "answer": "{cur}20",
+      "explanation": "12 + 8 = 20."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Nina has {cur}20. She buys a book for {cur}15. How much money is left?",
+      "answer": "{cur}5",
+      "explanation": "20 - 15 = 5."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A bus ticket costs {cur}7. Kabir pays with a {cur}10 note. How much change does he get?",
+      "answer": "{cur}3",
+      "explanation": "10 - 7 = 3."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Kiran has {cur}25. She buys a toy for {cur}12 and sweets for {cur}8. How much money is left?",
+      "answer": "{cur}5",
+      "explanation": "12 + 8 = 20 spent. 25 - 20 = 5 left."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "You have coins of {cur}1, {cur}2 and {cur}5. Which three coins make exactly {cur}9?",
+      "answer": "{cur}5, {cur}2 and {cur}2",
+      "explanation": "5 + 2 + 2 = 9. Try others: 5 + 5 is already 10, and 5 + 2 + 1 is only 8."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sam says: '{cur}15 + {cur}6 = {cur}20 because 15 + 5 = 20.' Spot the mistake.",
+      "answer": "He added only 5 instead of 6. 15 + 6 = 21, so the answer is {cur}21",
+      "explanation": "15 + 5 = 20, and 1 more makes 21."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Anu has {cur}10. She buys a pencil for {cur}3 and a rubber for {cur}4. How much money is left?",
+      "options": [
+        "{cur}1",
+        "{cur}2",
+        "{cur}3",
+        "{cur}4",
+        "{cur}7"
+      ],
+      "points": 3,
+      "answer": "{cur}3",
+      "explanation": "3 + 4 = 7 spent. 10 - 7 = 3 left."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A pen costs {cur}2 more than a pencil. Together they cost {cur}10. How much does the pen cost?",
+      "options": [
+        "{cur}2",
+        "{cur}4",
+        "{cur}5",
+        "{cur}6",
+        "{cur}8"
+      ],
+      "points": 4,
+      "answer": "{cur}6",
+      "explanation": "Try the pen at {cur}6. Then the pencil is {cur}4. 6 - 4 = 2 and 6 + 4 = 10. It works."
+    },
+    {
+      "id": "c3-u10-c1-money-add-subtract-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "You have many coins of {cur}1, {cur}2 and {cur}5. Which amount can NOT be paid with exactly two coins?",
+      "options": [
+        "{cur}3",
+        "{cur}4",
+        "{cur}6",
+        "{cur}7",
+        "{cur}8"
+      ],
+      "points": 5,
+      "answer": "{cur}8",
+      "explanation": "Two coins make 2, 3, 6, 4, 7 or 10. Check: 1+1, 1+2, 1+5, 2+2, 2+5, 5+5. There is no way to make 8."
+    }
+  ]
+}

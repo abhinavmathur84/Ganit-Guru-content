@@ -1,0 +1,143 @@
+{
+  "id": "c3-u6-c1-equal-groups",
+  "class": 3,
+  "unit": 6,
+  "unitTitle": "Multiplication",
+  "ncertReference": "Raksha Bandhan (reference name only)",
+  "order": 1,
+  "title": "Equal groups and repeated addition",
+  "explanation": "Equal groups means every group has the same number of things. If 3 plates each hold 4 apples, we have 3 equal groups of 4. To find the total we can add the same number again and again: 4 + 4 + 4 = 12. This is called repeated addition. We have a short way to write it: 3 × 4 = 12. Read it as 3 groups of 4.",
+  "altExplanation": "Think of buses at a bus stop. Every bus brings the same number of children. If 5 buses bring 2 children each, you keep adding 2: 2, 4, 6, 8, 10. So 10 children come. The sign × just means groups of. 5 × 2 means 5 groups of 2. Always check that the groups are the same size first.",
+  "example": "A Rakhi stall packs 2 Rakhis in each box. You buy 4 boxes. Add 2 four times: 2 + 2 + 2 + 2 = 8, so 4 × 2 = 8 Rakhis.",
+  "visual": {
+    "concrete": "Put 12 counters on the table. Make 3 piles of 4 counters each.",
+    "pictorial": "Draw 3 circles and put 4 dots inside each circle.",
+    "abstract": "4 + 4 + 4 = 12 and 3 × 4 = 12"
+  },
+  "why": {
+    "prompt": "Why can we write 2 + 2 + 2 + 5 as groups of 2? Can you?",
+    "answer": "No. The groups are not all the same size. 5 is different from 2, so it is not equal groups and we cannot write it with ×."
+  },
+  "problems": [
+    {
+      "id": "c3-u6-c1-equal-groups-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Maya puts 3 biscuits on each of 2 plates. Write this as an addition.",
+      "answer": "3 + 3 = 6",
+      "explanation": "There are 2 groups of 3. Add 3 two times."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "4 + 4 + 4 is 3 groups of what number, and what is the total?",
+      "answer": "3 groups of 4 is 12",
+      "explanation": "Count how many 4s there are: three of them. 4, 8, 12."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many is 4 groups of 2?",
+      "answer": "8",
+      "explanation": "2 + 2 + 2 + 2 = 8."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 5 + 5 + 5 + 5?",
+      "answer": "20",
+      "explanation": "There are 4 fives. 5, 10, 15, 20."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Each bicycle has 2 wheels. How many wheels are there on 6 bicycles?",
+      "answer": "12",
+      "explanation": "6 groups of 2: 2, 4, 6, 8, 10, 12."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p6",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 7 + 7 + 7 as a multiplication and find the total.",
+      "answer": "3 × 7 = 21",
+      "explanation": "There are 3 sevens. 7, 14, 21."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A pencil box costs {cur}5. Mia buys 4 boxes. How much does she pay?",
+      "answer": "{cur}20",
+      "explanation": "4 groups of {cur}5: 5, 10, 15, 20."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Raj says 3 groups of 6 is 6 + 3 = 9. Spot the mistake.",
+      "answer": "He added 6 and 3 only once. 3 groups of 6 means 6 + 6 + 6 = 18.",
+      "explanation": "Add the group size as many times as there are groups."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p9",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Is 2 × 6 the same as 6 × 2? Add to check both.",
+      "answer": "Yes, both are 12",
+      "explanation": "2 × 6 is 6 + 6 = 12. 6 × 2 is 2 + 2 + 2 + 2 + 2 + 2 = 12."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A shop packs 6 eggs in each box. How many eggs are in 3 boxes?",
+      "options": [
+        "9",
+        "12",
+        "15",
+        "18",
+        "24"
+      ],
+      "points": 3,
+      "answer": "18",
+      "explanation": "3 groups of 6: 6 + 6 + 6 = 18."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Ria has 4 bags with 3 marbles in each bag. She gives away 5 marbles. How many marbles does she have left?",
+      "options": [
+        "5",
+        "7",
+        "9",
+        "12",
+        "17"
+      ],
+      "points": 4,
+      "answer": "7",
+      "explanation": "4 × 3 = 12 marbles to start. 12 - 5 = 7."
+    },
+    {
+      "id": "c3-u6-c1-equal-groups-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Dev adds the same number 4 times and gets 20. Which number did he add?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "16"
+      ],
+      "points": 5,
+      "answer": "5",
+      "explanation": "Try 5: 5 + 5 + 5 + 5 = 20. Trying 4 gives 16 and 6 gives 24, so only 5 works."
+    }
+  ]
+}

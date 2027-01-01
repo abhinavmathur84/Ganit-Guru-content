@@ -1,0 +1,127 @@
+{
+  "id": "c3-u2-c1-tens-and-ones",
+  "class": 3,
+  "unit": 2,
+  "unitTitle": "Tens, Ones and Hundreds up to 200",
+  "ncertReference": "Double Century (reference name only)",
+  "order": 1,
+  "title": "Tens and ones: what the two digits mean",
+  "explanation": "Ten ones make one ten. In a 2-digit number the left digit tells how many tens and the right digit tells how many ones. The number 43 means 4 tens and 3 ones, which is 40 + 3.",
+  "example": "Ria has 27 loose sticks. She ties 10 sticks in one bundle, then another. She has 2 bundles and 7 loose sticks. 27 = 20 + 7.",
+  "altExplanation": "Think of pencils sold in boxes of 10. A shop has 4 full boxes and 3 loose pencils. The first digit counts the full boxes and the second digit counts the loose pencils. So 43 means 4 boxes of 10 and 3 pencils. Ten loose pencils would go into a new box.",
+  "visual": {
+    "concrete": "Tie sticks in bundles of 10. Keep the extra sticks loose.",
+    "pictorial": "Draw a tall bar for each ten and a small dot for each one.",
+    "abstract": "27 = 2 tens + 7 ones = 20 + 7"
+  },
+  "why": {
+    "prompt": "In 55, both digits are 5. Why are they not worth the same?",
+    "answer": "The left 5 is 5 tens, which is 50. The right 5 is 5 ones, which is 5. Place decides the value."
+  },
+  "problems": [
+    {
+      "id": "c3-u2-c1-tens-and-ones-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many tens and how many ones are in 52?",
+      "answer": "5 tens and 2 ones",
+      "explanation": "52 = 50 + 2."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write the number: 6 tens and 1 one.",
+      "answer": "61",
+      "explanation": "60 + 1 = 61."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write the number: 7 tens and 0 ones.",
+      "answer": "70",
+      "explanation": "7 tens = 70 and no ones."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Break 36 into tens and ones. 36 = __ + __",
+      "answer": "30 + 6",
+      "explanation": "3 tens is 30 and 6 ones is 6."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Ria has 27 loose sticks. She ties them in bundles of 10. How many bundles and how many loose sticks?",
+      "answer": "2 bundles and 7 loose sticks",
+      "explanation": "27 = 20 + 7."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p6",
+      "level": "core",
+      "type": "number",
+      "prompt": "In 94, which digit is in the tens place and what is its value?",
+      "answer": "9, and its value is 90",
+      "explanation": "9 tens = 90."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Raju has 35 marbles. He wins 10 more. Which digit changes and what is the new number?",
+      "answer": "The tens digit changes from 3 to 4. The new number is 45",
+      "explanation": "10 more is one more ten."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Lina wrote '5 tens and 3 ones' as 35. Spot the mistake.",
+      "answer": "She swapped the places. The tens digit goes on the left, so it is 53",
+      "explanation": "5 tens = 50 and 3 ones = 3. 50 + 3 = 53."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p9",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Use the digits 6 and 2 to make two different numbers. Say the tens and ones of each.",
+      "answer": "62 is 6 tens and 2 ones. 26 is 2 tens and 6 ones",
+      "explanation": "Each digit can be in either place."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A 2-digit number has 6 tens. Its ones digit is 3 less than its tens digit. What is the number?",
+      "options": [
+        "36",
+        "53",
+        "63",
+        "66",
+        "69"
+      ],
+      "points": 3,
+      "answer": "63",
+      "explanation": "The tens digit is 6, so the ones digit is 6 - 3 = 3. The number is 63."
+    },
+    {
+      "id": "c3-u2-c1-tens-and-ones-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The two digits of a number add up to 9. When the digits are swapped, the new number is 27 bigger. What is the number?",
+      "options": [
+        "18",
+        "27",
+        "36",
+        "45",
+        "54"
+      ],
+      "points": 5,
+      "answer": "36",
+      "explanation": "Try 36: the digits add to 9. Swapped, it is 63, and 63 - 36 = 27. Check 18: swapped it is 81 and 81 - 18 = 63, which is too big."
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "c3-u2-c3-skip-counting",
+  "class": 3,
+  "unit": 2,
+  "unitTitle": "Tens, Ones and Hundreds up to 200",
+  "ncertReference": "Double Century (reference name only)",
+  "order": 3,
+  "title": "Skip counting by 2s, 5s and 10s",
+  "explanation": "Skip counting means counting in jumps. Counting by 10s adds 10 each time, so the ones digit stays the same. Counting by 5s ends in 5 or 0. Counting by 2s gives the even numbers 2, 4, 6, 8, 10.",
+  "example": "Count by 5s: 5, 10, 15, 20. Each jump adds 5.",
+  "altExplanation": "Imagine a frog hopping over stepping stones. If the frog hops 5 stones each time, it lands on 5, 10, 15, 20 and skips the stones in between. Say only the numbers the frog lands on. A 10-hop frog lands on 10, 20, 30. A 2-hop frog lands on 2, 4, 6, 8.",
+  "visual": {
+    "concrete": "Count fingers on hands: each hand is a jump of 5.",
+    "pictorial": "Draw a number line and curved arrows for each jump.",
+    "abstract": "5, 10, 15, 20 means 5 + 5 + 5 + 5 = 20"
+  },
+  "why": {
+    "prompt": "When you count by 10s from 56, what stays the same and what changes?",
+    "answer": "The ones digit 6 stays the same. The tens digit goes up by 1 each time: 56, 66, 76."
+  },
+  "problems": [
+    {
+      "id": "c3-u2-c3-skip-counting-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Fill in: 2, 4, 6, 8, __",
+      "answer": "10",
+      "explanation": "Add 2 each time."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Fill in: 5, 10, 15, __",
+      "answer": "20",
+      "explanation": "Add 5 each time."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Fill in: 10, 20, 30, __",
+      "answer": "40",
+      "explanation": "Add 10 each time."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Count by 5s from 35: 35, 40, __, __",
+      "answer": "45 and 50",
+      "explanation": "Add 5 each time."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Fill in: 56, 66, __, 86",
+      "answer": "76",
+      "explanation": "Add 10 each time."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Each hand has 5 fingers. How many fingers are there on 6 hands?",
+      "answer": "30",
+      "explanation": "5, 10, 15, 20, 25, 30."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Which number is NOT in the pattern 5, 10, 15, 20, ...? Choose from 45, 60, 72, 100.",
+      "answer": "72",
+      "explanation": "Numbers counted by 5s end in 0 or 5. 72 ends in 2."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Socks come in pairs. Anu has 9 pairs. How many socks does she have? Count by 2s.",
+      "answer": "18",
+      "explanation": "2, 4, 6, 8, 10, 12, 14, 16, 18."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Ben counted by 5s: 5, 10, 15, 25, 30. Spot the mistake.",
+      "answer": "He skipped 20. After 15 comes 20, then 25, then 30",
+      "explanation": "Every jump adds 5, so 15 + 5 = 20."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A frog starts at 0 and jumps 5 at a time. Which number will it land on?",
+      "options": [
+        "38",
+        "45",
+        "52",
+        "61",
+        "74"
+      ],
+      "points": 3,
+      "answer": "45",
+      "explanation": "Numbers reached by 5s end in 0 or 5. Only 45 does."
+    },
+    {
+      "id": "c3-u2-c3-skip-counting-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "One frog jumps 2 at a time and another jumps 5 at a time. Both start at 0. What is the smallest number above 0 where both land?",
+      "options": [
+        "7",
+        "10",
+        "12",
+        "15",
+        "20"
+      ],
+      "points": 5,
+      "answer": "10",
+      "explanation": "The 2-frog lands on 2, 4, 6, 8, 10. The 5-frog lands on 5, 10. First number in both lists is 10."
+    }
+  ]
+}

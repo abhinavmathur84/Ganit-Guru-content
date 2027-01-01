@@ -1,0 +1,127 @@
+{
+  "id": "c3-u1-c3-before-after-between",
+  "class": 3,
+  "unit": 1,
+  "unitTitle": "Counting and Comparing",
+  "ncertReference": "What's in a Name? (reference name only)",
+  "order": 3,
+  "title": "Before, after and between",
+  "explanation": "The number just after a number is 1 more. The number just before is 1 less. A number between two numbers sits in the gap between them on the number line. Counting forward moves right on the number line and counting backward moves left.",
+  "example": "After 39 comes 40. Before 60 comes 59. Between 24 and 26 is 25.",
+  "altExplanation": "Picture a staircase where every step has a number on it. Standing on 39, one step up is the number after: 40. One step down is the number before: 38. If you stand on 24 and your friend stands on 26, the step in the middle is 25. That is the number between.",
+  "visual": {
+    "concrete": "Line up number cards in a row on the floor and step forward or back one card.",
+    "pictorial": "Draw a number line with dots at 38, 39, 40, 41. Mark the number you want.",
+    "abstract": "39 + 1 = 40 and 60 - 1 = 59"
+  },
+  "why": {
+    "prompt": "What happens to the tens digit when you go from 39 to 40?",
+    "answer": "The ones reach 9, so the next number makes a new ten. The tens digit goes up by 1 and the ones become 0."
+  },
+  "problems": [
+    {
+      "id": "c3-u1-c3-before-after-between-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What number comes just after 39?",
+      "answer": "40",
+      "explanation": "39 + 1 = 40."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What number comes just before 60?",
+      "answer": "59",
+      "explanation": "60 - 1 = 59."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What number is between 24 and 26?",
+      "answer": "25",
+      "explanation": "25 is one step after 24 and one step before 26."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Fill the gap: 97, 98, __, 100",
+      "answer": "99",
+      "explanation": "99 comes after 98 and before 100."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "What number comes just before 100 and what number comes just after 100?",
+      "answer": "99 and 101",
+      "explanation": "100 - 1 = 99 and 100 + 1 = 101."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Dev sits on seat number 49 in a bus. Pooja sits on the next seat. Which seat is Pooja on?",
+      "answer": "50",
+      "explanation": "Next means 1 more. 49 + 1 = 50."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "List all the numbers between 56 and 60.",
+      "answer": "57, 58, 59",
+      "explanation": "They come after 56 and before 60."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "I come after 128 and before 130. Who am I? What number comes right after me?",
+      "answer": "129, then 130",
+      "explanation": "129 is 1 more than 128. After 129 comes 130."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Pia says the number before 100 is 90, because 'before means 10 less'. Spot the mistake.",
+      "answer": "Before means 1 less, so it is 99. 90 is 10 less",
+      "explanation": "Just before a number is always 1 less."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Houses are numbered 97, 98, 99, 100, 101, 102, 103 from left to right. Which number is on the 4th house from the left?",
+      "options": [
+        "99",
+        "100",
+        "101",
+        "102",
+        "103"
+      ],
+      "points": 3,
+      "answer": "100",
+      "explanation": "Count: 97 is 1st, 98 is 2nd, 99 is 3rd, 100 is 4th."
+    },
+    {
+      "id": "c3-u1-c3-before-after-between-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many numbers are between 45 and 52? Do not count 45 or 52.",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "points": 4,
+      "answer": "6",
+      "explanation": "The numbers are 46, 47, 48, 49, 50, 51. That is 6."
+    }
+  ]
+}

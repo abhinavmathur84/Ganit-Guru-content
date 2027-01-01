@@ -1,0 +1,143 @@
+{
+  "id": "c3-u10-c2-clock-hours-minutes",
+  "class": 3,
+  "unit": 10,
+  "unitTitle": "Money and Time",
+  "ncertReference": "Give and Take; Time Goes On (reference name only)",
+  "order": 2,
+  "title": "The clock: hours and minutes",
+  "explanation": "A clock has a short hand and a long hand. The short hand shows the hour. The long hand shows the minutes. When the long hand points to 12 it is o'clock, like 3 o'clock. When the long hand points to 6 it is half past. There are 60 minutes in 1 hour, and half an hour is 30 minutes.",
+  "example": "School starts when the short hand is on 8 and the long hand is on 12. It is 8 o'clock. Half an hour later the long hand is on 6. It is half past 8, which we write as 8:30.",
+  "altExplanation": "Think of the clock as a race track. The long hand is a fast runner who runs one full lap in 60 minutes, which is 1 hour. The short hand is a slow walker who only moves from one number to the next in that time. When the runner is at the top, at 12, the number the walker is on tells the hour.",
+  "visual": {
+    "concrete": "Use a toy clock with moving hands. Set it to 3 o'clock, then move the long hand all the way round to see 4 o'clock.",
+    "pictorial": "Draw a clock face with the numbers 1 to 12. Draw the short hand on 3 and the long hand on 12.",
+    "abstract": "3:00 is 3 o'clock. 3:30 is half past 3. 60 minutes = 1 hour. 30 minutes = half an hour."
+  },
+  "why": {
+    "prompt": "In 1 hour the long hand goes all the way round, but the short hand moves only a little. Why?",
+    "answer": "The long hand counts minutes, so it goes round in 60 minutes. The short hand counts hours, so in 1 hour it moves just from one number to the next."
+  },
+  "problems": [
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "The long hand is on 12 and the short hand is on 5. What time is it?",
+      "answer": "5 o'clock",
+      "explanation": "Long hand on 12 means o'clock. The short hand shows 5."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many minutes are in 1 hour?",
+      "answer": "60",
+      "explanation": "There are 60 minutes in 1 hour."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "The long hand is on 6 and the short hand is between 2 and 3. What time is it?",
+      "answer": "Half past 2",
+      "explanation": "Long hand on 6 means half past. The hour is 2, so 2:30."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many minutes are in half an hour?",
+      "answer": "30",
+      "explanation": "Half of 60 is 30."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Class starts at 9 o'clock and lasts 1 hour. At what time does it end?",
+      "answer": "10 o'clock",
+      "explanation": "9 o'clock and 1 hour later is 10 o'clock."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A film starts at 4 o'clock and ends at 6 o'clock. How many hours long is it?",
+      "answer": "2 hours",
+      "explanation": "From 4 to 5 is 1 hour. From 5 to 6 is 1 more hour."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Mira starts homework at half past 4. She stops 1 hour later. At what time does she stop?",
+      "answer": "Half past 5",
+      "explanation": "4:30 plus 1 hour is 5:30."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "How many minutes are in 2 hours?",
+      "answer": "120",
+      "explanation": "60 + 60 = 120."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Dev says: 'When the long hand is on 6 it is 6 o'clock.' Spot the mistake.",
+      "answer": "The long hand on 6 means 30 minutes, which is half past. 6 o'clock has the long hand on 12 and the short hand on 6",
+      "explanation": "The short hand shows the hour. The long hand shows the minutes."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "It is 7 o'clock. What time will it be 3 hours later?",
+      "options": [
+        "8 o'clock",
+        "9 o'clock",
+        "10 o'clock",
+        "11 o'clock",
+        "4 o'clock"
+      ],
+      "points": 3,
+      "answer": "10 o'clock",
+      "explanation": "7 + 3 = 10."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A clock shows half past 3. What will it show after 1 hour and 30 minutes?",
+      "options": [
+        "4 o'clock",
+        "Half past 4",
+        "5 o'clock",
+        "Half past 5",
+        "6 o'clock"
+      ],
+      "points": 4,
+      "answer": "5 o'clock",
+      "explanation": "After 1 hour it is half past 4. 30 more minutes make 5 o'clock."
+    },
+    {
+      "id": "c3-u10-c2-clock-hours-minutes-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A clock shows 2 o'clock. Before it shows 5 o'clock, how many times does the long hand point to 6?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "points": 5,
+      "answer": "3",
+      "explanation": "The long hand points to 6 at half past 2, half past 3 and half past 4. That is 3 times. At 5 o'clock it points to 12."
+    }
+  ]
+}

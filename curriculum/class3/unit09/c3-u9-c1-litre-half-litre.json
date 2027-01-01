@@ -1,0 +1,143 @@
+{
+  "id": "c3-u9-c1-litre-half-litre",
+  "class": 3,
+  "unit": 9,
+  "unitTitle": "Measuring",
+  "ncertReference": "Filling and Lifting (reference name only)",
+  "order": 1,
+  "title": "Litre and half litre",
+  "explanation": "A litre tells us how much liquid a container can hold. Milk, water and juice are measured in litres. We write litre as L. Half a litre is one of two equal parts of 1 litre. Two half litres fill 1 litre.",
+  "example": "A jug holds 1 litre. A small cup holds half a litre. Pour the small cup into the jug two times and the jug is full.",
+  "altExplanation": "Think of sharing one 1-litre bottle of water with a friend. You each drink the same amount until the bottle is empty. Each of you drank half a litre. Two equal shares of 1 litre are two half litres.",
+  "visual": {
+    "concrete": "Take a 1-litre bottle and a half-litre cup. Fill the cup with water and pour it into the bottle. Do it again.",
+    "pictorial": "Draw a jug with a line across the middle. Colour the bottom half. The coloured part is half a litre.",
+    "abstract": "half litre + half litre = 1 litre, and 1 litre = 2 half litres"
+  },
+  "why": {
+    "prompt": "Why do two half-litre cups fill a 1-litre jug?",
+    "answer": "Half means one of 2 equal parts. Two equal parts put together make the whole litre."
+  },
+  "problems": [
+    {
+      "id": "c3-u9-c1-litre-half-litre-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A jug holds 1 litre. How many half-litre cups fill it?",
+      "answer": "2",
+      "explanation": "2 half litres make 1 litre."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Fill in: half litre + half litre = __ litre",
+      "answer": "1",
+      "explanation": "Two halves make one whole litre."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A bucket holds 2 litres. How many 1-litre bottles fill it?",
+      "answer": "2",
+      "explanation": "1 litre + 1 litre = 2 litres."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many half-litre cups fill a tank that holds 3 litres?",
+      "answer": "6",
+      "explanation": "Each litre needs 2 cups: 2 + 2 + 2 = 6."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Mina drinks one half-litre glass of milk in the morning and one half-litre glass at night. How many litres of milk does she drink?",
+      "answer": "1 litre",
+      "explanation": "Half a litre + half a litre = 1 litre."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A pot has 4 litres of water. Dev pours out 1 litre. How many litres are left?",
+      "answer": "3 litres",
+      "explanation": "4 - 1 = 3."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A big drum holds 5 litres. It already has 2 litres of water. How many more litres fill it?",
+      "answer": "3 litres",
+      "explanation": "5 - 2 = 3."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Ani has 3 bottles with 1 litre of juice each and 2 cups with half a litre of juice each. How many litres of juice does she have in all?",
+      "answer": "4 litres",
+      "explanation": "3 litres from the bottles. The 2 half litres make 1 litre. 3 + 1 = 4."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tara says that 3 half-litre cups of water make 3 litres. Spot the mistake.",
+      "answer": "2 half litres make 1 litre, so 3 half litres make 1 litre and a half, not 3 litres",
+      "explanation": "Two cups already fill 1 litre. One more half litre makes 1 litre and a half."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A jug has 1 litre of water. Gita fills one half-litre cup from the jug. How much water is left in the jug?",
+      "options": [
+        "No water",
+        "Half a litre",
+        "1 litre",
+        "2 litres",
+        "3 litres"
+      ],
+      "points": 3,
+      "answer": "Half a litre",
+      "explanation": "1 litre take away half a litre leaves half a litre."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Pooja fills an empty 2-litre bucket using only a half-litre cup. She has poured 3 cups. How many more cups does she need?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "points": 4,
+      "answer": "1",
+      "explanation": "2 litres need 4 half-litre cups. 4 - 3 = 1 more."
+    },
+    {
+      "id": "c3-u9-c1-litre-half-litre-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A shop has three full jugs. One holds half a litre, one holds 1 litre and one holds 2 litres. How many half-litre cups can be filled from all three jugs together?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "points": 5,
+      "answer": "7",
+      "explanation": "Half a litre is 1 cup. 1 litre is 2 cups. 2 litres are 4 cups. 1 + 2 + 4 = 7."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "c3-u4-c1-make-ten-and-number-bonds",
+  "class": 3,
+  "unit": 4,
+  "unitTitle": "Adding and Subtracting",
+  "ncertReference": "Vacation with My Nani Maa (reference name only)",
+  "order": 1,
+  "title": "Make ten and number bonds",
+  "explanation": "A number bond shows how a number splits into two parts. The parts 3 and 7 make 10, and so do 4 and 6. To add 8 + 5, first make a ten: 8 needs 2 more to reach 10, so split 5 into 2 and 3. Then 8 + 2 = 10 and 10 + 3 = 13.",
+  "altExplanation": "Picture a tray that holds 10 buttons. You have 8 buttons in the tray and 5 buttons in your hand. Fill the 2 empty spots with 2 buttons from your hand. The tray is now full, which is 10, and 3 buttons are left in your hand. A full tray and 3 more is 13.",
+  "example": "Meera has 9 red beads and 4 blue beads. She moves 1 blue bead next to the red ones to make 10. Then 3 blue beads are left. 9 + 4 = 10 + 3 = 13.",
+  "visual": {
+    "concrete": "Use a ten frame (a box of 10 squares). Put 8 counters in it, then move counters from a group of 5 until the frame is full.",
+    "pictorial": "Draw a ten frame with 8 dots and 2 empty spaces. Draw 5 dots outside and circle 2 of them going in.",
+    "abstract": "8 + 5 = 8 + 2 + 3 = 10 + 3 = 13"
+  },
+  "why": {
+    "prompt": "Why is making ten a helpful trick for adding?",
+    "answer": "Adding to 10 is easy and 10 is a whole group of tens. Once you have 10, the rest is just 10 plus a small number."
+  },
+  "problems": [
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "7 + __ = 10",
+      "answer": "3",
+      "explanation": "7 and 3 are a number bond for 10."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "6 + 4 = ?",
+      "answer": "10",
+      "explanation": "6 and 4 make 10."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "10 - 8 = ?",
+      "answer": "2",
+      "explanation": "8 + 2 = 10, so 10 - 8 = 2."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Use make-ten to find 9 + 6. Fill in: 9 + __ + 5.",
+      "answer": "9 + 1 + 5 = 15",
+      "explanation": "6 is split into 1 and 5. 9 + 1 = 10 and 10 + 5 = 15."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Use make-ten to find 8 + 7.",
+      "answer": "15",
+      "explanation": "Split 7 into 2 and 5. 8 + 2 = 10 and 10 + 5 = 15."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Rohan has 7 red marbles and 6 blue marbles. Use make-ten to find how many marbles he has.",
+      "answer": "13",
+      "explanation": "Split 6 into 3 and 3. 7 + 3 = 10 and 10 + 3 = 13."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "__ + 8 = 20",
+      "answer": "12",
+      "explanation": "12 + 8 = 20. Think of 8 + 2 = 10, so 8 + 12 = 20."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Mina says, '8 + 5: take 3 from the 5 to make 10 with the 8.' Spot the mistake and find 8 + 5.",
+      "answer": "8 needs 2 to make 10, not 3. So 8 + 2 + 3 = 13",
+      "explanation": "8 + 2 = 10 and 5 - 2 = 3 are left. 10 + 3 = 13."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "9 children are on a bus. 4 more get on, then 6 more get on. How many children are on the bus? Hint: look for a pair that makes ten.",
+      "answer": "19",
+      "explanation": "4 + 6 = 10, then 9 + 10 = 19."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which pair of numbers does NOT make 10?",
+      "options": [
+        "3 and 7",
+        "4 and 6",
+        "2 and 9",
+        "5 and 5",
+        "1 and 9"
+      ],
+      "points": 3,
+      "answer": "2 and 9",
+      "explanation": "2 + 9 = 11. All the other pairs add up to 10."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Two numbers make 10. The bigger one is 4 more than the smaller one. What is the bigger number?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "points": 4,
+      "answer": "7",
+      "explanation": "Take away the 4 extra and 6 is left to share equally, so the smaller number is 3. The bigger is 3 + 4 = 7. Check: 3 + 7 = 10."
+    },
+    {
+      "id": "c3-u4-c1-make-ten-and-number-bonds-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Two numbers add up to 17 and the bigger is 3 more than the smaller. What is the bigger number?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "points": 5,
+      "answer": "10",
+      "explanation": "If we remove the extra 3, 14 is left to share equally, so the smaller is 7. The bigger is 7 + 3 = 10. Check: 7 + 10 = 17."
+    }
+  ]
+}

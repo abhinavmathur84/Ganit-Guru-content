@@ -1,0 +1,127 @@
+{
+  "id": "c3-u1-c2-comparing-numbers",
+  "class": 3,
+  "unit": 1,
+  "unitTitle": "Counting and Comparing",
+  "ncertReference": "What's in a Name? (reference name only)",
+  "order": 2,
+  "title": "Comparing numbers: bigger, smaller or the same",
+  "explanation": "To compare two numbers, look at the tens first. The number with more tens is bigger. If the tens are the same, look at the ones. We write > for 'is bigger than', < for 'is smaller than' and = for 'is the same as'. The open mouth of the sign always faces the bigger number.",
+  "example": "Compare 47 and 52. 47 has 4 tens. 52 has 5 tens. 5 tens is more than 4 tens, so 52 > 47.",
+  "altExplanation": "Think of two shelves. Each full box on a shelf holds 10 pencils, and some pencils lie loose. The shelf with more full boxes has more pencils, even if the other shelf has lots of loose ones. Only when both shelves have the same number of boxes do you check the loose pencils.",
+  "visual": {
+    "concrete": "Make 47 and 52 with bundles of 10 sticks and loose sticks. Count the bundles first.",
+    "pictorial": "Draw a number line from 40 to 60. The number on the right is bigger.",
+    "abstract": "47 < 52, and also 52 > 47"
+  },
+  "why": {
+    "prompt": "Why do we look at the tens digit before the ones digit?",
+    "answer": "One ten is worth 10 ones, so a difference in tens is always bigger than any difference in ones."
+  },
+  "problems": [
+    {
+      "id": "c3-u1-c2-comparing-numbers-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is bigger, 47 or 74?",
+      "answer": "74",
+      "explanation": "74 has 7 tens. 47 has 4 tens."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write <, > or = in the blank: 35 __ 53",
+      "answer": "<",
+      "explanation": "35 has 3 tens, 53 has 5 tens, so 35 < 53."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is smaller, 62 or 26?",
+      "answer": "26",
+      "explanation": "26 has 2 tens and 62 has 6 tens."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write <, > or = in the blank: 81 __ 79",
+      "answer": ">",
+      "explanation": "81 has 8 tens and 79 has 7 tens, so 81 > 79."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Which is the biggest number: 45, 54, 39, 93?",
+      "answer": "93",
+      "explanation": "93 has 9 tens, the most of all four."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Meena has 64 stickers and Rohan has 46. Who has more, and how many more?",
+      "answer": "Meena has 18 more",
+      "explanation": "64 > 46. 64 - 46 = 18."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Use the digits 3 and 7 once each to make a 2-digit number. Write the biggest and the smallest.",
+      "answer": "Biggest 73, smallest 37",
+      "explanation": "Put the bigger digit in the tens place to make the biggest number."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sam says 19 > 21 because 9 is bigger than 2. Spot the mistake.",
+      "answer": "Sam looked at the ones first. The tens decide: 1 ten < 2 tens, so 19 < 21",
+      "explanation": "Always compare tens first. Only when tens are equal do we compare ones."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p9",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Which digit can go in the box so that 4_ is bigger than 47? Give all answers.",
+      "answer": "8 or 9",
+      "explanation": "The tens are 4 in both, so the ones digit must be more than 7. Only 8 and 9 work."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number is between 48 and 52 and also bigger than 50?",
+      "options": [
+        "47",
+        "49",
+        "50",
+        "51",
+        "53"
+      ],
+      "points": 3,
+      "answer": "51",
+      "explanation": "Between 48 and 52 are 49, 50, 51. Only 51 is bigger than 50."
+    },
+    {
+      "id": "c3-u1-c2-comparing-numbers-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Mina makes 2-digit numbers using two different digits from 2, 5 and 8 (like 25 or 82). How many of her numbers are bigger than 50?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "points": 4,
+      "answer": "4",
+      "explanation": "All the numbers: 25, 28, 52, 58, 82, 85. The ones bigger than 50 are 52, 58, 82, 85. That is 4."
+    }
+  ]
+}

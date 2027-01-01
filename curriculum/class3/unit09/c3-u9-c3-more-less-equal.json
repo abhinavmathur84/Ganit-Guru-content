@@ -1,0 +1,143 @@
+{
+  "id": "c3-u9-c3-more-less-equal",
+  "class": 3,
+  "unit": 9,
+  "unitTitle": "Measuring",
+  "ncertReference": "Filling and Lifting (reference name only)",
+  "order": 3,
+  "title": "More, less or equal",
+  "explanation": "To compare two amounts we ask which is more, which is less, or if they are equal. More means a bigger amount. Less means a smaller amount. Equal means the same amount. Compare litres with litres and kilograms with kilograms. Then look at the numbers: the bigger number is more.",
+  "example": "Jug A holds 3 litres and jug B holds 2 litres. 3 is more than 2, so jug A holds more. Jug B holds less. Jug B holds 1 litre less than jug A.",
+  "altExplanation": "Play a game with two water bottles. Fill glasses from each bottle and count the glasses. The bottle that fills more glasses holds more. If both fill the same number of glasses, they hold an equal amount.",
+  "visual": {
+    "concrete": "Fill two same cups with different amounts of water. Put them side by side and see which water line is higher.",
+    "pictorial": "Draw two jugs next to each other with a water line in each. The jug with the higher line has more.",
+    "abstract": "3 L > 2 L, 2 L < 3 L and 2 L = 2 L"
+  },
+  "why": {
+    "prompt": "Why can we not say that 2 kg is more than 3 litres?",
+    "answer": "Kilograms tell how heavy something is and litres tell how much liquid fits. They measure different things, so we compare kg with kg and litres with litres."
+  },
+  "problems": [
+    {
+      "id": "c3-u9-c3-more-less-equal-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write more, less or equal. 5 litres is __ than 3 litres.",
+      "answer": "more",
+      "explanation": "5 is bigger than 3."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write >, < or =. 4 kg __ 4 kg",
+      "answer": "=",
+      "explanation": "Both are the same amount."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which holds less: a 2-litre jug or a 1-litre jug?",
+      "answer": "The 1-litre jug",
+      "explanation": "1 is less than 2."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write >, < or =. 2 kg __ 5 kg",
+      "answer": "<",
+      "explanation": "2 is smaller than 5."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "A tank holds 6 litres. A bucket holds 4 litres. How many litres more does the tank hold?",
+      "answer": "2 litres",
+      "explanation": "6 - 4 = 2."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Tina's bag weighs 3 kg. Sam's bag weighs 3 kg. Is Tina's bag more, less or equal to Sam's bag?",
+      "answer": "equal",
+      "explanation": "3 kg and 3 kg are the same."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Bottle A holds 3 half litres. Bottle B holds 1 litre. Which holds more?",
+      "answer": "Bottle A",
+      "explanation": "3 half litres is 1 litre and a half. That is more than 1 litre."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Ravi has 3 bottles with 2 litres of juice in each. Nisha has 5 bottles with 1 litre in each. Who has more juice and how much more?",
+      "answer": "Ravi has 1 litre more",
+      "explanation": "Ravi has 2 + 2 + 2 = 6 litres. Nisha has 5 litres. 6 - 5 = 1."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Ali says: '2 kg of feathers weigh less than 1 kg of stones, because feathers are light.' Spot the mistake.",
+      "answer": "We compare the numbers of kilograms. 2 kg is more than 1 kg, whatever the things are. 2 kg of feathers weigh more",
+      "explanation": "Kilograms count the weight. 2 kg of anything is heavier than 1 kg of anything."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which is the biggest amount of water?",
+      "options": [
+        "1 litre",
+        "2 half litres",
+        "3 half litres",
+        "5 half litres",
+        "2 litres"
+      ],
+      "points": 3,
+      "answer": "5 half litres",
+      "explanation": "1 litre = 2 half litres. 2 litres = 4 half litres. 5 half litres is 2 litres and a half, the biggest."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Jug Q holds 1 litre more than jug R. Jug P holds 2 litres more than jug Q. Jug R holds 1 litre. How many litres does jug P hold?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "points": 4,
+      "answer": "4",
+      "explanation": "Q holds 1 + 1 = 2 litres. P holds 2 + 2 = 4 litres."
+    },
+    {
+      "id": "c3-u9-c3-more-less-equal-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Three bags weigh 1 kg, 2 kg and 3 kg. Two bags go on the left of a balance and one bag on the right. The balance is level. How much does the bag on the right weigh?",
+      "options": [
+        "1 kg",
+        "2 kg",
+        "3 kg",
+        "4 kg",
+        "5 kg"
+      ],
+      "points": 5,
+      "answer": "3 kg",
+      "explanation": "Try each bag on the right. 1 kg: left 2 + 3 = 5, no. 2 kg: left 1 + 3 = 4, no. 3 kg: left 1 + 2 = 3, yes."
+    }
+  ]
+}

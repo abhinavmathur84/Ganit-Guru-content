@@ -1,0 +1,151 @@
+{
+  "id": "c3-u8-c3-reading-tables",
+  "class": 3,
+  "unit": 8,
+  "unitTitle": "Data",
+  "ncertReference": "Fun at Class Party!; The Surajkund Fair (reference name only)",
+  "order": 3,
+  "title": "Reading tables",
+  "explanation": "A table puts information in rows and columns. Each row is one thing, and each column is one kind of fact. To find an answer, first find the right row, then find the right column. The number where they meet is your answer. Table: Fruit sold in kg. Day | Apples | Mangoes. Monday | 6 | 4. Tuesday | 5 | 8. Wednesday | 7 | 3.",
+  "altExplanation": "A table is like a class timetable. To find what you study on Tuesday in period 3, you look at the Tuesday row, then slide across to the period 3 column. A table works the same way. Point one finger at the row name and one finger at the column name, and move them until they meet.",
+  "example": "In the table above, look at the Tuesday row and the Mangoes column. They meet at 8, so 8 kg of mangoes were sold on Tuesday.",
+  "visual": {
+    "concrete": "Make a table on the floor with chalk. Write names down the side and Week 1 and Week 2 across the top. Place counters in each box.",
+    "pictorial": "Draw a grid on paper with the names down the left and the headings across the top.",
+    "abstract": "Monday: 6 + 4 = 10 kg of fruit"
+  },
+  "why": {
+    "prompt": "Why can a table have more than one number for the same day?",
+    "answer": "Each column tells a different fact. On Monday there is one number for apples and one for mangoes, so the day has two facts."
+  },
+  "problems": [
+    {
+      "id": "c3-u8-c3-reading-tables-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Use the fruit table (Mon: apples 6, mangoes 4. Tue: apples 5, mangoes 8. Wed: apples 7, mangoes 3). How many kg of mangoes were sold on Tuesday?",
+      "answer": "8",
+      "explanation": "Row Tuesday, column Mangoes."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "In the fruit table, how many kg of apples were sold on Wednesday?",
+      "answer": "7",
+      "explanation": "Row Wednesday, column Apples."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "In the fruit table, which day sold 4 kg of mangoes?",
+      "answer": "Monday",
+      "explanation": "Look down the Mangoes column for 4."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "In the fruit table, how many kg of fruit were sold on Monday in all?",
+      "answer": "10",
+      "explanation": "6 + 4 = 10."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "In the fruit table, how many kg of apples were sold in the three days?",
+      "answer": "18",
+      "explanation": "6 + 5 + 7 = 18."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "In the fruit table, how many more kg of mangoes were sold on Tuesday than on Wednesday?",
+      "answer": "5",
+      "explanation": "8 - 3 = 5."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "In the fruit table, how many kg of fruit were sold on each day? Which day sold the most?",
+      "answer": "Mon 10, Tue 13, Wed 10. Tuesday sold the most.",
+      "explanation": "Add the apples and mangoes in each row: 6 + 4, 5 + 8, 7 + 3."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "In the fruit table, how many kg of mangoes were sold in the three days?",
+      "answer": "15",
+      "explanation": "4 + 8 + 3 = 15."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Each kg of mangoes costs {cur}10. How much money did the stall get from mangoes on Monday?",
+      "answer": "{cur}40",
+      "explanation": "Monday mangoes are 4 kg. 4 × 10 = 40."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p10",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Gita says apples sold the most on Tuesday, because she looked at the Tuesday row. Spot the mistake.",
+      "answer": "She looked at only one row. The apples column is 6, 5, 7, so Wednesday sold the most apples (7).",
+      "explanation": "To compare days, read down one column."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Table: stars won. Team | Round 1 | Round 2. Red | 5 | 4. Blue | 3 | 7. Green | 6 | 2. Which team won the most stars in the two rounds together?",
+      "options": [
+        "Red",
+        "Blue",
+        "Green",
+        "Red and Green tie",
+        "All teams tie"
+      ],
+      "points": 3,
+      "answer": "Blue",
+      "explanation": "Red: 9. Blue: 10. Green: 8."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "In the stars table (Red 5 and 4, Blue 3 and 7, Green 6 and 2), team Gold won 3 stars in Round 1. How many stars must Gold win in Round 2 to have 2 more than Blue's total?",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "12"
+      ],
+      "points": 4,
+      "answer": "9",
+      "explanation": "Blue's total is 10, so Gold needs 12. Gold has 3 already, so 12 - 3 = 9."
+    },
+    {
+      "id": "c3-u8-c3-reading-tables-p13",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "In the stars table (Red 5 and 4, Blue 3 and 7, Green 6 and 2), which statement is true?",
+      "options": [
+        "Red won more in Round 2 than in Round 1",
+        "Blue's Round 2 stars are double its Round 1 stars",
+        "Green's Round 1 stars are 3 more than its Round 2 stars",
+        "All three teams together won 1 more star in Round 1 than in Round 2",
+        "All teams won the same total"
+      ],
+      "points": 5,
+      "answer": "All three teams together won 1 more star in Round 1 than in Round 2",
+      "explanation": "Round 1: 5 + 3 + 6 = 14. Round 2: 4 + 7 + 2 = 13. The other statements are false."
+    }
+  ]
+}

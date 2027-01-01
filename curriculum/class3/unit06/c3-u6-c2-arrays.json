@@ -1,0 +1,143 @@
+{
+  "id": "c3-u6-c2-arrays",
+  "class": 3,
+  "unit": 6,
+  "unitTitle": "Multiplication",
+  "ncertReference": "Raksha Bandhan (reference name only)",
+  "order": 2,
+  "title": "Arrays: rows and columns",
+  "explanation": "An array shows things in rows and columns, like eggs in a tray or windows on a building. Rows go across. Columns go up and down. If there are 3 rows and 4 things in each row, add 4 three times: 4 + 4 + 4 = 12, so 3 × 4 = 12. You can also count the columns instead. The total is the same.",
+  "altExplanation": "Picture the seats in a cinema. Every row has the same number of seats. Count the seats in one row. Then keep adding that number once for every row. If you walk around and look from the side, the rows become columns, and the total stays the same.",
+  "example": "A tray holds eggs in 2 rows with 6 eggs in each row. 6 + 6 = 12, so 2 × 6 = 12 eggs.",
+  "visual": {
+    "concrete": "Lay out 12 coins in 3 rows with 4 coins in each row.",
+    "pictorial": "Draw 3 lines of 4 dots, lined up neatly like a grid.",
+    "abstract": "3 × 4 = 12 and 4 × 3 = 12"
+  },
+  "why": {
+    "prompt": "An array has 3 rows of 4. Turn it on its side. Why is the total still 12?",
+    "answer": "Turning does not add or remove dots. Now there are 4 rows of 3, and 3 + 3 + 3 + 3 = 12."
+  },
+  "problems": [
+    {
+      "id": "c3-u6-c2-arrays-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "An array has 2 rows with 5 dots in each row. How many dots are there?",
+      "answer": "10",
+      "explanation": "5 + 5 = 10."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A tray has 2 rows of 6 eggs. How many eggs are on the tray?",
+      "answer": "12",
+      "explanation": "6 + 6 = 12."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write the repeated addition for 3 rows of 5.",
+      "answer": "5 + 5 + 5 = 15",
+      "explanation": "Each row has 5 and there are 3 rows."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "There are 4 rows of 3 stickers. How many stickers are there?",
+      "answer": "12",
+      "explanation": "3 + 3 + 3 + 3 = 12."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "An array of 12 dots has 3 equal rows. How many dots are in each row?",
+      "answer": "4",
+      "explanation": "4 + 4 + 4 = 12, so each row has 4."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A garden has 5 rows of plants with 3 plants in each row. How many plants are there?",
+      "answer": "15",
+      "explanation": "3 + 3 + 3 + 3 + 3 = 15."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "An array has 3 rows of 4. Turn it on its side. How many rows and columns does it have now, and how many dots?",
+      "answer": "4 rows of 3, and 12 dots",
+      "explanation": "Rows and columns swap, but the total stays 12."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A classroom has 6 rows of desks with 4 desks in each row. How many desks are there?",
+      "answer": "24",
+      "explanation": "4, 8, 12, 16, 20, 24."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Lina says an array of 3 rows with 5 dots in each row has 8 dots, because 3 + 5 = 8. Spot the mistake.",
+      "answer": "She added the number of rows to the number in a row. Add 5 three times: 5 + 5 + 5 = 15.",
+      "explanation": "Repeated addition adds the row size once for every row."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which addition matches an array with 4 rows of 5 dots?",
+      "options": [
+        "4 + 5",
+        "5 + 5 + 5",
+        "5 + 5 + 5 + 5",
+        "4 + 4 + 4",
+        "5 + 4 + 5"
+      ],
+      "points": 3,
+      "answer": "5 + 5 + 5 + 5",
+      "explanation": "4 rows means add the row size 5 four times."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A tray has 3 rows of 6 muffins. Sam takes one whole row. How many muffins stay on the tray?",
+      "options": [
+        "6",
+        "9",
+        "12",
+        "15",
+        "18"
+      ],
+      "points": 4,
+      "answer": "12",
+      "explanation": "Two rows are left: 6 + 6 = 12."
+    },
+    {
+      "id": "c3-u6-c2-arrays-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "One array has 3 rows and another array has 4 rows. Every row in both arrays has the same number of dots. Together they have 28 dots. How many dots are in one row?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "points": 5,
+      "answer": "4",
+      "explanation": "Together there are 3 + 4 = 7 rows. 7 rows of 4 is 28, so each row has 4."
+    }
+  ]
+}

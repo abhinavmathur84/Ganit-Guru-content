@@ -1,0 +1,143 @@
+{
+  "id": "c3-u3-c2-faces-edges-corners",
+  "class": 3,
+  "unit": 3,
+  "unitTitle": "Shapes",
+  "ncertReference": "Toy Joy; Fun with Shapes (reference name only)",
+  "order": 2,
+  "title": "Faces, edges and corners",
+  "explanation": "A face is a flat side of a solid shape. An edge is where two faces meet. A corner is where edges meet at a point. A cube has 6 faces, 12 edges and 8 corners. A cuboid, such as a brick, has the same numbers.",
+  "altExplanation": "Make a cube from clay. Press it on a table and you feel a flat side: that is a face. Run your finger along the line between two sides: that is an edge. Poke the pointy spot where lines meet: that is a corner. Now count slowly. Top and bottom have 4 corners each, so there are 8 corners. Each of the 4 top lines, 4 bottom lines and 4 standing lines is one edge, so there are 12 edges.",
+  "example": "A dice is a cube. It has 6 faces with the spots on them. You can feel 8 pointy corners with your fingers. 12 edges run between the faces.",
+  "visual": {
+    "concrete": "Take a small box. Put a red sticker on every face, a blue one on every edge and a green one on every corner. Count each colour.",
+    "pictorial": "Draw a cube. Colour the top face. Mark the 4 top corners with dots and the 4 bottom ones with crosses.",
+    "abstract": "Cube or cuboid: faces 6, edges 12, corners 8."
+  },
+  "why": {
+    "prompt": "Why does a cube have 12 edges when it has 6 faces and each face has 4 edges?",
+    "answer": "Each edge belongs to two faces. 6 faces times 4 edges is 24, but every edge is counted twice. Half of 24 is 12."
+  },
+  "problems": [
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many faces does a dice have?",
+      "answer": "6",
+      "explanation": "A dice is a cube. A cube has 6 faces."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many faces does a matchbox (a cuboid) have?",
+      "answer": "6",
+      "explanation": "A cuboid has 6 faces, just like a cube."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many corners does a cube have?",
+      "answer": "8",
+      "explanation": "4 corners on the top and 4 on the bottom. 4 + 4 = 8."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many edges does a cube have?",
+      "answer": "12",
+      "explanation": "4 edges round the top, 4 round the bottom and 4 standing up. 4 + 4 + 4 = 12."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A brick (cuboid) has 6 faces. They come in pairs that look the same. How many pairs are there?",
+      "answer": "3",
+      "explanation": "The top and bottom match, the front and back match, and the two ends match. 6 faces make 3 pairs."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Asha puts one sticker on every corner of a cube box and one sticker on every face. How many stickers does she use?",
+      "answer": "14",
+      "explanation": "A cube has 8 corners and 6 faces. 8 + 6 = 14."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A tin can is a cylinder. How many flat faces and how many corners does it have?",
+      "answer": "2 flat faces and 0 corners",
+      "explanation": "The top and bottom are flat circles. A cylinder has no pointy corners."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Ben says, 'A cube has 6 corners because it has 6 faces.' Spot the mistake.",
+      "answer": "Faces and corners are different things. A cube has 6 faces but 8 corners",
+      "explanation": "Count the corners: 4 on top and 4 on the bottom make 8."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Ravi has 3 cubes. How many faces do the 3 cubes have altogether?",
+      "answer": "18",
+      "explanation": "Each cube has 6 faces. 6 + 6 + 6 = 18."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which solid shape has no corners and no edges?",
+      "options": [
+        "cube",
+        "cylinder",
+        "cone",
+        "sphere",
+        "cuboid"
+      ],
+      "points": 3,
+      "answer": "sphere",
+      "explanation": "A sphere is smooth and round all over. A cylinder and a cone have curved edges, and a cube and cuboid have straight edges and corners."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A cube and a cuboid stand side by side. How many corners do the two shapes have altogether?",
+      "options": [
+        "8",
+        "12",
+        "14",
+        "16",
+        "20"
+      ],
+      "points": 4,
+      "answer": "16",
+      "explanation": "A cube has 8 corners and a cuboid has 8 corners. 8 + 8 = 16."
+    },
+    {
+      "id": "c3-u3-c2-faces-edges-corners-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Two cubes are stuck together face to face to make one long block. How many square faces can you still see?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "points": 5,
+      "answer": "10",
+      "explanation": "Two cubes have 12 faces. The two faces that are stuck together are hidden. 12 - 2 = 10."
+    }
+  ]
+}

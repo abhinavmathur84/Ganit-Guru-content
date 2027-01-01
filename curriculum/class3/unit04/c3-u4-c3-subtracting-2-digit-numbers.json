@@ -1,0 +1,143 @@
+{
+  "id": "c3-u4-c3-subtracting-2-digit-numbers",
+  "class": 3,
+  "unit": 4,
+  "unitTitle": "Adding and Subtracting",
+  "ncertReference": "Vacation with My Nani Maa (reference name only)",
+  "order": 3,
+  "title": "Subtracting 2-digit numbers",
+  "explanation": "To subtract, take away the tens and then the ones. For 86 - 34: 80 - 30 = 50 and 6 - 4 = 2, so the answer is 52. If there are not enough ones, open up one ten and change it into 10 ones. For 52 - 27: 52 is 4 tens and 12 ones. 12 - 7 = 5 and 40 - 20 = 20, so the answer is 25.",
+  "altExplanation": "Think of a number line again, but jump backwards. To find 71 - 26, start at 71. Jump back 20 to reach 51. Now jump back 1 more to reach 50, then 5 more to reach 45. You jumped back 20 + 1 + 5 = 26, so 71 - 26 = 45. You can also check by adding: 45 + 26 = 71.",
+  "example": "Leela has 83 beads and uses 47 of them. 83 is 8 tens and 3 ones. She cannot take 7 ones from 3 ones, so she opens a ten: 7 tens and 13 ones. 13 - 7 = 6 and 70 - 40 = 30. She has 36 beads left.",
+  "visual": {
+    "concrete": "Use 5 bundles of 10 sticks and 2 loose sticks. To take away 7 loose sticks, untie one bundle first.",
+    "pictorial": "Draw 5 bars and 2 dots. Cross out one bar and draw 10 dots in its place. Then cross out what you take away.",
+    "abstract": "52 - 27: 52 = 40 + 12. 12 - 7 = 5. 40 - 20 = 20. 20 + 5 = 25"
+  },
+  "why": {
+    "prompt": "Why can we not take 7 ones from 2 ones, and what can we do?",
+    "answer": "There are only 2 ones, so there is nothing to take 7 from. We open up a ten and swap it for 10 ones. That makes 12 ones, and now we can take 7."
+  },
+  "problems": [
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "50 - 20 = ?",
+      "answer": "30",
+      "explanation": "5 tens - 2 tens = 3 tens."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "48 - 5 = ?",
+      "answer": "43",
+      "explanation": "Only the ones change. 8 - 5 = 3."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "79 - 30 = ?",
+      "answer": "49",
+      "explanation": "Only the tens change. 7 tens - 3 tens = 4 tens."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "86 - 34 = ?",
+      "answer": "52",
+      "explanation": "Tens: 80 - 30 = 50. Ones: 6 - 4 = 2. 50 + 2 = 52."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "71 - 26 = ?",
+      "answer": "45",
+      "explanation": "71 - 20 = 51, then 51 - 6 = 45. Check: 45 + 26 = 71."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Leela has {cur}83 and buys a book for {cur}47. How much money does she have left?",
+      "answer": "{cur}36",
+      "explanation": "83 - 47: open a ten, 13 - 7 = 6 and 70 - 40 = 30. 30 + 6 = 36."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "100 - 38 = ?",
+      "answer": "62",
+      "explanation": "38 + 2 = 40 and 40 + 60 = 100, so 2 + 60 = 62."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Arun says, '52 - 27 = 35 because 7 - 2 = 5 and 5 - 2 = 3.' Spot the mistake and give the right answer.",
+      "answer": "In the ones, 2 is smaller than 7, so he cannot take 7 from 2. He must open a ten. The right answer is 25",
+      "explanation": "52 = 40 + 12. 12 - 7 = 5 and 40 - 20 = 20. 20 + 5 = 25."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A bus has 64 passengers. 28 get off and then 15 get on. How many passengers are on the bus now?",
+      "answer": "51",
+      "explanation": "64 - 28 = 36 and 36 + 15 = 51."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which subtraction has the answer 25?",
+      "options": [
+        "60 - 45",
+        "71 - 46",
+        "58 - 23",
+        "90 - 40",
+        "77 - 37"
+      ],
+      "points": 3,
+      "answer": "71 - 46",
+      "explanation": "71 - 46 = 25. The others are 15, 35, 50 and 40."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Seema has 92 stickers. She gives 18 to Tom and 25 to Uma. How many stickers does she have left?",
+      "options": [
+        "47",
+        "48",
+        "49",
+        "51",
+        "59"
+      ],
+      "points": 4,
+      "answer": "49",
+      "explanation": "She gives away 18 + 25 = 43 stickers. 92 - 43 = 49."
+    },
+    {
+      "id": "c3-u4-c3-subtracting-2-digit-numbers-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "I think of a number. I take away 27 and get 46. If I add 27 to my number instead, what do I get?",
+      "options": [
+        "73",
+        "90",
+        "100",
+        "119",
+        "127"
+      ],
+      "points": 5,
+      "answer": "100",
+      "explanation": "Work backwards: 46 + 27 = 73 is my number. Then 73 + 27 = 100."
+    }
+  ]
+}

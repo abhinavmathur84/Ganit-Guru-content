@@ -1,0 +1,127 @@
+{
+  "id": "c3-u6-c3-tables-2-5-10",
+  "class": 3,
+  "unit": 6,
+  "unitTitle": "Multiplication",
+  "ncertReference": "Raksha Bandhan (reference name only)",
+  "order": 3,
+  "title": "Tables of 2, 5 and 10",
+  "explanation": "A times table is skip counting. The 2 table counts 2, 4, 6, 8, 10 and so on; every answer is an even number. The 5 table counts 5, 10, 15, 20; every answer ends in 5 or 0. The 10 table counts 10, 20, 30; the answer is the number with a 0 after it, so 7 × 10 = 70. Learn these first, because they are the easiest.",
+  "altExplanation": "Use your hands. One hand has 5 fingers, so 6 hands have 5, 10, 15, 20, 25, 30 fingers. That is the 5 table. Each child has 10 fingers, so 3 children have 10, 20, 30. For the 2 table think of shoes: every pair is 2 shoes, so 7 pairs are 14 shoes.",
+  "example": "To find 6 × 5, count by 5 six times: 5, 10, 15, 20, 25, 30. So 6 × 5 = 30.",
+  "visual": {
+    "concrete": "Show 4 hands with 5 fingers each and count them in fives.",
+    "pictorial": "Draw a number line with 4 jumps of 5: 5, 10, 15, 20.",
+    "abstract": "4 × 5 = 20, 3 × 10 = 30, 7 × 2 = 14"
+  },
+  "why": {
+    "prompt": "Why does every answer in the 10 table end in 0?",
+    "answer": "Each jump adds a whole ten, and a ten has 0 ones. So the ones digit is always 0."
+  },
+  "problems": [
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 2 × 7?",
+      "answer": "14",
+      "explanation": "Count by 2s seven times: 2, 4, 6, 8, 10, 12, 14."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 5 × 4?",
+      "answer": "20",
+      "explanation": "5, 10, 15, 20."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 10 × 3?",
+      "answer": "30",
+      "explanation": "Three tens make 30."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 5 × 8?",
+      "answer": "40",
+      "explanation": "Count by 5s eight times: 5, 10, 15, 20, 25, 30, 35, 40."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 9 × 2?",
+      "answer": "18",
+      "explanation": "Double 9 is 18."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A packet has 10 stickers. How many stickers are in 6 packets?",
+      "answer": "60",
+      "explanation": "Six tens make 60."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A ticket costs {cur}5. How much do 7 tickets cost?",
+      "answer": "{cur}35",
+      "explanation": "5, 10, 15, 20, 25, 30, 35."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Kabir says 7 × 10 = 17. Spot the mistake.",
+      "answer": "He added 7 + 10. Seven groups of 10 is 70.",
+      "explanation": "Multiplying by 10 puts a 0 after the number: 70."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p9",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Is 35 in the 2 table, the 5 table or the 10 table? Which multiplication gives it?",
+      "answer": "The 5 table: 7 × 5 = 35",
+      "explanation": "35 ends in 5 so it is in the 5 table only. It is odd, so not in the 2 table, and it does not end in 0."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number is in both the 2 table and the 5 table?",
+      "options": [
+        "12",
+        "15",
+        "18",
+        "20",
+        "25"
+      ],
+      "points": 3,
+      "answer": "20",
+      "explanation": "20 = 10 × 2 and 20 = 4 × 5. The others are in only one of the tables."
+    },
+    {
+      "id": "c3-u6-c3-tables-2-5-10-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Mina has 6 coins worth {cur}5 each and 2 coins worth {cur}10 each. How much money does she have?",
+      "options": [
+        "{cur}40",
+        "{cur}45",
+        "{cur}50",
+        "{cur}55",
+        "{cur}60"
+      ],
+      "points": 4,
+      "answer": "{cur}50",
+      "explanation": "6 × 5 = 30 and 2 × 10 = 20. 30 + 20 = 50."
+    }
+  ]
+}

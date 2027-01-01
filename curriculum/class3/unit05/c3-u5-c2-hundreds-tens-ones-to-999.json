@@ -1,0 +1,143 @@
+{
+  "id": "c3-u5-c2-hundreds-tens-ones-to-999",
+  "class": 3,
+  "unit": 5,
+  "unitTitle": "Numbers to 1000",
+  "ncertReference": "House of Hundreds - I and II (reference name only)",
+  "order": 2,
+  "title": "Hundreds, tens and ones up to 999",
+  "explanation": "A 3-digit number has hundreds, tens and ones. In 347 the 3 is 3 hundreds (300), the 4 is 4 tens (40) and the 7 is 7 ones (7). So 347 = 300 + 40 + 7. A zero means there are none in that place. In 805 there are 8 hundreds, 0 tens and 5 ones.",
+  "altExplanation": "Think of money-style blocks. A flat block is 100, a long rod is 10 and a small cube is 1. To show 347 you need 3 flat blocks, 4 rods and 7 small cubes. If you need 10 small cubes, swap them for 1 rod. If you need 10 rods, swap them for 1 flat block. The place a block sits in tells its value.",
+  "example": "Meena packs pencils in boxes of 100 and bundles of 10. She has 4 boxes, 7 bundles and 3 loose pencils. That is 400 + 70 + 3 = 473 pencils.",
+  "visual": {
+    "concrete": "Use flat blocks for 100, rods for 10 and small cubes for 1. Build 347 and swap blocks when you can.",
+    "pictorial": "Draw a big square for each hundred, a bar for each ten and a dot for each one.",
+    "abstract": "347 = 3 hundreds + 4 tens + 7 ones = 300 + 40 + 7"
+  },
+  "why": {
+    "prompt": "Why do we write 406 and not 46 for four hundred and six?",
+    "answer": "The 0 holds the tens place. Without it, the 4 would sit in the tens place and mean 40, not 400."
+  },
+  "problems": [
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many hundreds, tens and ones are in 347?",
+      "answer": "3 hundreds, 4 tens and 7 ones",
+      "explanation": "347 = 300 + 40 + 7."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write the number: 5 hundreds, 2 tens and 8 ones.",
+      "answer": "528",
+      "explanation": "500 + 20 + 8 = 528."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write the number: 400 + 60 + 1.",
+      "answer": "461",
+      "explanation": "4 hundreds, 6 tens and 1 one make 461."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Break 805 into hundreds, tens and ones.",
+      "answer": "8 hundreds, 0 tens and 5 ones. 805 = 800 + 5",
+      "explanation": "There are no tens, so the tens place holds a 0."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "In 629, what is the value of the digit 2?",
+      "answer": "20",
+      "explanation": "The 2 is in the tens place, so it is worth 2 tens, or 20."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Meena has 4 boxes of 100 pencils, 7 bundles of 10 pencils and 3 loose pencils. How many pencils does she have?",
+      "answer": "473",
+      "explanation": "400 + 70 + 3 = 473."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "What is 10 more than 395?",
+      "answer": "405",
+      "explanation": "395 + 10: the 9 tens become 10 tens, which makes one more hundred. So 395 + 10 = 405."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sia wrote 'four hundred and six' as 4006. Spot the mistake.",
+      "answer": "There are 4 hundreds, no tens and 6 ones. The number has only 3 digits, so it is 406",
+      "explanation": "4006 means 4 thousands. The right number is 400 + 6 = 406."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Use the digits 3, 0 and 7 once each. What are the biggest and the smallest 3-digit numbers you can make?",
+      "answer": "The biggest is 730 and the smallest is 307",
+      "explanation": "A 3-digit number cannot start with 0. Biggest: 7, then 3, then 0. Smallest: 3, then 0, then 7."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these numbers has a 6 in the tens place?",
+      "options": [
+        "623",
+        "106",
+        "846",
+        "600",
+        "462"
+      ],
+      "points": 3,
+      "answer": "462",
+      "explanation": "462 has 4 hundreds, 6 tens and 2 ones. In the others, the tens digit is 2, 0, 4 and 0."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A 3-digit number has 0 in the tens place. Its digits add up to 10, and the hundreds digit is 4 more than the ones digit. What is the number?",
+      "options": [
+        "505",
+        "604",
+        "703",
+        "802",
+        "901"
+      ],
+      "points": 4,
+      "answer": "703",
+      "explanation": "The digits are 7, 0 and 3: 7 + 0 + 3 = 10 and 7 is 4 more than 3. The others have a difference of 0, 2, 6 and 8."
+    },
+    {
+      "id": "c3-u5-c2-hundreds-tens-ones-to-999-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The digits of a 3-digit number add up to 20. What is the smallest number this can be?",
+      "options": [
+        "299",
+        "389",
+        "398",
+        "479",
+        "992"
+      ],
+      "points": 5,
+      "answer": "299",
+      "explanation": "A hundreds digit of 1 would need the other two digits to add to 19, which is too big since 9 + 9 = 18. So the hundreds digit is 2 and the rest are 9 and 9. The number is 299."
+    }
+  ]
+}

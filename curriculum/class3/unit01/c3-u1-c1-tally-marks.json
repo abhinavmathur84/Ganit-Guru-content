@@ -1,0 +1,119 @@
+{
+  "id": "c3-u1-c1-tally-marks",
+  "class": 3,
+  "unit": 1,
+  "unitTitle": "Counting and Comparing",
+  "ncertReference": "What's in a Name? (reference name only)",
+  "order": 1,
+  "title": "Tally marks: counting fast with bundles of 5",
+  "explanation": "A tally mark is a quick line you draw while you count. Draw one line for each thing you count. When you reach the fifth thing, draw a line across the four lines, like a gate. That makes one bundle of 5. To find the total, count the bundles by 5s and then add the single lines.",
+  "example": "You count 8 birds on a wall. Draw 1 bundle of 5 and then 3 single lines. 5, then 6, 7, 8. The total is 8.",
+  "altExplanation": "Think of a farm gate made of 4 posts with one bar across them. One full gate holds 5 cows. To count the cows, count the full gates by 5s: 5, 10, 15. Then walk past the cows standing outside the gate and add them one by one: 16, 17, 18.",
+  "visual": {
+    "concrete": "Put 8 pebbles on the floor. Move 5 into one group and tie them with a string.",
+    "pictorial": "Draw a bundle of 5 (four lines and one gate line) and 3 single lines next to it.",
+    "abstract": "5 + 3 = 8"
+  },
+  "why": {
+    "prompt": "Why do we make bundles of 5 and not just draw 30 single lines?",
+    "answer": "Bundles are quicker to count and easier to check. You count 5, 10, 15 instead of every line."
+  },
+  "problems": [
+    {
+      "id": "c3-u1-c1-tally-marks-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "You want to show 6 with tally marks. How many bundles of 5 and how many single lines do you draw?",
+      "answer": "1 bundle of 5 and 1 single line",
+      "explanation": "6 = 5 + 1, so one bundle and one single line."
+    },
+    {
+      "id": "c3-u1-c1-tally-marks-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A tally has 1 bundle of 5 and 3 single lines. What number is it?",
+      "answer": "8",
+      "explanation": "5 + 3 = 8."
+    },
+    {
+      "id": "c3-u1-c1-tally-marks-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A tally has 2 bundles of 5 and no single lines. What number is it?",
+      "answer": "10",
+      "explanation": "5 + 5 = 10."
+    },
+    {
+      "id": "c3-u1-c1-tally-marks-p4",
+      "level": "core",
+      "type": "word",
+      "prompt": "Riya counted crows. Her tally has 3 bundles of 5 and 4 single lines. How many crows did she see?",
+      "answer": "19",
+      "explanation": "3 bundles is 5, 10, 15. Then 4 more is 19."
+    },
+    {
+      "id": "c3-u1-c1-tally-marks-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Show 17 with tally marks. How many bundles of 5 and how many single lines?",
+      "answer": "3 bundles of 5 and 2 single lines",
+      "explanation": "3 bundles is 15. 15 + 2 = 17."
+    },
+    {
+      "id": "c3-u1-c1-tally-marks-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "In a class vote, Mango got 12 tally marks and Banana got 9. Which fruit won and by how many votes?",
+      "answer": "Mango won by 3 votes",
+      "explanation": "12 is more than 9. 12 - 9 = 3."
+    },
+    {
+      "id": "c3-u1-c1-tally-marks-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Red cars: 4 bundles of 5 and 2 single lines. Blue cars: 3 bundles of 5 and 8 single lines. Which colour has more cars and by how many?",
+      "answer": "Blue has 1 more car",
+      "explanation": "Red is 20 + 2 = 22. Blue is 15 + 8 = 23. 23 is 1 more than 22."
+    },
+    {
+      "id": "c3-u1-c1-tally-marks-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tom drew 3 bundles of 5 and 3 single lines. He said 'That is 3 + 3 = 6.' Spot the mistake and give the right number.",
+      "answer": "18. Tom counted each bundle as 1 instead of 5",
+      "explanation": "Each bundle is 5. 3 bundles is 15. 15 + 3 = 18."
+    },
+    {
+      "id": "c3-u1-c1-tally-marks-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A tally has 7 bundles of 5 and 3 single lines. Ravi crosses out 9 lines by mistake. How many lines are left?",
+      "options": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ],
+      "points": 3,
+      "answer": "29",
+      "explanation": "7 bundles is 35. 35 + 3 = 38. 38 - 9 = 29."
+    },
+    {
+      "id": "c3-u1-c1-tally-marks-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "On Monday Sia drew 1 bundle of 5 and 2 single lines. On Tuesday she drew double the number of lines. How many lines did she draw on Tuesday?",
+      "options": [
+        "10",
+        "12",
+        "14",
+        "16",
+        "17"
+      ],
+      "points": 4,
+      "answer": "14",
+      "explanation": "Monday is 5 + 2 = 7. Double of 7 is 14."
+    }
+  ]
+}

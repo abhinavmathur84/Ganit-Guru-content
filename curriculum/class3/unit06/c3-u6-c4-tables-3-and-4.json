@@ -1,0 +1,143 @@
+{
+  "id": "c3-u6-c4-tables-3-and-4",
+  "class": 3,
+  "unit": 6,
+  "unitTitle": "Multiplication",
+  "ncertReference": "Raksha Bandhan (reference name only)",
+  "order": 4,
+  "title": "Tables of 3 and 4",
+  "explanation": "The 3 table counts 3, 6, 9, 12, 15, 18, 21, 24, 27, 30. The 4 table counts 4, 8, 12, 16, 20, 24, 28, 32, 36, 40. Here is a trick for 4s: double the number, then double again. For 4 × 6, double 6 is 12, and double 12 is 24. So 4 × 6 = 24.",
+  "altExplanation": "A tricycle has 3 wheels. Count wheels on 5 tricycles: 3, 6, 9, 12, 15. A car has 4 wheels. Count wheels on 3 cars: 4, 8, 12. Keep a picture in your head and count the jumps. If you forget a fact, find one you know and add the group once more, such as 3 × 5 = 15, so 3 × 6 = 15 + 3 = 18.",
+  "example": "To find 4 × 7: double 7 is 14, and double 14 is 28. So 4 × 7 = 28.",
+  "visual": {
+    "concrete": "Put 8 counters in 4 rows of 2 so each row is a pair. Check 4 × 2 = 8. Then try groups of 3 and groups of 4.",
+    "pictorial": "Draw 4 cars with 4 wheels each, or 3 tricycles with 3 wheels each, and count the wheels.",
+    "abstract": "3 × 4 = 12 and 4 × 3 = 12"
+  },
+  "why": {
+    "prompt": "Why is 4 × 6 the same as double 6 and then double again?",
+    "answer": "4 groups is 2 groups plus 2 groups. Doubling 6 gives 2 groups (12), and doubling again gives 4 groups (24)."
+  },
+  "problems": [
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 3 × 4?",
+      "answer": "12",
+      "explanation": "3 + 3 + 3 + 3 = 12 or 4 + 4 + 4 = 12."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 4 × 2?",
+      "answer": "8",
+      "explanation": "2 + 2 + 2 + 2 = 8."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 3 × 5?",
+      "answer": "15",
+      "explanation": "5 + 5 + 5 = 15."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 4 × 6?",
+      "answer": "24",
+      "explanation": "Double 6 is 12, double 12 is 24."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 3 × 8?",
+      "answer": "24",
+      "explanation": "Count by 3s: 3, 6, 9, 12, 15, 18, 21, 24."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A car has 4 wheels. How many wheels are on 7 cars?",
+      "answer": "28",
+      "explanation": "Double 7 is 14, double 14 is 28."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Use double and double again to find 4 × 9.",
+      "answer": "36",
+      "explanation": "Double 9 is 18, double 18 is 36."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Isha writes the 3 table as 3, 6, 9, 11, 15. Spot the mistake.",
+      "answer": "11 is wrong. 9 + 3 = 12, so the table goes 3, 6, 9, 12, 15.",
+      "explanation": "Each step adds 3."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Zoya buys 9 boxes of pens. Each box has 3 pens. How many pens does she have?",
+      "answer": "27",
+      "explanation": "Count by 3s nine times: 3, 6, 9, 12, 15, 18, 21, 24, 27."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A shop sells pens in packs of 3. Pia buys 6 packs. How many pens does she get?",
+      "options": [
+        "9",
+        "15",
+        "18",
+        "21",
+        "24"
+      ],
+      "points": 3,
+      "answer": "18",
+      "explanation": "6 × 3: 3, 6, 9, 12, 15, 18."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Anil counts by 4s starting from 0 and lands on 36. How many jumps did he make?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "points": 4,
+      "answer": "9",
+      "explanation": "4 × 9 = 36. Check: 4 × 8 = 32 and 4 × 10 = 40."
+    },
+    {
+      "id": "c3-u6-c4-tables-3-and-4-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is the smallest number above 0 that is in both the 3 table and the 4 table?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "16",
+        "24"
+      ],
+      "points": 5,
+      "answer": "12",
+      "explanation": "The 3 table has 3, 6, 9, 12. The 4 table has 4, 8, 12. The first number in both lists is 12."
+    }
+  ]
+}

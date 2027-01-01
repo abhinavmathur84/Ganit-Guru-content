@@ -1,0 +1,143 @@
+{
+  "id": "c3-u7-c3-half-and-double",
+  "class": 3,
+  "unit": 7,
+  "unitTitle": "Halves and Quarters",
+  "ncertReference": "Fair Share (reference name only)",
+  "order": 3,
+  "title": "Half and double",
+  "explanation": "To double a number, add it to itself. Double 6 is 6 + 6 = 12. To halve a number, split it into two equal parts. Half of 12 is 6. Double and half are opposites: they undo each other. Double 6 is 12, and half of 12 is 6 again.",
+  "altExplanation": "Stand a number in front of a mirror. You see the number and its reflection, so double 7 is 7 and 7, which is 14. Now cut the 14 down the middle. You get back to 7. To double a big number, double the tens and the ones separately: double 15 is 10 + 10 and 5 + 5, so 20 + 10 = 30.",
+  "example": "Raj reads 12 pages on Monday and double that on Tuesday. Double 12 is 24 pages on Tuesday.",
+  "visual": {
+    "concrete": "Make a pile of 6 counters. Make another pile that matches it. Count them all: 12.",
+    "pictorial": "Draw 6 dots on the left and 6 dots on the right of a line, like a mirror.",
+    "abstract": "Double 6 = 12, half of 12 = 6"
+  },
+  "why": {
+    "prompt": "Why does half of a doubled number take you back to the start?",
+    "answer": "Doubling makes 2 equal parts. Halving takes away one of those two parts, so you are back to the number you began with."
+  },
+  "problems": [
+    {
+      "id": "c3-u7-c3-half-and-double-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is double 5?",
+      "answer": "10",
+      "explanation": "5 + 5 = 10."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is double 8?",
+      "answer": "16",
+      "explanation": "8 + 8 = 16."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is half of 14?",
+      "answer": "7",
+      "explanation": "7 + 7 = 14."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is double 15?",
+      "answer": "30",
+      "explanation": "10 + 10 = 20 and 5 + 5 = 10. 20 + 10 = 30."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is half of 30?",
+      "answer": "15",
+      "explanation": "15 + 15 = 30."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A pen costs {cur}6. A pen set costs double that. How much does the pen set cost?",
+      "answer": "{cur}12",
+      "explanation": "Double 6 is 12."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Raj reads 12 pages on Monday. On Tuesday he reads double that. How many pages does he read on the two days together?",
+      "answer": "36",
+      "explanation": "Tuesday is 24. 12 + 24 = 36."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tia says double 30 is 33, because she added 3. Spot the mistake.",
+      "answer": "She added 3. Doubling means 30 + 30 = 60.",
+      "explanation": "Double means add the number to itself."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p9",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "I think of a number and double it. The answer is 26. What is my number?",
+      "answer": "13",
+      "explanation": "Half of 26 is 13, and 13 + 13 = 26."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number is double 17?",
+      "options": [
+        "27",
+        "32",
+        "34",
+        "37",
+        "43"
+      ],
+      "points": 3,
+      "answer": "34",
+      "explanation": "17 + 17 = 34."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Jo doubles a number and then adds 4. The answer is 20. Which number did Jo start with?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "10",
+        "12"
+      ],
+      "points": 4,
+      "answer": "8",
+      "explanation": "20 - 4 = 16. Half of 16 is 8. Check: double 8 is 16 and 16 + 4 = 20."
+    },
+    {
+      "id": "c3-u7-c3-half-and-double-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A number is doubled and then doubled again. The answer is 36. What was the number?",
+      "options": [
+        "6",
+        "8",
+        "9",
+        "12",
+        "18"
+      ],
+      "points": 5,
+      "answer": "9",
+      "explanation": "Half of 36 is 18, and half of 18 is 9. Check: double 9 is 18, double 18 is 36."
+    }
+  ]
+}

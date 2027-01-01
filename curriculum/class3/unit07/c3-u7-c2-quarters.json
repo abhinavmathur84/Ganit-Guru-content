@@ -1,0 +1,143 @@
+{
+  "id": "c3-u7-c2-quarters",
+  "class": 3,
+  "unit": 7,
+  "unitTitle": "Halves and Quarters",
+  "ncertReference": "Fair Share (reference name only)",
+  "order": 2,
+  "title": "Quarters: four equal parts",
+  "explanation": "A quarter is one of four equal parts. Four quarters make one whole. You can find quarters by cutting something in half, and then cutting each half in half again. A quarter of 8 is 2, because 2 + 2 + 2 + 2 = 8. We write one quarter as 1/4.",
+  "altExplanation": "Think of sharing fairly among 4 friends. If each friend gets the same amount, each gets one quarter. To find a quarter of 12, share 12 sweets into 4 equal piles. Each pile has 3, so a quarter of 12 is 3. A quarter is also half of a half.",
+  "example": "A pizza is cut into 4 equal slices. Asha eats 1 slice, so she eats one quarter of the pizza.",
+  "visual": {
+    "concrete": "Fold a paper in half, then fold it in half again. Open it: you see 4 equal parts.",
+    "pictorial": "Draw a square and two lines through the middle to make 4 equal boxes. Colour one.",
+    "abstract": "A quarter of 12 = 3 because 3 + 3 + 3 + 3 = 12"
+  },
+  "why": {
+    "prompt": "Why is a quarter half of a half?",
+    "answer": "Half splits the whole into 2 parts. Splitting each half into 2 makes 4 parts, and each of them is a quarter."
+  },
+  "problems": [
+    {
+      "id": "c3-u7-c2-quarters-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many quarters make one whole?",
+      "answer": "4",
+      "explanation": "Four equal parts make a whole."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is a quarter of 4?",
+      "answer": "1",
+      "explanation": "1 + 1 + 1 + 1 = 4."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is a quarter of 8?",
+      "answer": "2",
+      "explanation": "2 + 2 + 2 + 2 = 8."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is a quarter of 12?",
+      "answer": "3",
+      "explanation": "3 + 3 + 3 + 3 = 12."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is a quarter of 20?",
+      "answer": "5",
+      "explanation": "5 + 5 + 5 + 5 = 20."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A pizza is cut into 4 equal slices. Asha eats 1 slice. What part of the pizza did she eat?",
+      "answer": "One quarter",
+      "explanation": "1 of 4 equal parts is a quarter."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Bilal shares 16 sweets equally among 4 friends. How many sweets does each friend get?",
+      "answer": "4",
+      "explanation": "A quarter of 16 is 4."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "What part do you get if you take half of a half?",
+      "answer": "A quarter",
+      "explanation": "Two halving steps make 4 equal parts."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "A cake is cut into 4 pieces, but one piece is much bigger. Dia says every piece is a quarter. Is she right?",
+      "answer": "No. Quarters must be 4 equal parts.",
+      "explanation": "The pieces are not the same size, so they are not quarters."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is a quarter of 24?",
+      "options": [
+        "4",
+        "6",
+        "8",
+        "12",
+        "20"
+      ],
+      "points": 3,
+      "answer": "6",
+      "explanation": "6 + 6 + 6 + 6 = 24."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Mia has 12 apples. She gives a quarter to Zed and a quarter to Lia. How many apples does she have left?",
+      "options": [
+        "3",
+        "6",
+        "8",
+        "9",
+        "10"
+      ],
+      "points": 4,
+      "answer": "6",
+      "explanation": "A quarter of 12 is 3. She gives away 3 + 3 = 6, so 6 are left."
+    },
+    {
+      "id": "c3-u7-c2-quarters-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A quarter of a number is 5. What is half of the same number?",
+      "options": [
+        "5",
+        "8",
+        "10",
+        "15",
+        "20"
+      ],
+      "points": 5,
+      "answer": "10",
+      "explanation": "The number is 4 × 5 = 20. Half of 20 is 10."
+    }
+  ]
+}
