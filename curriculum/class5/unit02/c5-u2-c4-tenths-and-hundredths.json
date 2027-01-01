@@ -1,0 +1,143 @@
+{
+  "id": "c5-u2-c4-tenths-and-hundredths",
+  "class": 5,
+  "unit": 2,
+  "unitTitle": "Fractions",
+  "ncertReference": "Fractions (reference name only)",
+  "order": 4,
+  "title": "Tenths and hundredths",
+  "explanation": "A tenth is one of 10 equal parts of a whole: 1/10 = 0.1. A hundredth is one of 100 equal parts: 1/100 = 0.01. The dot is called the decimal point. The first digit after it is tenths and the second is hundredths. 3/10 = 0.3 and 45/100 = 0.45. Also 0.45 = 4 tenths and 5 hundredths = 45 hundredths. Money and length use this: 1 metre = 100 centimetres, so 35 cm = 0.35 m. Rs 1 = 100 paise.",
+  "altExplanation": "Picture a 10 by 10 square grid of 100 small squares. One full column of 10 squares is 1 tenth (0.1). One single small square is 1 hundredth (0.01). To show 0.45, colour 4 full columns and 5 more squares, which is 45 squares out of 100. A number like 2.5 is 2 wholes and 5 tenths.",
+  "example": "A pencil is 17 cm long. One metre is 100 cm, so the pencil is 17/100 of a metre, which is 0.17 m.",
+  "visual": {
+    "concrete": "Use a 10 by 10 square of grid paper. Colour 4 columns and 5 extra squares to show 0.45.",
+    "pictorial": "Draw a number line from 0 to 1 with 10 steps. Mark 0.1, 0.2, and so on. Zoom into 0.3 to 0.4 with 10 smaller steps.",
+    "abstract": "45/100 = 0.45 = 4 tenths + 5 hundredths"
+  },
+  "why": {
+    "prompt": "Why is 0.4 greater than 0.25 when 4 is less than 25?",
+    "answer": "0.4 is 4 tenths and a tenth is 10 hundredths, so 0.4 = 0.40 = 40 hundredths. 0.25 is only 25 hundredths. Compare after giving both the same number of places."
+  },
+  "problems": [
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write 3/10 as a decimal.",
+      "answer": "0.3",
+      "explanation": "3 tenths = 0.3."
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write 0.7 as a fraction.",
+      "answer": "7/10",
+      "explanation": "0.7 is 7 tenths."
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write 45/100 as a decimal.",
+      "answer": "0.45",
+      "explanation": "45 hundredths = 0.45."
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 0.06 as a fraction.",
+      "answer": "6/100",
+      "explanation": "0.06 has 0 tenths and 6 hundredths, which is 6/100."
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 2 and 5 tenths as a decimal.",
+      "answer": "2.5",
+      "explanation": "2 wholes and 5 tenths is 2.5."
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A pencil is 17 cm long. Write its length in metres as a decimal.",
+      "answer": "0.17",
+      "explanation": "1 m = 100 cm, so 17 cm = 17/100 m = 0.17 m."
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Which is greater, 0.5 or 0.35?",
+      "answer": "0.5",
+      "explanation": "0.5 = 0.50 = 50 hundredths, which is more than 35 hundredths."
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Isha says, \"0.4 is less than 0.25 because 4 is less than 25.\" Spot the mistake.",
+      "answer": "0.4 is 4 tenths, which is 0.40 or 40 hundredths. 0.25 is 25 hundredths. So 0.4 is greater than 0.25.",
+      "explanation": "You must compare digits in the same places, not the whole digits after the point."
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A bottle holds 0.6 litre of water and a glass holds 0.25 litre. How much more does the bottle hold?",
+      "answer": "0.35",
+      "explanation": "0.6 = 0.60. 0.60 - 0.25 = 0.35 litre."
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these is equal to 0.3?",
+      "answer": "30/100",
+      "explanation": "0.3 = 3 tenths = 30 hundredths = 30/100. The fraction 3/100 is 0.03 and 30/10 is 3.",
+      "options": [
+        "3/100",
+        "30/10",
+        "30/100",
+        "3/3",
+        "0.03"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many hundredths make 1.2?",
+      "answer": "120",
+      "explanation": "1 whole = 100 hundredths and 0.2 = 20 hundredths. 100 + 20 = 120.",
+      "options": [
+        "12",
+        "20",
+        "102",
+        "120",
+        "1200"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u2-c4-tenths-and-hundredths-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many numbers with two digits after the decimal point (hundredths) lie strictly between 0.3 and 0.4?",
+      "answer": "9",
+      "explanation": "They are 0.31, 0.32, 0.33, 0.34, 0.35, 0.36, 0.37, 0.38 and 0.39. That is 9 numbers.",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "99"
+      ],
+      "points": 5
+    }
+  ]
+}

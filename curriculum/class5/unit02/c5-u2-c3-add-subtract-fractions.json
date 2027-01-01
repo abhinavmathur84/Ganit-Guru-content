@@ -1,0 +1,143 @@
+{
+  "id": "c5-u2-c3-add-subtract-fractions",
+  "class": 5,
+  "unit": 2,
+  "unitTitle": "Fractions",
+  "ncertReference": "Fractions (reference name only)",
+  "order": 3,
+  "title": "Adding and subtracting fractions",
+  "explanation": "When the bottom numbers are the same, add or subtract the top numbers and keep the bottom number: 2/7 + 3/7 = 5/7. The pieces are the same size, so you only count them. When the bottom numbers are different, first change both fractions to equivalent fractions with the same bottom number. 1/3 + 1/4: use 12. 1/3 = 4/12 and 1/4 = 3/12. So 4/12 + 3/12 = 7/12.",
+  "altExplanation": "Think of a chocolate bar. You can only add pieces that are the same size, so make all the pieces the same size first. Adding halves and quarters? Cut the halves into quarters first. 1/2 + 1/4 = 2/4 + 1/4 = 3/4. If the answer has more top than bottom, like 19/12, it is more than 1 whole: 19/12 = 1 and 7/12.",
+  "example": "Nisha ate 1/3 of a cake and Om ate 1/4. Together: 4/12 + 3/12 = 7/12 of the cake.",
+  "visual": {
+    "concrete": "Use two strips cut into thirds and quarters. Cut both into twelfths so that the pieces match, then count them.",
+    "pictorial": "Draw a bar split into 12 parts. Shade 4 parts for 1/3 and 3 more parts for 1/4.",
+    "abstract": "1/3 + 1/4 = 4/12 + 3/12 = 7/12"
+  },
+  "why": {
+    "prompt": "Why do we not add the bottom numbers, as in 1/3 + 1/4 = 2/7?",
+    "answer": "The bottom number tells the size of the pieces. Adding pieces does not change their size. 2/7 is even smaller than 1/3, so it cannot be the sum of two fractions that are each more than 1/5."
+  },
+  "problems": [
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "2/7 + 3/7 = ?",
+      "answer": "5/7",
+      "explanation": "The pieces are sevenths. 2 + 3 = 5."
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "5/8 - 2/8 = ?",
+      "answer": "3/8",
+      "explanation": "The pieces are eighths. 5 - 2 = 3."
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "1 - 1/4 = ? (Think of 1 as 4/4.)",
+      "answer": "3/4",
+      "explanation": "4/4 - 1/4 = 3/4."
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "1/2 + 1/4 = ?",
+      "answer": "3/4",
+      "explanation": "1/2 = 2/4. 2/4 + 1/4 = 3/4."
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "2/3 - 1/6 = ? (simplest form)",
+      "answer": "1/2",
+      "explanation": "2/3 = 4/6. 4/6 - 1/6 = 3/6 = 1/2."
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Nisha ate 1/3 of a cake and Om ate 1/4 of the same cake. What fraction did they eat together?",
+      "answer": "7/12",
+      "explanation": "1/3 = 4/12 and 1/4 = 3/12. 4/12 + 3/12 = 7/12."
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "3/4 + 5/6 = ? (write as a whole number and a fraction, like 1 1/2)",
+      "answer": "1 7/12",
+      "explanation": "3/4 = 9/12 and 5/6 = 10/12. 9/12 + 10/12 = 19/12 = 1 and 7/12."
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Eli says, \"1/3 + 1/4 = 2/7 because 1 + 1 = 2 and 3 + 4 = 7.\" Spot the mistake.",
+      "answer": "The bottom numbers tell the size of the pieces and must not be added. Thirds and quarters must first be changed to twelfths: 4/12 + 3/12 = 7/12.",
+      "explanation": "2/7 is smaller than 1/3, but adding a fraction should make the amount bigger."
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A jug has 5/6 litre of juice. Sam pours out 1/2 litre. How much juice is left, in simplest form?",
+      "answer": "1/3",
+      "explanation": "1/2 = 3/6. 5/6 - 3/6 = 2/6 = 1/3."
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "1/2 + 1/2 + 1/4 = ?",
+      "answer": "1 1/4",
+      "explanation": "1/2 + 1/2 = 1 whole, and 1 + 1/4 = 1 1/4.",
+      "options": [
+        "3/4",
+        "1",
+        "1 1/4",
+        "1 1/2",
+        "2"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "1/2 + 1/3 + 1/6 = ?",
+      "answer": "1",
+      "explanation": "Use 6 as the bottom number: 3/6 + 2/6 + 1/6 = 6/6 = 1.",
+      "options": [
+        "1/2",
+        "2/3",
+        "5/6",
+        "1",
+        "1 1/6"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u2-c3-add-subtract-fractions-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Anu reads 1/3 of a book on Monday, 1/4 on Tuesday and 1/6 on Wednesday. What fraction of the book is left?",
+      "answer": "1/4",
+      "explanation": "With 12 as the bottom number: 4/12 + 3/12 + 2/12 = 9/12 read. 12/12 - 9/12 = 3/12 = 1/4 left.",
+      "options": [
+        "1/6",
+        "1/4",
+        "1/3",
+        "5/12",
+        "3/4"
+      ],
+      "points": 5
+    }
+  ]
+}

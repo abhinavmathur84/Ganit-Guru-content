@@ -1,0 +1,143 @@
+{
+  "id": "c5-u3-c2-measuring-and-types-of-angles",
+  "class": 5,
+  "unit": 3,
+  "unitTitle": "Angles and Shapes",
+  "ncertReference": "Angles as Turns (reference name only)",
+  "order": 2,
+  "title": "Measuring angles and kinds of angles",
+  "explanation": "We measure angles in degrees using a protractor. An angle smaller than 90° is acute. An angle of exactly 90° is a right angle. An angle between 90° and 180° is obtuse. An angle of exactly 180° is a straight angle. An angle more than 180° is a reflex angle. Angles on a straight line add up to 180°. The three angles of a triangle add up to 180°. The angles around a point add up to 360°.",
+  "altExplanation": "To use a protractor: put its centre mark on the corner of the angle. Line up its zero line with one arm. Read the number where the other arm crosses the scale, using the scale that starts at 0 on your arm. Check it makes sense: a wide angle should not read 40°.",
+  "example": "A door opens 25° and then 40° more. The angle is 25 + 40 = 65°, which is an acute angle.",
+  "visual": {
+    "concrete": "Use two strips of card joined by a paper fastener. Open them a little, to a corner of a book, and very wide, and name each angle.",
+    "pictorial": "Draw an acute, a right and an obtuse angle. Label each with its kind.",
+    "abstract": "Straight line: 110° + ? = 180°, so ? = 70°"
+  },
+  "why": {
+    "prompt": "Why must the angles of a triangle add up to 180°?",
+    "answer": "If you cut off the three corners of a paper triangle and put them side by side with the points together, they make a straight line. A straight line is 180°."
+  },
+  "problems": [
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Is a 45° angle acute, right or obtuse?",
+      "answer": "acute",
+      "explanation": "It is less than 90°."
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Is a 120° angle acute, right or obtuse?",
+      "answer": "obtuse",
+      "explanation": "It is between 90° and 180°."
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Is a 90° angle acute, right or obtuse?",
+      "answer": "right",
+      "explanation": "90° is exactly a quarter turn, a right angle."
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Two angles lie on a straight line. One is 110°. How many degrees is the other?",
+      "answer": "70",
+      "explanation": "180 - 110 = 70."
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "An angle of 90° is split into two parts. One part is 35°. How many degrees is the other?",
+      "answer": "55",
+      "explanation": "90 - 35 = 55."
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A door opens 25° and then 40° more. How many degrees is it open now?",
+      "answer": "65",
+      "explanation": "25 + 40 = 65."
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A triangle has two angles of 50° and 60°. How many degrees is the third angle?",
+      "answer": "70",
+      "explanation": "The angles add up to 180°. 50 + 60 = 110 and 180 - 110 = 70."
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Noor measures an angle that is clearly wider than a right angle and reads 40°. Spot the mistake.",
+      "answer": "A wider-than-right angle must be more than 90°, so 40° is wrong. She read the wrong scale on the protractor. The right reading is 140°.",
+      "explanation": "40 and 140 add up to 180, the two scales on a protractor."
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "The minute hand of a clock makes one full turn in an hour. How many right angles is that?",
+      "answer": "4",
+      "explanation": "A full turn is 360° and each right angle is 90°. 360 / 90 = 4."
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these angles is obtuse?",
+      "answer": "95°",
+      "explanation": "An obtuse angle is between 90° and 180°. Only 95° is in that range. 89° is acute, 90° is right, 180° is straight and 270° is reflex.",
+      "options": [
+        "89°",
+        "90°",
+        "95°",
+        "180°",
+        "270°"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Two angles on a straight line are such that one is twice the other. How many degrees is the smaller angle?",
+      "answer": "60",
+      "explanation": "Three equal parts make 180°, so each part is 60°. The smaller angle is 60° and the larger is 120°.",
+      "options": [
+        "30",
+        "45",
+        "60",
+        "90",
+        "120"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u3-c2-measuring-and-types-of-angles-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The three angles of a triangle are in the ratio 1 : 2 : 3. How many degrees is the largest angle?",
+      "answer": "90",
+      "explanation": "1 + 2 + 3 = 6 parts make 180°, so one part is 30°. The largest is 3 x 30 = 90°.",
+      "options": [
+        "60",
+        "75",
+        "90",
+        "100",
+        "120"
+      ],
+      "points": 5
+    }
+  ]
+}

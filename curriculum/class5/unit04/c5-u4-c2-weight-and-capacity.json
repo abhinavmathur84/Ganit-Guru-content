@@ -1,0 +1,143 @@
+{
+  "id": "c5-u4-c2-weight-and-capacity",
+  "class": 5,
+  "unit": 4,
+  "unitTitle": "Distance, Weight, Capacity and Time",
+  "ncertReference": "Weight and Capacity (reference name only)",
+  "order": 2,
+  "title": "Weight and capacity",
+  "explanation": "We weigh things in grams (g) and kilograms (kg). 1 kg = 1,000 g. We measure how much a container holds in millilitres (ml) and litres (l). 1 l = 1,000 ml. To change a big unit into a small one, multiply by 1,000. To change a small unit into a big one, divide by 1,000. 2 kg 500 g = 2,500 g. To add or subtract amounts, change both to the small unit first.",
+  "altExplanation": "A glass of water is about 250 ml, so 4 glasses make 1,000 ml, which is 1 litre. A bag of sugar is often 1 kg, which is 1,000 g. When you add 2 kg 500 g and 1 kg 750 g, write them in grams, 2,500 g + 1,750 g = 4,250 g, and change back: 4 kg 250 g.",
+  "example": "Ria buys 2 kg 500 g of rice and 1 kg 750 g of dal. In all she buys 2,500 + 1,750 = 4,250 g, which is 4 kg 250 g.",
+  "visual": {
+    "concrete": "Weigh a 1 kg bag of rice on a kitchen scale. Pour 1 litre of water into 4 equal glasses.",
+    "pictorial": "Draw a jug marked in 250 ml steps up to 1,000 ml. Mark 1 l at the top.",
+    "abstract": "2 kg 500 g = 2 x 1,000 + 500 = 2,500 g"
+  },
+  "why": {
+    "prompt": "Why do we change to grams before we add 2 kg 500 g and 1 kg 750 g?",
+    "answer": "Adding needs the same unit, like adding pieces of the same size. Once both are in grams we can add the numbers and change back to kg at the end."
+  },
+  "problems": [
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many grams are in 3 kg?",
+      "answer": "3000",
+      "explanation": "1 kg = 1,000 g."
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many millilitres are in 5 litres?",
+      "answer": "5000",
+      "explanation": "1 l = 1,000 ml."
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many kg are in 2,000 g?",
+      "answer": "2",
+      "explanation": "2,000 / 1,000 = 2."
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Change 2 kg 300 g into grams.",
+      "answer": "2300",
+      "explanation": "2 x 1,000 = 2,000 and 2,000 + 300 = 2,300."
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A bottle holds 1,500 ml of juice. How many 250 ml glasses can be filled from it?",
+      "answer": "6",
+      "explanation": "1,500 / 250 = 6."
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Ria buys 2 kg 500 g of rice and 1 kg 750 g of dal. How much do they weigh together? Write like 3 kg 100 g.",
+      "answer": "4 kg 250 g",
+      "explanation": "2,500 g + 1,750 g = 4,250 g = 4 kg 250 g."
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "5 kg - 1 kg 350 g = ? Write like 2 kg 100 g.",
+      "answer": "3 kg 650 g",
+      "explanation": "5,000 g - 1,350 g = 3,650 g = 3 kg 650 g."
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tom says, \"1 litre 50 ml is 150 ml.\" Spot the mistake.",
+      "answer": "1 litre is 1,000 ml, not 100 ml. So 1 litre 50 ml = 1,000 + 50 = 1,050 ml.",
+      "explanation": "He treated 1 litre as 100 ml."
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A water tank holds 20 litres. A mug holds 250 ml. How many mugs of water fill the tank?",
+      "answer": "80",
+      "explanation": "20 l = 20,000 ml. 20,000 / 250 = 80."
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these is the heaviest?",
+      "answer": "1,100 g",
+      "explanation": "1 kg = 1,000 g, 900 g, 1,100 g, 1 kg 50 g = 1,050 g and 999 g. The heaviest is 1,100 g.",
+      "options": [
+        "1 kg",
+        "900 g",
+        "1,100 g",
+        "1 kg 50 g",
+        "999 g"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "1 kg of apples costs Rs 120. How much do 250 g of apples cost, in rupees?",
+      "answer": "30",
+      "explanation": "250 g is a quarter of 1 kg. 120 / 4 = 30.",
+      "options": [
+        "24",
+        "30",
+        "40",
+        "60",
+        "75"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u4-c2-weight-and-capacity-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A jar full of juice weighs 1 kg 200 g. After half the juice is poured out, the jar weighs 700 g. How much does the empty jar weigh?",
+      "answer": "200 g",
+      "explanation": "Pouring out half the juice took away 1,200 - 700 = 500 g. So all the juice weighs 1,000 g. The empty jar is 1,200 - 1,000 = 200 g.",
+      "options": [
+        "100 g",
+        "200 g",
+        "300 g",
+        "500 g",
+        "700 g"
+      ],
+      "points": 5
+    }
+  ]
+}

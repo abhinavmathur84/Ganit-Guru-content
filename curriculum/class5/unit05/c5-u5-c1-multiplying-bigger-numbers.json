@@ -1,0 +1,143 @@
+{
+  "id": "c5-u5-c1-multiplying-bigger-numbers",
+  "class": 5,
+  "unit": 5,
+  "unitTitle": "Multiplication and Division in Life",
+  "ncertReference": "The Dairy Farm; Coconut Farm (reference name only)",
+  "order": 1,
+  "title": "Multiplying bigger numbers",
+  "explanation": "To multiply by 10, move every digit one place left: 35 x 10 = 350. To multiply by 100, add two zeros: 24 x 100 = 2,400. To multiply by a 2-digit number, split it into tens and ones. 23 x 14 = 23 x 10 + 23 x 4 = 230 + 92 = 322. For a 3-digit number times 1 digit, do each place and add: 345 x 6 = 300 x 6 + 40 x 6 + 5 x 6 = 1,800 + 240 + 30 = 2,070. Estimate first to check: 23 x 14 is about 20 x 15 = 300.",
+  "altExplanation": "Use an array, a rectangle of rows and columns. 23 x 14 is a rectangle 23 long and 14 wide. Cut it into 4 boxes: 20 x 10 = 200, 3 x 10 = 30, 20 x 4 = 80 and 3 x 4 = 12. Add them: 200 + 30 + 80 + 12 = 322. The answer is the same by both ways.",
+  "example": "A dairy farm has 48 cows. Each cow gives 12 litres of milk a day. In a day the farm gets 48 x 12 = 48 x 10 + 48 x 2 = 480 + 96 = 576 litres.",
+  "visual": {
+    "concrete": "Lay out 23 rows of 14 counters, or cut a big rectangle of grid paper 23 by 14.",
+    "pictorial": "Draw a rectangle split into 4 boxes (20 + 3) by (10 + 4) and write the area of each box.",
+    "abstract": "23 x 14 = (20 + 3) x (10 + 4) = 200 + 80 + 30 + 12 = 322"
+  },
+  "why": {
+    "prompt": "Why does adding two zeros multiply a number by 100?",
+    "answer": "Each place is worth ten times the place before it. Multiplying by 100 moves every digit two places to the left, and the zeros hold the empty places at the end."
+  },
+  "problems": [
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "35 x 10 = ?",
+      "answer": "350",
+      "explanation": "Move each digit one place left, so add one zero."
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "24 x 100 = ?",
+      "answer": "2400",
+      "explanation": "Add two zeros."
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "40 x 30 = ?",
+      "answer": "1200",
+      "explanation": "4 x 3 = 12, then add two zeros (one from each number)."
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "23 x 14 = ?",
+      "answer": "322",
+      "explanation": "23 x 10 = 230 and 23 x 4 = 92. 230 + 92 = 322."
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "345 x 6 = ?",
+      "answer": "2070",
+      "explanation": "300 x 6 = 1,800, 40 x 6 = 240 and 5 x 6 = 30. 1,800 + 240 + 30 = 2,070."
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A dairy farm has 48 cows. Each cow gives 12 litres of milk in a day. How many litres does the farm get in a day?",
+      "answer": "576",
+      "explanation": "48 x 10 = 480 and 48 x 2 = 96. 480 + 96 = 576."
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "126 x 25 = ?",
+      "answer": "3150",
+      "explanation": "126 x 100 = 12,600 and 25 is a quarter of 100. 12,600 / 4 = 3,150."
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Priya says, \"30 x 40 = 120 because 3 x 4 = 12.\" Spot the mistake.",
+      "answer": "3 tens x 4 tens is 12 hundreds. There are 2 zeros in 30 and 40, so the answer is 1,200.",
+      "explanation": "She forgot the zeros. Each number has one zero, so the answer has two."
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A coconut farm has 24 rows with 36 trees in each row. Each tree gives 15 coconuts in a season. How many coconuts does the farm give in a season?",
+      "answer": "12960",
+      "explanation": "24 x 36 = 864 trees. 864 x 15 = 864 x 10 + 864 x 5 = 8,640 + 4,320 = 12,960."
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these is equal to 25 x 12?",
+      "answer": "20 x 15",
+      "explanation": "25 x 12 = 300 and 20 x 15 = 300. The others are 350, 330, 312 and 315.",
+      "options": [
+        "10 x 35",
+        "20 x 15",
+        "30 x 11",
+        "24 x 13",
+        "15 x 21"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is the last digit (ones digit) of 7 x 7 x 7 x 7?",
+      "answer": "1",
+      "explanation": "7 x 7 = 49, 49 x 7 = 343, 343 x 7 = 2,401. The ones digit is 1.",
+      "options": [
+        "0",
+        "1",
+        "3",
+        "7",
+        "9"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u5-c1-multiplying-bigger-numbers-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many zeros are at the end of 1 x 2 x 3 x 4 x 5 x 6 x 7 x 8 x 9 x 10?",
+      "answer": "2",
+      "explanation": "The product is 3,628,800. The zeros come from 5 x 2 = 10 and from the last factor 10. So there are 2 zeros.",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "points": 5
+    }
+  ]
+}

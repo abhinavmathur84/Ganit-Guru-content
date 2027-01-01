@@ -1,0 +1,143 @@
+{
+  "id": "c5-u1-c2-compare-and-order-large-numbers",
+  "class": 5,
+  "unit": 1,
+  "unitTitle": "Large Numbers and Operations",
+  "ncertReference": "We the Travellers (reference name only)",
+  "order": 2,
+  "title": "Comparing and ordering large numbers",
+  "explanation": "To compare two numbers, first count the digits. The number with more digits is bigger. If both have the same number of digits, compare from the left: the first place where the digits differ decides. 4,56,000 and 4,65,000 both have 6 digits and both start with 4. The next digits are 5 and 6, and 6 is bigger, so 4,65,000 is bigger. To order numbers, compare them two at a time.",
+  "altExplanation": "Line the numbers up in a place value chart, one number per row, with the lakhs in the same column. Read down each column from the left. The first column that shows different digits tells you who is bigger. Use the signs > (greater than), < (less than) and = (equal).",
+  "example": "Two villages have 83,450 and 83,540 people. Both have 5 digits and start with 83. Then 4 is less than 5, so 83,450 < 83,540.",
+  "visual": {
+    "concrete": "Make number cards for 2,45,000 and 2,54,000 with play money. Lay the notes out and see which pile is higher.",
+    "pictorial": "Draw a chart with columns for lakhs, ten thousands, thousands. Write both numbers in rows and circle the first column where they differ.",
+    "abstract": "2,45,000 and 2,54,000: lakhs are the same (2), ten thousands 4 < 5, so 2,45,000 < 2,54,000"
+  },
+  "why": {
+    "prompt": "Why does a number with more digits always win, if it does not start with 0?",
+    "answer": "Each extra place is worth ten times more than the one before. A bigger top place is worth more than all the smaller places can make together."
+  },
+  "problems": [
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is greater, 9,999 or 10,000? Write the greater number (no commas).",
+      "answer": "10000",
+      "explanation": "10,000 has 5 digits and 9,999 has only 4 digits."
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is smaller, 45,678 or 45,687? Write the smaller number (no commas).",
+      "answer": "45678",
+      "explanation": "Both start with 45,6. Next digits are 7 and 8, and 7 < 8."
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Fill in with > or <: 2,00,000 ? 99,999. Write the sign.",
+      "answer": ">",
+      "explanation": "2,00,000 has 6 digits and 99,999 has only 5 digits, so 2,00,000 is greater."
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Which is the greatest: 3,45,670, 3,45,760 or 3,54,067? Write it (no commas).",
+      "answer": "354067",
+      "explanation": "All have 6 digits and start with 3. The next digits are 4, 4 and 5, so 3,54,067 is greatest."
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write the smallest of 1,20,300, 1,02,300 and 1,02,030 (no commas).",
+      "answer": "102030",
+      "explanation": "All start with 1,0 except the first. Of 102300 and 102030, the third digit from the left is 2 in both, then 3 and 0. So 102030 is the smallest."
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Town A has 2,85,400 people. Town B has 2,58,900 people. Which town has more people and by how many?",
+      "answer": "Town A by 26500",
+      "explanation": "2,85,400 > 2,58,900 because 8 ten thousands is more than 5. 285400 - 258900 = 26500."
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Write these in order from smallest to largest and give the middle one (no commas): 4,50,000, 4,05,000, 5,04,000, 4,00,500, 4,50,500.",
+      "answer": "450000",
+      "explanation": "In order: 400500, 405000, 450000, 450500, 504000. The middle one is 450000."
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Dev says, \"78,999 is greater than 1,00,001 because 9 is a big digit.\" Spot the mistake.",
+      "answer": "78,999 has 5 digits and 1,00,001 has 6 digits. A number with more digits is greater, so 1,00,001 is greater.",
+      "explanation": "Count digits first. The digits 9 are big, but there are only 5 places."
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A shop earned Rs 3,40,500 in March and Rs 3,04,500 in April. In which month did it earn more, and what is the difference?",
+      "answer": "March by 36000",
+      "explanation": "3,40,500 > 3,04,500 because 4 ten thousands is more than 0. 340500 - 304500 = 36000."
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many whole numbers are there between 99,995 and 1,00,005 (not counting those two)?",
+      "answer": "9",
+      "explanation": "The numbers are 99,996 to 99,999 (4 numbers) and 1,00,000 to 1,00,004 (5 numbers). 4 + 5 = 9.",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "11",
+        "14"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which digit in the box makes 6,[]5,000 greater than 6,45,000 but less than 6,65,000?",
+      "answer": "5",
+      "explanation": "The box is the ten thousands digit. With 4 the number equals 6,45,000 and with 6 it equals 6,65,000, neither of which is allowed. Only 5 works: 6,55,000.",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u1-c2-compare-and-order-large-numbers-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Use the digits 0, 3, 5, 7 once each to make 4-digit numbers (no number starts with 0). What is the largest number minus the second smallest number?",
+      "answer": "4455",
+      "explanation": "Largest is 7530. Smallest is 3057 and second smallest is 3075. 7530 - 3075 = 4455.",
+      "options": [
+        "4395",
+        "4455",
+        "4473",
+        "4485",
+        "4555"
+      ],
+      "points": 5
+    }
+  ]
+}

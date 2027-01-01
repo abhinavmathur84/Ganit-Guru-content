@@ -1,0 +1,143 @@
+{
+  "id": "c5-u2-c1-equivalent-fractions",
+  "class": 5,
+  "unit": 2,
+  "unitTitle": "Fractions",
+  "ncertReference": "Fractions (reference name only)",
+  "order": 1,
+  "title": "Equivalent fractions",
+  "explanation": "Equivalent fractions are different names for the same amount. 1/2 and 2/4 and 3/6 are all the same amount. To make an equivalent fraction, multiply the top and the bottom by the same number: 1/2 = (1 x 3)/(2 x 3) = 3/6. Or divide the top and the bottom by the same number: 6/9 = (6 / 3)/(9 / 3) = 2/3. When you can divide no more, the fraction is in its simplest form.",
+  "altExplanation": "Cut a chapati into 2 equal parts and take 1 part. Now cut each part into 2 again. You have 4 pieces and you hold 2 of them. The amount did not change, only the pieces got smaller and there are more of them. So 1/2 = 2/4. Never add the same number to the top and bottom. That changes the amount.",
+  "example": "Asha and Ben share two equal pizzas. Asha eats 2 of 4 slices and Ben eats 1 half. 2/4 = 1/2, so they ate the same amount.",
+  "visual": {
+    "concrete": "Fold a paper strip in half and colour one half. Fold again to make quarters. The coloured part now covers 2 quarters.",
+    "pictorial": "Draw three identical bars: one cut in 2 parts with 1 shaded, one cut in 4 with 2 shaded, one cut in 8 with 4 shaded. The shaded lengths match.",
+    "abstract": "1/2 = 2/4 = 4/8, because 1 x 2 = 2 and 2 x 2 = 4, then 2 x 2 = 4 and 4 x 2 = 8"
+  },
+  "why": {
+    "prompt": "Why must we multiply the top and the bottom by the same number?",
+    "answer": "Multiplying the bottom cuts each piece into smaller equal pieces. Multiplying the top by the same number counts that many more of them. So the amount stays the same. Changing only one of them changes the amount."
+  },
+  "problems": [
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "1/2 = ?/4. What is the missing top number?",
+      "answer": "2",
+      "explanation": "The bottom went from 2 to 4, which is x 2. So the top is 1 x 2 = 2."
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "2/3 = 4/?. What is the missing bottom number?",
+      "answer": "6",
+      "explanation": "The top went from 2 to 4, which is x 2. So the bottom is 3 x 2 = 6."
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write 4/8 in its simplest form.",
+      "answer": "1/2",
+      "explanation": "Divide the top and the bottom by 4: 4 / 4 = 1 and 8 / 4 = 2."
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "3/5 = ?/20. What is the missing top number?",
+      "answer": "12",
+      "explanation": "The bottom went from 5 to 20, which is x 4. So the top is 3 x 4 = 12."
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 6/9 in its simplest form.",
+      "answer": "2/3",
+      "explanation": "Divide the top and the bottom by 3: 6 / 3 = 2 and 9 / 3 = 3."
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Asha ate 2/4 of a pizza and Ben ate 1/2 of the same pizza. Who ate more? Write Asha, Ben or Same.",
+      "answer": "Same",
+      "explanation": "2/4 = 1/2 because 2 / 2 = 1 and 4 / 2 = 2, so they ate the same amount."
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Write 15/25 in its simplest form.",
+      "answer": "3/5",
+      "explanation": "Divide the top and the bottom by 5: 15 / 5 = 3 and 25 / 5 = 5."
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Kabir says, \"1/2 = 2/3 because I added 1 to the top and 1 to the bottom.\" Spot the mistake.",
+      "answer": "Adding the same number does not keep the amount the same. You must multiply or divide the top and the bottom by the same number. 1/2 = 2/4, and 2/3 is a bigger amount.",
+      "explanation": "1/2 is half. 2/3 is more than half. They are not equivalent."
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A chocolate bar has 12 pieces. Rohan eats 9 pieces. What fraction of the bar did he eat, in simplest form?",
+      "answer": "3/4",
+      "explanation": "9/12: divide the top and the bottom by 3 to get 3/4."
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these fractions is NOT equal to 2/3?",
+      "answer": "10/16",
+      "explanation": "2/3 = 4/6 = 6/9 = 8/12 = 12/18. But 10/16 simplifies to 5/8, which is a different amount.",
+      "options": [
+        "4/6",
+        "6/9",
+        "8/12",
+        "10/16",
+        "12/18"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The fraction 3/7 is written as 27/?. What is the missing bottom number?",
+      "answer": "63",
+      "explanation": "The top went from 3 to 27, which is x 9. So the bottom is 7 x 9 = 63.",
+      "options": [
+        "21",
+        "49",
+        "56",
+        "63",
+        "70"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u2-c1-equivalent-fractions-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A fraction equals 2/5. Its top number and bottom number add up to 35. What is its top number?",
+      "answer": "10",
+      "explanation": "2/5 = 4/10 = 6/15 = 8/20 = 10/25. Here 10 + 25 = 35. The top number is 10.",
+      "options": [
+        "7",
+        "10",
+        "14",
+        "15",
+        "25"
+      ],
+      "points": 5
+    }
+  ]
+}

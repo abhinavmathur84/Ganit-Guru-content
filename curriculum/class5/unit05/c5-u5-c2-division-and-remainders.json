@@ -1,0 +1,143 @@
+{
+  "id": "c5-u5-c2-division-and-remainders",
+  "class": 5,
+  "unit": 5,
+  "unitTitle": "Multiplication and Division in Life",
+  "ncertReference": "The Dairy Farm; Coconut Farm (reference name only)",
+  "order": 2,
+  "title": "Division with remainders",
+  "explanation": "Division means sharing equally or making equal groups. 84 / 4 = 21 because 4 x 21 = 84. Sometimes there are leftovers. 157 / 6 = 26 with remainder 1, because 6 x 26 = 156 and 157 - 156 = 1. The remainder must always be smaller than the number you divide by. To check, multiply the answer by the divisor and add the remainder: 26 x 6 + 1 = 157. When a leftover still needs its own group, round the answer up, like the extra bus.",
+  "altExplanation": "Use chunks. To find 576 / 8, take away big chunks of 8. 80 x 8 = 640 is too big. 70 x 8 = 560 fits. Left is 576 - 560 = 16, and 16 / 8 = 2. So 70 + 2 = 72. Chunking works for every division. You can also use long division, step by step, from the left.",
+  "example": "576 litres of milk are put into cans of 8 litres. 576 / 8 = 72 cans.",
+  "visual": {
+    "concrete": "Share 157 counters into 6 equal groups. Count how many each group gets and how many are left over.",
+    "pictorial": "Draw 6 circles and put 26 dots in each. Draw 1 more dot outside for the remainder.",
+    "abstract": "157 = 6 x 26 + 1, so 157 / 6 = 26 remainder 1"
+  },
+  "why": {
+    "prompt": "Why must a remainder always be smaller than the divisor?",
+    "answer": "If the remainder were as big as the divisor, we could make one more full group. 50 / 7 is not 6 remainder 8. We can make one more group of 7, so it is 7 remainder 1."
+  },
+  "problems": [
+    {
+      "id": "c5-u5-c2-division-and-remainders-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "56 / 7 = ?",
+      "answer": "8",
+      "explanation": "7 x 8 = 56."
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "90 / 10 = ?",
+      "answer": "9",
+      "explanation": "10 x 9 = 90."
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "45 / 5 = ?",
+      "answer": "9",
+      "explanation": "5 x 9 = 45."
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "84 / 4 = ?",
+      "answer": "21",
+      "explanation": "4 x 20 = 80 and 4 x 1 = 4, so 4 x 21 = 84."
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "157 / 6 = ? Write like 3 remainder 2.",
+      "answer": "26 remainder 1",
+      "explanation": "6 x 26 = 156 and 157 - 156 = 1."
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "576 litres of milk are put into cans that hold 8 litres each. How many cans are needed?",
+      "answer": "72",
+      "explanation": "8 x 70 = 560 and 576 - 560 = 16, which is 2 more cans. 70 + 2 = 72."
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "1,000 / 8 = ?",
+      "answer": "125",
+      "explanation": "8 x 100 = 800, and 200 / 8 = 25. So 100 + 25 = 125."
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tara says, \"50 / 7 = 6 remainder 8.\" Spot the mistake.",
+      "answer": "A remainder must be smaller than the divisor 7, so 8 is too big. Another group of 7 fits. 50 / 7 = 7 remainder 1, because 7 x 7 = 49.",
+      "explanation": "Check: 6 x 7 + 8 = 50 is true, but the remainder is too big, so the answer is not finished."
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A bus seats 45 students. 200 students are going on a trip. How many buses are needed?",
+      "answer": "5",
+      "explanation": "200 / 45 = 4 remainder 20. The 20 students left still need a bus, so 4 + 1 = 5 buses."
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these numbers leaves remainder 3 when divided by 5?",
+      "answer": "23",
+      "explanation": "23 = 4 x 5 + 3. The others leave 0, 2, 0 and 2.",
+      "options": [
+        "20",
+        "22",
+        "23",
+        "25",
+        "27"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is the smallest number greater than 50 that leaves remainder 1 when divided by 5 and also remainder 1 when divided by 6?",
+      "answer": "61",
+      "explanation": "The number is 1 more than a multiple of both 5 and 6, so 1 more than a multiple of 30. 31 is below 50, and 61 is the next one.",
+      "options": [
+        "51",
+        "56",
+        "61",
+        "66",
+        "91"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u5-c2-division-and-remainders-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A number is less than 50. It leaves remainder 3 when divided by 4 and remainder 4 when divided by 5. What is the largest such number?",
+      "answer": "39",
+      "explanation": "Adding 1 makes the number a multiple of both 4 and 5, so a multiple of 20. The number is 19, 39 or 59, and the largest below 50 is 39.",
+      "options": [
+        "19",
+        "29",
+        "39",
+        "44",
+        "49"
+      ],
+      "points": 5
+    }
+  ]
+}

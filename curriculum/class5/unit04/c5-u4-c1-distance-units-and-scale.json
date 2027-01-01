@@ -1,0 +1,143 @@
+{
+  "id": "c5-u4-c1-distance-units-and-scale",
+  "class": 5,
+  "unit": 4,
+  "unitTitle": "Distance, Weight, Capacity and Time",
+  "ncertReference": "Far and Near (reference name only)",
+  "order": 1,
+  "title": "Measuring distance and reading a scale",
+  "explanation": "We measure short lengths in millimetres (mm) and centimetres (cm), and longer ones in metres (m) and kilometres (km). 1 cm = 10 mm. 1 m = 100 cm. 1 km = 1,000 m. To change a big unit to a smaller unit, multiply. To change a small unit to a big unit, divide. A map uses a scale: 1 cm on the map can stand for 5 km on the ground. If a road is 6 cm on the map, it is 6 x 5 = 30 km long.",
+  "altExplanation": "The word kilo always means 1,000. A kilometre is 1,000 metres, a kilogram is 1,000 grams. To change 3 km 250 m into metres, do 3 x 1,000 = 3,000 and add 250: 3,250 m. To read a map scale, find how many real units one map unit stands for, then multiply by the number of map units.",
+  "example": "Ria walks 750 m to school and 750 m back. In 4 days she walks 750 x 2 x 4 = 6,000 m, which is 6 km.",
+  "visual": {
+    "concrete": "Measure the length of your classroom in big steps. Count how many steps make 1 m and 1 km on your pace.",
+    "pictorial": "Draw a line 3 cm long and write: if 1 cm = 5 km, this line stands for 15 km.",
+    "abstract": "3 km 250 m = 3 x 1,000 m + 250 m = 3,250 m"
+  },
+  "why": {
+    "prompt": "Why do we multiply to change km into m?",
+    "answer": "One km is made of 1,000 metres. So 2 km is 2 lots of 1,000 m, which is 2 x 1,000 = 2,000 m. A smaller unit needs a bigger number to show the same distance."
+  },
+  "problems": [
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many metres are in 2 km?",
+      "answer": "2000",
+      "explanation": "1 km = 1,000 m, so 2 km = 2,000 m."
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many metres are in 300 cm?",
+      "answer": "3",
+      "explanation": "100 cm = 1 m, so 300 cm = 3 m."
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many millimetres are in 5 cm?",
+      "answer": "50",
+      "explanation": "1 cm = 10 mm, so 5 cm = 50 mm."
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Change 3 km 250 m into metres.",
+      "answer": "3250",
+      "explanation": "3 x 1,000 = 3,000 and 3,000 + 250 = 3,250."
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "On a map 1 cm stands for 5 km. A road is 6 cm long on the map. How long is the real road in km?",
+      "answer": "30",
+      "explanation": "6 x 5 = 30 km."
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Ria walks 750 m to school and the same way back every day. How many km does she walk in 4 days?",
+      "answer": "6",
+      "explanation": "750 x 2 = 1,500 m a day. 1,500 x 4 = 6,000 m = 6 km."
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Write 4,500 m in km and m, like 2 km 100 m.",
+      "answer": "4 km 500 m",
+      "explanation": "4,500 m = 4,000 m + 500 m = 4 km 500 m."
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sam says, \"2 km is 200 m because kilo means 100.\" Spot the mistake.",
+      "answer": "Kilo means 1,000, not 100. So 2 km = 2 x 1,000 = 2,000 m.",
+      "explanation": "1 km = 1,000 m. 200 m is only a fifth of a km."
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "On a map 1 cm stands for 20 km. Two towns are 7.5 cm apart on the map. How far apart are they in km?",
+      "answer": "150",
+      "explanation": "7.5 x 20 = 150 km. Or 7 x 20 = 140 and half of 20 is 10, so 150."
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these is the longest?",
+      "answer": "1,100 m",
+      "explanation": "1 km = 1,000 m, 950 m, 10,000 cm = 100 m, 99,000 mm = 99 m, and 1,100 m. The longest is 1,100 m.",
+      "options": [
+        "1 km",
+        "950 m",
+        "10,000 cm",
+        "1,100 m",
+        "99,000 mm"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A runner runs laps of 250 m. How many laps does she run to cover 5 km?",
+      "answer": "20",
+      "explanation": "5 km = 5,000 m. 5,000 / 250 = 20 laps.",
+      "options": [
+        "10",
+        "15",
+        "20",
+        "25",
+        "40"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u4-c1-distance-units-and-scale-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A train 200 m long goes through a tunnel 1 km long. How far does the front of the train travel from the moment it enters the tunnel to the moment the back of the train leaves it?",
+      "answer": "1,200 m",
+      "explanation": "The front must travel the length of the tunnel, 1,000 m, and then another 200 m until the back is out. 1,000 + 200 = 1,200 m.",
+      "options": [
+        "800 m",
+        "1,000 m",
+        "1,200 m",
+        "1,400 m",
+        "2,000 m"
+      ],
+      "points": 5
+    }
+  ]
+}
