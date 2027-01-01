@@ -119,7 +119,7 @@
       "id": "c2-u9-c1-days-and-months-p11",
       "level": "olympiad",
       "type": "multipleChoice",
-      "prompt": "Rita goes swimming every 3rd day. Her first swim is on Monday. On which day is her third swim?",
+      "prompt": "Rita goes swimming every 3 days. Her first swim is on Monday. Her second swim is 3 days after her first swim, and her third swim is 3 days after her second swim. On which day is her third swim?",
       "options": [
         "Friday",
         "Saturday",
@@ -129,7 +129,7 @@
       ],
       "points": 5,
       "answer": "Sunday",
-      "explanation": "Her first swim is Monday. Three days later is Thursday. Three more days later is Sunday."
+      "explanation": "Her first swim is Monday. Three days later is Thursday, her second swim. Three more days later is Sunday, her third swim. Her third swim is on Sunday."
     }
   ]
 }
