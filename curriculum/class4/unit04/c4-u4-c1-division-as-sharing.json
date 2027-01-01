@@ -121,7 +121,7 @@
       ],
       "points": 4,
       "answer": "24",
-      "explanation": "The number must be in the 3, 4 and 6 times tables. 24 = 3 × 8 = 4 × 6 = 6 × 4. The other numbers fail for 4 or 6."
+      "explanation": "The number must be in the 3, 4 and 6 times tables. 24 = 3 × 8 = 4 × 6 = 6 × 4. The other numbers are each missing from at least one of those tables (16 and 20 are not in the 3 times table, and 18 and 30 are not in the 4 times table)."
     },
     {
       "id": "c4-u4-c1-division-as-sharing-p12",
