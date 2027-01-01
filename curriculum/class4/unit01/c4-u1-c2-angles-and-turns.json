@@ -1,0 +1,143 @@
+{
+  "id": "c4-u1-c2-angles-and-turns",
+  "class": 4,
+  "unit": 1,
+  "unitTitle": "Shapes and Position",
+  "ncertReference": "Shapes Around Us; Hide and Seek (reference name only)",
+  "order": 2,
+  "title": "Angles and turns",
+  "explanation": "An angle is made when two lines meet at a point. It tells us how much something has turned. A right angle is the square corner of a book. A quarter turn makes a right angle. A half turn is 2 right angles. A full turn is 4 right angles. An angle smaller than a right angle is narrow. It is called acute. An angle bigger than a right angle is wide. It is called obtuse.",
+  "example": "The hands of a clock at 3 o'clock make a right angle. The hand went from 12 to 3, which is a quarter turn.",
+  "altExplanation": "Open a door a little. The gap between the door and the wall is a small angle. Open it more, until it sticks out straight from the wall like a square corner. That is a right angle. Open it even wider and the angle is bigger than a right angle. The more the door turns, the bigger the angle.",
+  "visual": {
+    "concrete": "Fold a sheet of paper twice to make a square corner. Use it to test the corners of a book, a window and a door. Does the test corner fit exactly, leave a gap, or stick out?",
+    "pictorial": "Draw a right angle with a small square in the corner. Draw one angle smaller and one angle bigger next to it. Label them acute, right and obtuse.",
+    "abstract": "1 quarter turn = 1 right angle. 1 half turn = 2 right angles. 1 full turn = 4 right angles."
+  },
+  "why": {
+    "prompt": "Why is a half turn the same as two right angles?",
+    "answer": "A half turn is two quarter turns. Each quarter turn makes one right angle, so two of them make 2 right angles. Together they make a straight line."
+  },
+  "problems": [
+    {
+      "id": "c4-u1-c2-angles-and-turns-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many right angles make a half turn?",
+      "answer": "2",
+      "explanation": "A half turn is two quarter turns."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many quarter turns make a full turn?",
+      "answer": "4",
+      "explanation": "4 quarter turns bring you all the way back to where you began."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What kind of angle is the corner of a book?",
+      "answer": "A right angle",
+      "explanation": "The corner of a book is a square corner."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A clock hand moves from 12 to 3. What part of a turn is this?",
+      "answer": "A quarter turn, or 1 right angle",
+      "explanation": "12 to 3 is one quarter of the way around the clock."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A clock hand moves from 12 to 6. How many right angles has it turned?",
+      "answer": "2",
+      "explanation": "12 to 6 is a half turn, which is 2 right angles."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A wheel makes one full turn. How many right angles has it turned through?",
+      "answer": "4",
+      "explanation": "A full turn is 4 quarter turns, so 4 right angles."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "How many right angles does a rectangle have?",
+      "answer": "4",
+      "explanation": "Every corner of a rectangle is a square corner, and it has 4 corners."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Tom cuts a square sandwich from one corner to the opposite corner to make 2 triangles. How many right angles does each triangle have?",
+      "answer": "1",
+      "explanation": "Each triangle keeps one square corner of the sandwich. The two corners that were cut become smaller angles."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Mia says any pointy corner is a right angle. Spot the mistake.",
+      "answer": "Only a corner that fits exactly on a square corner is a right angle. A pointy corner can be smaller than a right angle.",
+      "explanation": "Use a paper square corner to test. Some corners are smaller and some are bigger."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "At 3 o'clock, what is the angle between the two hands of a clock?",
+      "options": [
+        "Smaller than a right angle",
+        "Exactly a right angle",
+        "A little bigger than a right angle",
+        "A half turn",
+        "A full turn"
+      ],
+      "points": 3,
+      "answer": "Exactly a right angle",
+      "explanation": "One hand points to 12 and the other to 3. That is a quarter turn, which is a right angle."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Nina turns a quarter turn and then a half turn in the same direction. How many quarter turns is that altogether?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "points": 4,
+      "answer": "3",
+      "explanation": "A half turn is 2 quarter turns. 1 + 2 = 3."
+    },
+    {
+      "id": "c4-u1-c2-angles-and-turns-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A minute hand starts at 12 and turns 7 quarter turns in the direction the clock goes. Which number does it point to?",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "1"
+      ],
+      "points": 5,
+      "answer": "9",
+      "explanation": "4 quarter turns bring it back to 12. 3 more quarter turns go to 3, then 6, then 9."
+    }
+  ]
+}

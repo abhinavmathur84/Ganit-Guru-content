@@ -1,0 +1,143 @@
+{
+  "id": "c4-u2-c2-repeating-patterns",
+  "class": 4,
+  "unit": 2,
+  "unitTitle": "Patterns",
+  "ncertReference": "Pattern Around Us (reference name only)",
+  "order": 2,
+  "title": "Repeating patterns",
+  "explanation": "A repeating pattern has a part that comes again and again. This part is called the core. In red, blue, red, blue, the core is red, blue. In circle, square, square, circle, square, square, the core is circle, square, square. If you know the core, you can tell what comes next, even far away. To find the shape at a far place, count how many times the core fits and see how many are left over.",
+  "example": "The pattern red, blue, green, red, blue, green has the core red, blue, green. The 7th item is red because 6 items make two full cores and the 7th starts a new core.",
+  "altExplanation": "Think of the beat of a drum: clap, clap, stomp, clap, clap, stomp. The music has a short part that keeps coming back. The short part is the core. To know what happens at the 20th beat, you do not need to count every beat. Count in groups of the core instead.",
+  "visual": {
+    "concrete": "Thread beads on a string in the pattern 2 red, 1 yellow, 2 red, 1 yellow. Point to the part that repeats.",
+    "pictorial": "Draw the pattern and put a loop around each core. Write how many items are in one core.",
+    "abstract": "Core length 3. The 7th item is the 1st of the core because 7 = 6 + 1. The 9th item is the 3rd and last of the core because 9 is 3 full cores."
+  },
+  "why": {
+    "prompt": "Why is the 7th item of a 3-part repeating pattern the same as the 1st item?",
+    "answer": "Three items make one full core. Six items make two full cores. So the 7th item starts a new core and is the same as the 1st."
+  },
+  "problems": [
+    {
+      "id": "c4-u2-c2-repeating-patterns-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What comes next? Red, blue, red, blue, red, ?",
+      "answer": "Blue",
+      "explanation": "The core is red, blue, so blue comes after red."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is the core? Circle, square, square, circle, square, square",
+      "answer": "Circle, square, square",
+      "explanation": "These three shapes repeat."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What comes next? A, B, C, A, B, C, A, ?",
+      "answer": "B",
+      "explanation": "The core is A, B, C. After A comes B."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "The pattern star, moon, sun keeps repeating. What is the 7th item?",
+      "answer": "Star",
+      "explanation": "7 = 6 + 1. Two full cores take 6 items, and the 7th is the 1st of the core, a star."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "The pattern red, blue, green keeps repeating. What colour is the 10th item?",
+      "answer": "Red",
+      "explanation": "9 items make 3 full cores. The 10th is the 1st of the core, red."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A necklace has beads in this pattern: 2 red beads, then 1 yellow bead, and it repeats. The necklace has 20 beads. How many yellow beads are there?",
+      "answer": "6",
+      "explanation": "One core has 3 beads. 6 full cores make 18 beads and have 6 yellow beads. The last 2 beads are red."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "The pattern A, A, B repeats. What is the 25th item?",
+      "answer": "A",
+      "explanation": "25 = 24 + 1. 24 items make 8 full cores. The 25th is the 1st of the core, A."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A floor has tiles in this pattern: blue, white, white, and it repeats. What colour is tile number 17?",
+      "answer": "White",
+      "explanation": "15 tiles make 5 full cores. Tile 16 is blue and tile 17 is white."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Asha says the core of 1, 2, 2, 1, 2, 2 is 1, 2. Spot the mistake.",
+      "answer": "The core is 1, 2, 2 with 3 numbers. If the core were 1, 2 the pattern would go 1, 2, 1, 2.",
+      "explanation": "Check that repeating the core builds the whole pattern."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A pattern goes red, green, blue, red, green, blue and keeps repeating. Which of these places is green?",
+      "options": [
+        "9th",
+        "10th",
+        "11th",
+        "12th",
+        "13th"
+      ],
+      "points": 3,
+      "answer": "11th",
+      "explanation": "Green is in places 2, 5, 8, 11. Only the 11th is in the list."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The pattern triangle, triangle, circle, square keeps repeating. What is the 30th shape?",
+      "options": [
+        "Triangle",
+        "Circle",
+        "Square",
+        "Star",
+        "Cannot tell"
+      ],
+      "points": 4,
+      "answer": "Triangle",
+      "explanation": "The core has 4 shapes. 28 shapes make 7 full cores. The 29th is a triangle and the 30th is a triangle too."
+    },
+    {
+      "id": "c4-u2-c2-repeating-patterns-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The pattern of letters A, B, B, C keeps repeating. How many B's are in the first 30 letters?",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "points": 5,
+      "answer": "15",
+      "explanation": "The core has 4 letters and 2 of them are B. 28 letters make 7 cores, so 14 B's. Letters 29 and 30 are A and B, so 1 more B. 14 + 1 = 15."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "c4-u1-c1-solid-shapes-faces-edges-corners",
+  "class": 4,
+  "unit": 1,
+  "unitTitle": "Shapes and Position",
+  "ncertReference": "Shapes Around Us; Hide and Seek (reference name only)",
+  "order": 1,
+  "title": "Solid shapes: faces, edges and corners",
+  "explanation": "Solid shapes take up space. A cube, a cuboid, a cylinder, a cone, a sphere and a pyramid are solid shapes. A face is a side of the shape. An edge is where two faces meet. A corner is where edges meet. A cube has 6 faces, 12 edges and 8 corners. A cuboid has the same numbers, but its faces are rectangles. A cylinder has 2 flat faces and 1 curved face. A cone has 1 flat face, 1 curved face and 1 corner. A sphere has no flat faces, no edges and no corners.",
+  "example": "A dice is a cube. It has 6 faces, and each face has a different number of dots.",
+  "altExplanation": "Think of a shoe box. Run your finger along its sides to count them. The flat sides are the faces. The lines where two sides meet are the edges. The pointy spots are the corners. Now think of a ball. You cannot find any flat side or any pointy spot, so a sphere is different from a box.",
+  "visual": {
+    "concrete": "Hold a real box, a tin, a funnel and a ball. Count the flat sides, the lines where sides meet and the pointy spots on each one.",
+    "pictorial": "Draw a cube and mark one face, one edge and one corner. Make a small table with a row for each shape: faces, edges, corners.",
+    "abstract": "Cube: 6 faces, 12 edges, 8 corners. Cylinder: 2 flat faces and 1 curved face. Cone: 1 flat face and 1 corner."
+  },
+  "why": {
+    "prompt": "Why can a cylinder roll and also stand up, but a cube cannot roll?",
+    "answer": "A cylinder has a curved face that lets it roll on its side. It also has flat faces at the top and bottom, so it can stand. A cube has only flat faces, so it slides or tips instead of rolling."
+  },
+  "problems": [
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many faces does a cube have?",
+      "answer": "6",
+      "explanation": "A cube has 6 square faces."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many edges does a cuboid have?",
+      "answer": "12",
+      "explanation": "A cuboid has 12 edges, just like a cube."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which solid shape is like a ball?",
+      "answer": "Sphere",
+      "explanation": "A ball is a sphere."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many corners does a cube have?",
+      "answer": "8",
+      "explanation": "A cube has 4 corners on the top and 4 on the bottom, so 4 + 4 = 8."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A square pyramid has 1 square face and some triangle faces. It has 4 triangle faces. How many faces does it have in all?",
+      "answer": "5",
+      "explanation": "4 triangles + 1 square = 5 faces."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A dice has a different number on each of its faces. How many different numbers are on a dice?",
+      "answer": "6",
+      "explanation": "A dice is a cube. It has 6 faces, so it shows 6 numbers."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A tin of beans is a cylinder. How many flat faces and how many curved faces does it have?",
+      "answer": "2 flat faces and 1 curved face",
+      "explanation": "The top and bottom are flat. The side wraps around and is curved."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Mei builds a cube from straws and clay balls. Each edge is a straw and each corner is a clay ball. How many straws and how many clay balls does she need?",
+      "answer": "12 straws and 8 clay balls",
+      "explanation": "A cube has 12 edges and 8 corners."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Arjun says a cone has 2 flat faces because it has a base and a tip. Spot the mistake.",
+      "answer": "A cone has only 1 flat face, the base. The tip is a corner, not a face.",
+      "explanation": "A corner is a point. A face is a side of the shape."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which solid shape has exactly 1 flat face?",
+      "options": [
+        "Cube",
+        "Cylinder",
+        "Cone",
+        "Sphere",
+        "Cuboid"
+      ],
+      "points": 3,
+      "answer": "Cone",
+      "explanation": "A cone has one flat base. A cube and a cuboid have 6, a cylinder has 2, and a sphere has none."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many more edges does a cube have than a square pyramid? A square pyramid has 8 edges.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "points": 4,
+      "answer": "4",
+      "explanation": "A cube has 12 edges. 12 - 8 = 4."
+    },
+    {
+      "id": "c4-u1-c1-solid-shapes-faces-edges-corners-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Two cubes are glued together along one whole face to make a long block. How many small square faces can you see on the outside of the block?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "11",
+        "12"
+      ],
+      "points": 5,
+      "answer": "10",
+      "explanation": "Two cubes have 12 square faces. The 2 glued faces are hidden. 12 - 2 = 10."
+    }
+  ]
+}

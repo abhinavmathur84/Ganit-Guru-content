@@ -1,0 +1,143 @@
+{
+  "id": "c4-u4-c2-division-as-grouping-and-remainders",
+  "class": 4,
+  "unit": 4,
+  "unitTitle": "Sharing and Equal Groups",
+  "ncertReference": "Sharing and Measuring; Equal Groups (reference name only)",
+  "order": 2,
+  "title": "Grouping and remainders",
+  "explanation": "Division can also mean making groups. How many groups of 4 can we make from 20? We count 4, 8, 12, 16, 20, so there are 5 groups. We write 20 ÷ 4 = 5. Sometimes things do not fit exactly. If we make groups of 5 from 23, we get 4 groups and 3 are left over. The leftover is called the remainder. We write 23 ÷ 5 = 4 remainder 3. The remainder is always smaller than the size of each group.",
+  "example": "17 children make teams of 4. 4 × 4 = 16, so there are 4 full teams and 1 child left over. 17 ÷ 4 = 4 remainder 1.",
+  "altExplanation": "Think of seating children on benches. Each bench seats 5. If 23 children come, you fill 4 benches. Then 3 children have no full bench. They need another bench, but it is not full. The leftover children are the remainder. If you are asked how many benches are needed, you must round up.",
+  "visual": {
+    "concrete": "Take 17 counters. Put them in rings of 4. Count the full rings and the counters that do not fit.",
+    "pictorial": "Draw 17 dots. Circle groups of 4. Write how many circles you made and how many dots are outside.",
+    "abstract": "23 ÷ 5 = 4 remainder 3 because 5 × 4 = 20 and 23 - 20 = 3."
+  },
+  "why": {
+    "prompt": "Why can the remainder never be as big as the group size?",
+    "answer": "If the leftover was as big as a group, we could make one more group. So after making as many groups as possible, the leftover must be smaller than a group."
+  },
+  "problems": [
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many groups of 4 can you make from 20?",
+      "answer": "5",
+      "explanation": "4 × 5 = 20."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 15 ÷ 5?",
+      "answer": "3",
+      "explanation": "5 × 3 = 15."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 7 ÷ 2? Give the remainder too.",
+      "answer": "3 remainder 1",
+      "explanation": "2 × 3 = 6, and 1 is left."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 23 ÷ 5? Give the remainder too.",
+      "answer": "4 remainder 3",
+      "explanation": "5 × 4 = 20 and 23 - 20 = 3."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 30 ÷ 6?",
+      "answer": "5",
+      "explanation": "6 × 5 = 30."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "17 children make teams of 4. How many full teams are there and how many children are left over?",
+      "answer": "4 teams and 1 child left over",
+      "explanation": "4 × 4 = 16 and 17 - 16 = 1."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "What is 50 ÷ 8? Give the remainder too.",
+      "answer": "6 remainder 2",
+      "explanation": "8 × 6 = 48 and 50 - 48 = 2."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "95 students go on a trip. Each bus takes 40 students. How many buses are needed?",
+      "answer": "3",
+      "explanation": "95 ÷ 40 = 2 remainder 15. The 15 students who are left need one more bus. 2 + 1 = 3."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Hari says 29 ÷ 6 = 4 remainder 7. Spot the mistake.",
+      "answer": "The remainder must be smaller than 6. 6 × 4 = 24 and 29 - 24 = 5, so 29 ÷ 6 = 4 remainder 5.",
+      "explanation": "If the remainder is as big as the group, you can make another group."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is the remainder when 17 is divided by 5?",
+      "options": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "points": 3,
+      "answer": "2",
+      "explanation": "5 × 3 = 15 and 17 - 15 = 2."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these can NOT be a remainder when a number is divided by 7?",
+      "options": [
+        "0",
+        "2",
+        "4",
+        "6",
+        "7"
+      ],
+      "points": 4,
+      "answer": "7",
+      "explanation": "The remainder must be smaller than 7. If 7 were left over, we could make one more group."
+    },
+    {
+      "id": "c4-u4-c2-division-as-grouping-and-remainders-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number leaves remainder 2 when divided by 5 and remainder 1 when divided by 3?",
+      "options": [
+        "12",
+        "17",
+        "22",
+        "27",
+        "32"
+      ],
+      "points": 5,
+      "answer": "22",
+      "explanation": "22 = 5 × 4 + 2 and 22 = 3 × 7 + 1. Try the others: 12 and 27 leave 0 when divided by 3, 17 and 32 leave 2."
+    }
+  ]
+}

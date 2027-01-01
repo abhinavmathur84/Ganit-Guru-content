@@ -1,0 +1,143 @@
+{
+  "id": "c4-u5-c4-capacity-millilitres-and-litres",
+  "class": 4,
+  "unit": 5,
+  "unitTitle": "Measuring",
+  "ncertReference": "Measuring Length; Weigh it, Pour it (reference name only)",
+  "order": 4,
+  "title": "Capacity: millilitres and litres",
+  "explanation": "Capacity tells how much liquid a container can hold. A millilitre (mL) is a very small amount, like a few drops. A litre (L) is bigger. 1 L = 1,000 mL. We use millilitres for a spoon of medicine or a small cup, and litres for a bucket, a bottle of water or a tank. To change litres to millilitres, multiply by 1,000. 2 L 500 mL = 2,000 mL + 500 mL = 2,500 mL. To add or subtract capacities, change them to the same unit first.",
+  "example": "A jug holds 2 L. Each glass holds 250 mL. 2 L = 2,000 mL. 2,000 ÷ 250 = 8, so 8 glasses can be filled.",
+  "altExplanation": "Think of a large water bottle that holds 1 litre. If you pour it into small 250 mL glasses, you fill 4 glasses. The same water is in both, only we are counting it in different units. The big unit has a small number and the small unit has a big number.",
+  "visual": {
+    "concrete": "Fill a 1 L bottle with water. Pour it into small cups marked 250 mL. Count how many cups you can fill.",
+    "pictorial": "Draw a bottle marked 1 L and 4 glasses marked 250 mL. Draw arrows from the bottle to each glass.",
+    "abstract": "1 L = 1,000 mL. 2 L 500 mL = 2,500 mL. 1,750 mL = 1 L 750 mL."
+  },
+  "why": {
+    "prompt": "Why is 1 L more than 500 mL, even though 500 is bigger than 1?",
+    "answer": "The numbers are in different units. 1 L is the same as 1,000 mL, and 1,000 is more than 500. Always change to the same unit before comparing."
+  },
+  "problems": [
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many millilitres make 1 litre?",
+      "answer": "1,000",
+      "explanation": "1 L = 1,000 mL."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many millilitres are in 3 L?",
+      "answer": "3,000",
+      "explanation": "3 × 1,000 = 3,000."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which unit is best for a spoonful of medicine: mL or L?",
+      "answer": "mL",
+      "explanation": "A spoonful is a very small amount."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 2 L 500 mL in millilitres.",
+      "answer": "2,500 mL",
+      "explanation": "2,000 + 500 = 2,500."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 1,750 mL in litres and millilitres.",
+      "answer": "1 L 750 mL",
+      "explanation": "1,000 mL = 1 L and 750 mL are left."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A jug holds 2 L of juice. Each glass holds 250 mL. How many glasses can be filled from the jug?",
+      "answer": "8",
+      "explanation": "2 L = 2,000 mL. 2,000 ÷ 250 = 8."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A bucket holds 10 L. A mug holds 500 mL. How many mugs of water fill the bucket?",
+      "answer": "20",
+      "explanation": "10 L = 10,000 mL. 10,000 ÷ 500 = 20."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A tank has 5 L 400 mL of water. 2 L 750 mL is used. How much water is left?",
+      "answer": "2 L 650 mL",
+      "explanation": "5,400 - 2,750 = 2,650 mL = 2 L 650 mL."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Nikhil says a 500 mL bottle holds more than a 1 L bottle because 500 is bigger than 1. Spot the mistake.",
+      "answer": "The units are different. 1 L = 1,000 mL, and 1,000 is more than 500. So the 1 L bottle holds more.",
+      "explanation": "Change to the same unit before comparing."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which holds the most?",
+      "options": [
+        "1,200 mL",
+        "1 L",
+        "1 L 250 mL",
+        "1,050 mL",
+        "900 mL"
+      ],
+      "points": 3,
+      "answer": "1 L 250 mL",
+      "explanation": "In millilitres: 1,200, 1,000, 1,250, 1,050 and 900. The biggest is 1,250."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A 1 L bottle is poured into cups that each hold 150 mL. How many full cups can be filled, and how much water is left?",
+      "options": [
+        "6 cups, 100 mL left",
+        "6 cups, 50 mL left",
+        "7 cups, none left",
+        "7 cups, 50 mL short",
+        "5 cups, 250 mL left"
+      ],
+      "points": 4,
+      "answer": "6 cups, 100 mL left",
+      "explanation": "1 L = 1,000 mL. 150 × 6 = 900 and 1,000 - 900 = 100."
+    },
+    {
+      "id": "c4-u5-c4-capacity-millilitres-and-litres-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Jug A holds 2 L 300 mL of water. Jug B holds 1 L 900 mL of water. All the water is poured into bottles of 700 mL each. How many bottles are filled exactly?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "points": 5,
+      "answer": "6",
+      "explanation": "2,300 + 1,900 = 4,200 mL. 4,200 ÷ 700 = 6."
+    }
+  ]
+}

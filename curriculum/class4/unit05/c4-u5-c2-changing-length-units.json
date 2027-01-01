@@ -1,0 +1,143 @@
+{
+  "id": "c4-u5-c2-changing-length-units",
+  "class": 4,
+  "unit": 5,
+  "unitTitle": "Measuring",
+  "ncertReference": "Measuring Length; Weigh it, Pour it (reference name only)",
+  "order": 2,
+  "title": "Changing units of length",
+  "explanation": "We can change a length from one unit to another. 1 m = 100 cm, so to change metres to centimetres, multiply by 100. 2 m = 200 cm. To change centimetres to metres, divide by 100. 1 km = 1,000 m, so 3 km = 3,000 m. A length can be shown in two units, like 2 m 35 cm. To change it all to centimetres, change the metres and add the centimetres: 200 + 35 = 235 cm. To add lengths, add the same units together. Change one unit into another if the centimetres pass 100.",
+  "example": "Rita walks 1 km 200 m to school and the same back. 1 km 200 m = 1,200 m. Altogether she walks 1,200 + 1,200 = 2,400 m.",
+  "altExplanation": "Think of a money changer. One note of 100 rupees is like 1 metre. The coins are like centimetres. 2 notes and 35 coins are worth the same as 235 coins. In the same way, 2 m 35 cm is the same length as 235 cm.",
+  "visual": {
+    "concrete": "Use a metre stick that is marked in centimetres. Lay it next to 35 cm of string. Make 2 m 35 cm of string and measure it all in centimetres.",
+    "pictorial": "Draw a line of 4 boxes, each worth 1 m, and a small box worth 35 cm. Write the total in metres and then in centimetres.",
+    "abstract": "1 m = 100 cm. 1 km = 1,000 m. 2 m 35 cm = 200 cm + 35 cm = 235 cm."
+  },
+  "why": {
+    "prompt": "Why do we multiply by 100 when we change metres into centimetres?",
+    "answer": "Each metre is the same as 100 centimetres. So 2 metres are 2 groups of 100 cm, which is 2 × 100 = 200 cm."
+  },
+  "problems": [
+    {
+      "id": "c4-u5-c2-changing-length-units-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many centimetres are in 2 m?",
+      "answer": "200 cm",
+      "explanation": "2 × 100 = 200."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many metres are in 3 km?",
+      "answer": "3,000 m",
+      "explanation": "3 × 1,000 = 3,000."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many metres are in 500 cm?",
+      "answer": "5 m",
+      "explanation": "500 ÷ 100 = 5."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 2 m 35 cm in centimetres.",
+      "answer": "235 cm",
+      "explanation": "200 + 35 = 235."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 4,500 m in kilometres and metres.",
+      "answer": "4 km 500 m",
+      "explanation": "4,000 m = 4 km and 500 m are left."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Rita walks 1 km 200 m to school and the same distance back. How many metres does she walk altogether?",
+      "answer": "2,400 m",
+      "explanation": "1 km 200 m = 1,200 m. 1,200 + 1,200 = 2,400."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Add 3 m 60 cm and 2 m 55 cm.",
+      "answer": "6 m 15 cm",
+      "explanation": "60 + 55 = 115 cm = 1 m 15 cm. 3 + 2 + 1 = 6 m and 15 cm."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A rope is 10 m long. A piece of 3 m 75 cm is cut off. How long is the rope that is left?",
+      "answer": "6 m 25 cm",
+      "explanation": "10 m = 1,000 cm and 3 m 75 cm = 375 cm. 1,000 - 375 = 625 cm = 6 m 25 cm."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Ali writes 2 m 5 cm = 25 cm. Spot the mistake.",
+      "answer": "2 m is 200 cm. 200 + 5 = 205 cm. Ali forgot that 2 m is 200 cm.",
+      "explanation": "Change the metres to centimetres first."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these lengths is the longest?",
+      "options": [
+        "2 m 5 cm",
+        "250 cm",
+        "2 m 40 cm",
+        "2 m 49 cm",
+        "1 m 99 cm"
+      ],
+      "points": 3,
+      "answer": "250 cm",
+      "explanation": "Change all to centimetres: 205, 250, 240, 249, 199. The biggest is 250."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Posts stand along a 2 km road, one every 250 m, starting with one at each end. How many posts are there?",
+      "options": [
+        "8",
+        "9",
+        "10",
+        "16",
+        "17"
+      ],
+      "points": 4,
+      "answer": "9",
+      "explanation": "2 km = 2,000 m. 2,000 ÷ 250 = 8 gaps. With a post at both ends there is one more post than gaps, so 9."
+    },
+    {
+      "id": "c4-u5-c2-changing-length-units-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Tia runs 3 laps of a 400 m track. Raj runs 1 km 500 m. Who runs further and by how much?",
+      "options": [
+        "Tia by 300 m",
+        "Raj by 300 m",
+        "Raj by 100 m",
+        "Tia by 100 m",
+        "They run the same"
+      ],
+      "points": 5,
+      "answer": "Raj by 300 m",
+      "explanation": "Tia runs 3 × 400 = 1,200 m. Raj runs 1,500 m. 1,500 - 1,200 = 300."
+    }
+  ]
+}

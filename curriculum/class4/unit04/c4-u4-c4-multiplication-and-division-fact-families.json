@@ -1,0 +1,143 @@
+{
+  "id": "c4-u4-c4-multiplication-and-division-fact-families",
+  "class": 4,
+  "unit": 4,
+  "unitTitle": "Sharing and Equal Groups",
+  "ncertReference": "Sharing and Measuring; Equal Groups (reference name only)",
+  "order": 4,
+  "title": "Multiplication and division fact families",
+  "explanation": "Multiplication and division are opposites. Three numbers can make a whole family of facts. For 6, 7 and 42 the facts are 6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7 and 42 ÷ 7 = 6. If you know one fact, you know all four. You can use a multiplication fact to do a division. To solve 54 ÷ 9, ask what times 9 is 54. The answer is 6. Division cannot be done in any order: 42 ÷ 7 is not the same as 7 ÷ 42.",
+  "example": "Mia has 63 marbles and puts 9 in each bag. Because 7 × 9 = 63, she fills 7 bags.",
+  "altExplanation": "Think of a house with three rooms: the two small numbers and the big number. The big number always comes first in a division sentence. The two smaller numbers are the ones you multiply. Move the three numbers around to make all four sentences.",
+  "visual": {
+    "concrete": "Make an array of 42 counters with 6 rows of 7. Read it as 6 × 7 and 7 × 6. Then share the 42 counters into 6 rows, or into 7 columns, to read the divisions.",
+    "pictorial": "Draw a triangle with 42 at the top and 6 and 7 at the bottom. Write the four facts around it.",
+    "abstract": "6 × 7 = 42, 7 × 6 = 42, 42 ÷ 6 = 7, 42 ÷ 7 = 6."
+  },
+  "why": {
+    "prompt": "Why do 6 × 7 = 42 and 42 ÷ 7 = 6 belong together?",
+    "answer": "6 × 7 means 6 groups of 7 make 42. If we split 42 into groups of 7, we get 6 groups back. Division undoes multiplication."
+  },
+  "problems": [
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "3 × 4 = 12. What is 12 ÷ 3?",
+      "answer": "4",
+      "explanation": "Division undoes multiplication."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "5 × 8 = 40. What is 40 ÷ 8?",
+      "answer": "5",
+      "explanation": "Divide by one number to find the other."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "24 ÷ 6 = 4. What is 4 × 6?",
+      "answer": "24",
+      "explanation": "The multiplication makes the total again."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write the other three facts in the family of 7 × 6 = 42.",
+      "answer": "6 × 7 = 42, 42 ÷ 6 = 7, 42 ÷ 7 = 6",
+      "explanation": "Swap the factors. Then divide by each one."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Find the number in the box: □ × 9 = 54",
+      "answer": "6",
+      "explanation": "54 ÷ 9 = 6."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Mia has 63 marbles. She puts 9 marbles in each bag. How many bags does she fill?",
+      "answer": "7",
+      "explanation": "63 ÷ 9 = 7 because 7 × 9 = 63."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Use 6 × 9 = 54 to find 54 ÷ 6 and 54 ÷ 9.",
+      "answer": "54 ÷ 6 = 9 and 54 ÷ 9 = 6",
+      "explanation": "Divide by one factor to get the other."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A farmer packs 72 eggs into trays of 6 eggs. Then 4 trays go in each box. How many boxes are needed?",
+      "answer": "3",
+      "explanation": "72 ÷ 6 = 12 trays. 12 ÷ 4 = 3 boxes."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Jay says 8 ÷ 2 = 4, so 2 ÷ 8 = 4 too. Spot the mistake.",
+      "answer": "Division cannot be swapped around. 2 ÷ 8 is not 4. In the family of 2, 4 and 8 we can write 8 ÷ 4 = 2.",
+      "explanation": "The big number comes first in a division."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which sentence does NOT belong to the family of 4, 7 and 28?",
+      "options": [
+        "4 × 7 = 28",
+        "7 × 4 = 28",
+        "28 ÷ 4 = 7",
+        "28 ÷ 7 = 4",
+        "4 ÷ 28 = 7"
+      ],
+      "points": 3,
+      "answer": "4 ÷ 28 = 7",
+      "explanation": "The big number 28 must come first in a division."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Two numbers multiply to make 36 and add up to make 13. What is the smaller number?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "9"
+      ],
+      "points": 4,
+      "answer": "4",
+      "explanation": "4 × 9 = 36 and 4 + 9 = 13."
+    },
+    {
+      "id": "c4-u4-c4-multiplication-and-division-fact-families-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A number is multiplied by 6. Then the answer is divided by 4. The final answer is 9. What was the number?",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "points": 5,
+      "answer": "6",
+      "explanation": "Work backwards. 9 × 4 = 36 and 36 ÷ 6 = 6. Check: 6 × 6 = 36 and 36 ÷ 4 = 9."
+    }
+  ]
+}

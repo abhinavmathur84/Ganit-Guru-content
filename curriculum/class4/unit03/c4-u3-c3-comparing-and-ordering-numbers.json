@@ -1,0 +1,143 @@
+{
+  "id": "c4-u3-c3-comparing-and-ordering-numbers",
+  "class": 4,
+  "unit": 3,
+  "unitTitle": "Numbers to 10,000",
+  "ncertReference": "Thousands Around Us (reference name only)",
+  "order": 3,
+  "title": "Comparing and ordering numbers",
+  "explanation": "To compare two numbers, first count the digits. A number with more digits is bigger. If both have 4 digits, compare the thousands digits first. The bigger thousands digit wins. If those are the same, compare the hundreds, then the tens, and then the ones. Use the signs > for greater than and < for less than. To put numbers in order, compare them two at a time and write the smallest first for ascending order.",
+  "example": "Compare 4,567 and 4,657. Both have 4 thousands. 5 hundreds is less than 6 hundreds, so 4,567 < 4,657.",
+  "altExplanation": "Think of a race. The thousands digit is the first runner. If one runner is ahead, the race is over. If they are level, look at the next runner, the hundreds digit, and so on. You stop as soon as you find the first place where the numbers are different.",
+  "visual": {
+    "concrete": "Make both numbers with base-ten blocks. Line up the big blocks first and see which number has more.",
+    "pictorial": "Write the two numbers one under the other with the places lined up. Draw a circle around the first place where the digits are different.",
+    "abstract": "4,567 < 4,657 because the hundreds digits 5 < 6. 999 < 1,000 because 999 has 3 digits and 1,000 has 4 digits."
+  },
+  "why": {
+    "prompt": "Why is 1,000 bigger than 999 even though 9 is a bigger digit than 1?",
+    "answer": "1,000 has 4 digits, so it has a thousands place. 999 has only 3 digits and nothing in the thousands. A number with more digits is bigger."
+  },
+  "problems": [
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is greater, 4,567 or 4,657?",
+      "answer": "4,657",
+      "explanation": "The thousands are the same. 6 hundreds is more than 5 hundreds."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write > or < : 3,210 ? 3,201",
+      "answer": "3,210 > 3,201",
+      "explanation": "Hundreds are the same. 1 ten is more than 0 tens."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is the smallest: 1,000, 999 or 1,001?",
+      "answer": "999",
+      "explanation": "999 has only 3 digits."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write in order, smallest first: 5,430, 5,043, 5,403",
+      "answer": "5,043, 5,403, 5,430",
+      "explanation": "The hundreds are 0, 4 and 4. Then compare the tens of 5,403 and 5,430."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Make the largest 4-digit number from the digits 3, 8, 1 and 6 using each once.",
+      "answer": "8,631",
+      "explanation": "Put the digits in order from biggest to smallest."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Three villages have 6,450, 6,054 and 6,540 people. Which village has the most people?",
+      "answer": "The village with 6,540 people",
+      "explanation": "Thousands are the same. The hundreds are 4, 0 and 5, and 5 is the biggest."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Write all the whole numbers between 4,998 and 5,003.",
+      "answer": "4,999, 5,000, 5,001, 5,002",
+      "explanation": "These are the numbers after 4,998 and before 5,003."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Mia scored 2,450 points on Tuesday, 2,540 on Wednesday and 2,405 on Thursday. On which day did she score the least?",
+      "answer": "Thursday",
+      "explanation": "The hundreds digits are 4, 5 and 4. Then compare the tens: 2,405 has 0 tens, and 2,450 has 5 tens. So 2,405 is the least."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sam says 999 is greater than 1,000 because 9 is greater than 1. Spot the mistake.",
+      "answer": "1,000 has 4 digits and 999 has only 3 digits. A number with more digits is bigger, so 1,000 > 999.",
+      "explanation": "Count the digits before you compare single digits."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number is the greatest?",
+      "options": [
+        "7,089",
+        "7,980",
+        "7,809",
+        "7,098",
+        "7,890"
+      ],
+      "points": 3,
+      "answer": "7,980",
+      "explanation": "All start with 7 thousands. 7,980 has the most hundreds, 9."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is the smallest digit that can go in the box so that 6,□50 is greater than 6,450?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "9"
+      ],
+      "points": 4,
+      "answer": "5",
+      "explanation": "With 4 in the box, the numbers are equal. With 5 it becomes 6,550 which is greater."
+    },
+    {
+      "id": "c4-u3-c3-comparing-and-ordering-numbers-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Use the digits 1, 2, 3 and 4 once each. How many 4-digit numbers can you make that are greater than 3,000?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "18",
+        "24"
+      ],
+      "points": 5,
+      "answer": "12",
+      "explanation": "The number must start with 3 or 4. There are 2 ways to pick the first digit and 6 ways to arrange the other three digits. 2 × 6 = 12."
+    }
+  ]
+}
