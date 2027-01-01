@@ -6,7 +6,7 @@
   "ncertReference": "We the Travellers (reference name only)",
   "order": 1,
   "title": "Place value up to lakhs",
-  "explanation": "A 6-digit number has six places: ones, tens, hundreds, thousands, ten thousands and lakhs. Ten tens make a hundred, ten hundreds make a thousand, ten thousands make a lakh. The number 4,56,328 has 4 lakhs, 5 ten thousands, 6 thousands, 3 hundreds, 2 tens and 8 ones. Each digit is worth its digit times its place. Some places write the same number as 456,328. The number is the same, only the commas move.",
+  "explanation": "A 6-digit number has six places: ones, tens, hundreds, thousands, ten thousands and lakhs. Ten tens make a hundred, ten hundreds make a thousand, ten thousands make a lakh. The number 4,56,328 has 4 lakhs, 5 ten thousands, 6 thousands, 3 hundreds, 2 tens and 8 ones. Each digit is worth the digit times the value of its place. Some countries put the commas differently and write the same number as 456,328. The number is the same, only the commas move.",
   "altExplanation": "Think of money. A 1 lakh note pile is 100 piles of 1,000. In 4,56,328, the digit 5 sits in the ten thousands place, so it is worth 5 x 10,000 = 50,000. A zero in a place keeps the place filled. In 3,07,000 the zero says there are no ten thousands.",
   "example": "A cricket ground sold 2,45,300 tickets in a season. That is 2 lakhs, 4 ten thousands, 5 thousands and 3 hundreds. The digit 4 is worth 40,000.",
   "visual": {

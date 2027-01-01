@@ -7,7 +7,7 @@
   "order": 3,
   "title": "Triangles, four-sided shapes and tiling patterns",
   "explanation": "A triangle has 3 sides. If all sides are equal it is equilateral. If two sides are equal it is isosceles. If no sides are equal it is scalene. A shape with 4 sides is a quadrilateral. A rectangle has 4 right angles and opposite sides equal. A square has 4 right angles and 4 equal sides, so a square is a special rectangle. A rhombus has 4 equal sides but its angles need not be right angles. Shapes that fit together with no gaps make a tiling pattern.",
-  "altExplanation": "Look at how shapes cover a floor. Squares, equilateral triangles and regular hexagons (all sides and angles equal) all fit together with no gaps. Pentagons with equal sides do not. To find a spot in a pattern such as triangle, square, pentagon that repeats, count how many shapes are in one group and divide.",
+  "altExplanation": "Look at how shapes cover a floor. Squares, equilateral triangles and regular hexagons (all sides and angles equal) all fit together with no gaps. Regular pentagons do not. To find a spot in a pattern such as triangle, square, pentagon that repeats, count how many shapes are in one group and divide.",
   "example": "A floor pattern goes triangle, square, pentagon, triangle, square, pentagon. The pattern has 3 shapes. The 7th shape is the first of the third group, a triangle.",
   "visual": {
     "concrete": "Cut out squares, triangles and hexagons from paper. Try covering a table with each shape with no gaps.",
