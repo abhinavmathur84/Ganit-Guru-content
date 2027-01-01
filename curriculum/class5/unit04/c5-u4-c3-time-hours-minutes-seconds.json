@@ -1,0 +1,143 @@
+{
+  "id": "c5-u4-c3-time-hours-minutes-seconds",
+  "class": 5,
+  "unit": 4,
+  "unitTitle": "Distance, Weight, Capacity and Time",
+  "ncertReference": "Racing Seconds (reference name only)",
+  "order": 3,
+  "title": "Time in hours, minutes and seconds",
+  "explanation": "1 hour = 60 minutes. 1 minute = 60 seconds. So 1 hour = 60 x 60 = 3,600 seconds. To change minutes and seconds into seconds, multiply the minutes by 60 and add the seconds: 3 min 20 s = 180 + 20 = 200 s. To change seconds back, divide by 60: 95 s = 1 min 35 s, because 60 + 35 = 95. To find an end time, add hours and minutes. If the minutes pass 60, carry 1 hour.",
+  "altExplanation": "Think of the clock face. The second hand goes all the way around in 1 minute. To find what time a film ends, add the hours first, then the minutes. 6:50 pm + 2 h = 8:50 pm. Then 8:50 + 25 min = 9:15 pm, because 10 minutes take us to 9:00 and 15 more make 9:15.",
+  "example": "A film starts at 6:50 pm and lasts 2 hours 25 minutes. It ends at 9:15 pm.",
+  "visual": {
+    "concrete": "Watch the second hand of a clock for one full turn. That is 1 minute. Clap 60 times along with it.",
+    "pictorial": "Draw a timeline from 6:50 pm with a jump of 2 hours and a jump of 25 minutes.",
+    "abstract": "1 h = 60 min = 60 x 60 s = 3,600 s"
+  },
+  "why": {
+    "prompt": "Why are there 60 seconds in a minute and not 100?",
+    "answer": "People who first divided the clock used groups of 60, because 60 can be split evenly into halves, thirds, quarters, fifths, sixths, tenths and twelfths. That makes time easy to share."
+  },
+  "problems": [
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many seconds are in 2 minutes?",
+      "answer": "120",
+      "explanation": "2 x 60 = 120."
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many minutes are in 180 seconds?",
+      "answer": "3",
+      "explanation": "180 / 60 = 3."
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many minutes are in 1 hour?",
+      "answer": "60",
+      "explanation": "1 hour = 60 minutes."
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Change 3 min 20 s into seconds.",
+      "answer": "200",
+      "explanation": "3 x 60 = 180 and 180 + 20 = 200."
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A race takes 95 seconds. Write this in minutes and seconds, like 2 min 5 s.",
+      "answer": "1 min 35 s",
+      "explanation": "95 = 60 + 35, so it is 1 minute 35 seconds."
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Meena leaves home at 4:45 pm and walks for 35 minutes. At what time does she arrive? Write like 5:10 pm.",
+      "answer": "5:20 pm",
+      "explanation": "4:45 + 15 min = 5:00. 35 - 15 = 20 more minutes. So 5:20 pm."
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "How many seconds are in 1 hour?",
+      "answer": "3600",
+      "explanation": "60 minutes x 60 seconds = 3,600."
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Kavi says, \"1 hour 30 minutes is 1.30 hours.\" Spot the mistake.",
+      "answer": "30 minutes is half an hour, so 1 hour 30 minutes is 1 and a half hours, or 1.5 hours. 1.30 would be 1 hour and 30 hundredths of an hour, which is wrong.",
+      "explanation": "Minutes go up to 60, not 100, so we cannot write them after a decimal point."
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A film starts at 6:50 pm and lasts 2 hours 25 minutes. At what time does it end? Write like 9:05 pm.",
+      "answer": "9:15 pm",
+      "explanation": "6:50 pm + 2 h = 8:50 pm. 8:50 pm + 10 min = 9:00 pm, and 15 more minutes make 9:15 pm."
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many seconds are there in 5 minutes 5 seconds?",
+      "answer": "305",
+      "explanation": "5 x 60 = 300 and 300 + 5 = 305.",
+      "options": [
+        "65",
+        "305",
+        "355",
+        "505",
+        "3005"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A clock gains 2 minutes every hour. It is set right at 8:00. What does it show when the true time is 12:00?",
+      "answer": "12:08",
+      "explanation": "4 hours pass, and the clock gains 2 x 4 = 8 minutes. So it shows 12:08.",
+      "options": [
+        "12:02",
+        "12:04",
+        "12:08",
+        "12:10",
+        "12:20"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u4-c3-time-hours-minutes-seconds-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A clock takes 10 seconds to strike 6 times (from the start of the first stroke to the start of the last). How many seconds does it take to strike 11 times?",
+      "answer": "20",
+      "explanation": "6 strokes have 5 gaps, so each gap is 10 / 5 = 2 seconds. 11 strokes have 10 gaps: 10 x 2 = 20 seconds.",
+      "options": [
+        "11",
+        "18",
+        "20",
+        "22",
+        "24"
+      ],
+      "points": 5
+    }
+  ]
+}

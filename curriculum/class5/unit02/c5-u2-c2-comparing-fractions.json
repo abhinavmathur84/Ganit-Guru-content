@@ -1,0 +1,143 @@
+{
+  "id": "c5-u2-c2-comparing-fractions",
+  "class": 5,
+  "unit": 2,
+  "unitTitle": "Fractions",
+  "ncertReference": "Fractions (reference name only)",
+  "order": 2,
+  "title": "Comparing fractions",
+  "explanation": "If the bottom numbers (denominators) are the same, the bigger top number (numerator) is the bigger fraction: 5/8 > 3/8. If the top numbers are the same, the smaller bottom number is the bigger fraction, because the pieces are bigger: 1/3 > 1/5. If both are different, change them to equivalent fractions with the same bottom number. To compare 2/3 and 3/4, use 12 as the bottom: 2/3 = 8/12 and 3/4 = 9/12. So 3/4 is bigger.",
+  "altExplanation": "Use half as a measuring stick. 3/7 is less than half because half of 7 is 3 and a half. 5/8 is more than half because half of 8 is 4. If two fractions are on different sides of 1/2, you can tell at once which one is bigger.",
+  "example": "Tina drank 3/5 litre of milk and Uma drank 5/8 litre. With 40 as the bottom number, 3/5 = 24/40 and 5/8 = 25/40. Uma drank a little more.",
+  "visual": {
+    "concrete": "Take two strips of paper of the same length. Fold one in 3 and one in 4. Shade 2 parts of the first and 3 parts of the second, then lay them side by side.",
+    "pictorial": "Draw two equal bars, one split into 12 parts in thirds and one in quarters. Shade 2/3 and 3/4 and see which shading is longer.",
+    "abstract": "2/3 = 8/12 and 3/4 = 9/12. Since 8 < 9, we have 2/3 < 3/4"
+  },
+  "why": {
+    "prompt": "Why is 1/8 smaller than 1/4 even though 8 is bigger than 4?",
+    "answer": "The bottom number tells how many equal pieces the whole is cut into. More pieces means each piece is smaller. 1/8 is one small piece and 1/4 is one bigger piece."
+  },
+  "problems": [
+    {
+      "id": "c5-u2-c2-comparing-fractions-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is greater, 3/8 or 5/8?",
+      "answer": "5/8",
+      "explanation": "The bottom numbers are the same, and 5 > 3."
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is greater, 1/3 or 1/5?",
+      "answer": "1/3",
+      "explanation": "The top numbers are the same. Thirds are bigger pieces than fifths."
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Fill in with > or <: 3/7 ? 1/2. Write the sign.",
+      "answer": "<",
+      "explanation": "Half of 7 is 3.5, so 3/7 is a little less than half."
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Which is greater, 2/3 or 3/4?",
+      "answer": "3/4",
+      "explanation": "2/3 = 8/12 and 3/4 = 9/12, and 9 > 8."
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 1/2, 1/3 and 1/6 in order from smallest to largest, with commas.",
+      "answer": "1/6, 1/3, 1/2",
+      "explanation": "All have top number 1. The bigger the bottom number, the smaller the fraction."
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Tina drank 3/5 litre of milk and Uma drank 5/8 litre. Who drank more, Tina or Uma?",
+      "answer": "Uma",
+      "explanation": "3/5 = 24/40 and 5/8 = 25/40, and 25 > 24."
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Write 3/4, 2/3 and 5/6 in order from smallest to largest, with commas.",
+      "answer": "2/3, 3/4, 5/6",
+      "explanation": "With 12 as the bottom number: 3/4 = 9/12, 2/3 = 8/12, 5/6 = 10/12. The order is 8, 9, 10."
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Lev says, \"1/8 is greater than 1/4 because 8 is greater than 4.\" Spot the mistake.",
+      "answer": "When the top numbers are the same, more pieces means smaller pieces. 1/4 is greater than 1/8.",
+      "explanation": "If a pizza is cut into 8 slices, each slice is smaller than a slice from a pizza cut into 4."
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A red rope is 5/6 metre long and a blue rope is 7/9 metre long. Which is longer and by how much?",
+      "answer": "Red by 1/18",
+      "explanation": "5/6 = 15/18 and 7/9 = 14/18. 15/18 - 14/18 = 1/18."
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these fractions is the smallest?",
+      "answer": "3/8",
+      "explanation": "Write each over 360: 1/2 = 180/360, 2/5 = 144/360, 3/8 = 135/360, 4/9 = 160/360 and 5/12 = 150/360. The smallest top number is 135, so 3/8 is the smallest.",
+      "options": [
+        "1/2",
+        "2/5",
+        "3/8",
+        "4/9",
+        "5/12"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many fractions with bottom number 12 lie strictly between 1/3 and 2/3?",
+      "answer": "3",
+      "explanation": "1/3 = 4/12 and 2/3 = 8/12. The fractions between are 5/12, 6/12 and 7/12. That is 3 fractions.",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "7"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u2-c2-comparing-fractions-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which fraction lies between 3/5 and 2/3?",
+      "answer": "5/8",
+      "explanation": "With 120 as the bottom number: 3/5 = 72/120, 2/3 = 80/120 and 5/8 = 75/120. 72 < 75 < 80.",
+      "options": [
+        "5/9",
+        "7/12",
+        "5/8",
+        "7/10",
+        "3/4"
+      ],
+      "points": 5
+    }
+  ]
+}

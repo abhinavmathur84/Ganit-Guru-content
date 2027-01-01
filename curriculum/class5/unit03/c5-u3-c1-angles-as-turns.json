@@ -1,0 +1,143 @@
+{
+  "id": "c5-u3-c1-angles-as-turns",
+  "class": 5,
+  "unit": 3,
+  "unitTitle": "Angles and Shapes",
+  "ncertReference": "Angles as Turns (reference name only)",
+  "order": 1,
+  "title": "Angles as turns",
+  "explanation": "An angle tells how much something turns. A full turn is 360 degrees (360°). A half turn is 180°. A quarter turn is 90°, and this is called a right angle. Three quarters of a turn is 270°. Turning the same way as a clock's hands is clockwise. Turning the other way is anticlockwise. The minute hand of a clock makes a full turn, 360°, in 60 minutes.",
+  "altExplanation": "Stand up and face the door. Turn to face the wall on your right. You made a quarter turn, a right angle. Turn again to face the back wall. That is a half turn in total, 180°. Each quarter turn adds another 90°, so four quarter turns bring you back to where you started: 4 x 90 = 360.",
+  "example": "The minute hand moves from 12 to 3 on a clock. That is 15 minutes, a quarter of an hour, so it made a quarter turn of 90°.",
+  "visual": {
+    "concrete": "Stand and turn yourself. Try a quarter turn, a half turn and a full turn, and feel where you end up.",
+    "pictorial": "Draw a circle with a dot in the middle and an arrow from the dot. Draw the arrow after a quarter turn, a half turn and three quarters.",
+    "abstract": "Full turn = 360°, half turn = 360 / 2 = 180°, quarter turn = 360 / 4 = 90°"
+  },
+  "why": {
+    "prompt": "Why are there 360 degrees in a full turn and not 100?",
+    "answer": "Long ago people chose 360 because it can be split evenly in many ways: into halves, thirds, quarters, fifths, sixths, eighths and tenths. That makes turns easy to share."
+  },
+  "problems": [
+    {
+      "id": "c5-u3-c1-angles-as-turns-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many degrees are in a full turn?",
+      "answer": "360",
+      "explanation": "A full turn is 360°."
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many degrees are in a half turn?",
+      "answer": "180",
+      "explanation": "360 / 2 = 180."
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many degrees are in a quarter turn?",
+      "answer": "90",
+      "explanation": "360 / 4 = 90. This is a right angle."
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many degrees are in a three-quarter turn?",
+      "answer": "270",
+      "explanation": "3 quarter turns: 3 x 90 = 270."
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Mia faces north and makes a half turn. Which way does she face now? Write north, south, east or west.",
+      "answer": "south",
+      "explanation": "A half turn points the opposite way. The opposite of north is south."
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "The minute hand of a clock moves from 12 to 3. How many degrees has it turned?",
+      "answer": "90",
+      "explanation": "12 to 3 is 15 minutes, which is a quarter of an hour, a quarter turn of 90°."
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "The hour hand moves from 12 to 4. How many degrees has it turned?",
+      "answer": "120",
+      "explanation": "The clock has 12 hours for 360°, so each hour is 30°. 4 x 30 = 120."
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Ria says, \"A right angle is a half turn.\" Spot the mistake.",
+      "answer": "A right angle is a quarter turn, which is 90°. A half turn is 180°.",
+      "explanation": "Two right angles make a half turn, and four right angles make a full turn."
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Ravi faces east. He makes a quarter turn to his left, then another quarter turn to his left. Which way is he facing? Write north, south, east or west.",
+      "answer": "west",
+      "explanation": "Turning left from east you face north. Turning left again from north you face west."
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many degrees does the minute hand turn in 10 minutes?",
+      "answer": "60",
+      "explanation": "60 minutes is 360°, so 10 minutes is one sixth: 360 / 6 = 60.",
+      "options": [
+        "30",
+        "45",
+        "60",
+        "90",
+        "120"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The hour hand turns 30° in one hour. How many degrees does it turn from 3:00 to 3:30?",
+      "answer": "15",
+      "explanation": "Half an hour is half of 30°, which is 15°.",
+      "options": [
+        "15",
+        "30",
+        "45",
+        "90",
+        "180"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u3-c1-angles-as-turns-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "At 7:00 the smaller angle between the hour hand and the minute hand is",
+      "answer": "150",
+      "explanation": "At 7:00 the hands are 7 hours apart one way, 7 x 30 = 210°, and 5 hours the other way, 5 x 30 = 150°. The smaller angle is 150°.",
+      "options": [
+        "120",
+        "150",
+        "180",
+        "210",
+        "240"
+      ],
+      "points": 5
+    }
+  ]
+}

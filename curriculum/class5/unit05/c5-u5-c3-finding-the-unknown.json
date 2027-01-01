@@ -1,0 +1,143 @@
+{
+  "id": "c5-u5-c3-finding-the-unknown",
+  "class": 5,
+  "unit": 5,
+  "unitTitle": "Multiplication and Division in Life",
+  "ncertReference": "Coconut Farm (reference name only)",
+  "order": 3,
+  "title": "Finding the unknown number with a letter",
+  "explanation": "Sometimes a number is hidden. We use a letter, like n, to stand for it. n + 8 = 15 means that some number plus 8 makes 15. To find it, undo what was done: 15 - 8 = 7, so n = 7. Adding is undone by subtracting, and subtracting by adding. Multiplying is undone by dividing, and dividing by multiplying. With two steps, undo them in backward order: 4 x n + 2 = 26. First take away 2: 24. Then divide by 4: n = 6. Always check by putting the number back.",
+  "altExplanation": "Think of a balance scale. Both sides must stay level, so whatever you do to one side you do to the other. In 4 x n + 2 = 26, take 2 from both sides to get 4 x n = 24. Then share both sides by 4 to get n = 6. Check: 4 x 6 + 2 = 26.",
+  "example": "Rahul buys 4 notebooks for n rupees each and a pen for 8 rupees, and pays 56 rupees in all. So 4 x n + 8 = 56. Take away 8: 4 x n = 48. Then n = 12. Each notebook costs 12 rupees.",
+  "visual": {
+    "concrete": "Put a closed paper cup over some counters with 8 more counters beside it. Tell a friend there are 15 in all and find what is under the cup.",
+    "pictorial": "Draw a bar model: one long bar of 15 made of a box n and a box 8.",
+    "abstract": "n + 8 = 15, so n = 15 - 8 = 7"
+  },
+  "why": {
+    "prompt": "Why do we use a letter for a number we do not know?",
+    "answer": "A letter is a short way to write 'the number we are looking for'. It lets us write the puzzle down and then solve it step by step. Any letter will do."
+  },
+  "problems": [
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "n + 8 = 15. What is n?",
+      "answer": "7",
+      "explanation": "15 - 8 = 7."
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "3 x n = 24. What is n?",
+      "answer": "8",
+      "explanation": "24 / 3 = 8."
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "n - 5 = 9. What is n?",
+      "answer": "14",
+      "explanation": "9 + 5 = 14. Check: 14 - 5 = 9."
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "4 x n + 2 = 26. What is n?",
+      "answer": "6",
+      "explanation": "26 - 2 = 24 and 24 / 4 = 6. Check: 4 x 6 + 2 = 26."
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "n / 5 = 12. What is n?",
+      "answer": "60",
+      "explanation": "Undo dividing by 5 by multiplying: 12 x 5 = 60."
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Ria has some stickers. A friend gives her 15 more and now she has 42. How many stickers did she have at first?",
+      "answer": "27",
+      "explanation": "n + 15 = 42, so n = 42 - 15 = 27."
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "3 x n + 7 = 40. What is n?",
+      "answer": "11",
+      "explanation": "40 - 7 = 33 and 33 / 3 = 11. Check: 3 x 11 + 7 = 40."
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Jay solves n + 9 = 20 and says n = 29 because 20 + 9 = 29. Spot the mistake.",
+      "answer": "Adding 9 is undone by subtracting 9, not by adding. n = 20 - 9 = 11. Check: 11 + 9 = 20.",
+      "explanation": "If n were 29 then n + 9 would be 38, not 20."
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Rahul buys 4 notebooks that cost n rupees each and a pen that costs 8 rupees. He pays 56 rupees in all. How many rupees does one notebook cost?",
+      "answer": "12",
+      "explanation": "4 x n + 8 = 56. 56 - 8 = 48 and 48 / 4 = 12."
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "2 x n = n + 9. What is n?",
+      "answer": "9",
+      "explanation": "Two n on one side and one n plus 9 on the other. Take one n from both sides and n = 9. Check: 2 x 9 = 18 and 9 + 9 = 18.",
+      "options": [
+        "3",
+        "6",
+        "9",
+        "12",
+        "18"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "n + n + n = 2 x n + 7. What is n?",
+      "answer": "7",
+      "explanation": "Three n equals two n plus 7. Take two n from both sides and n = 7. Check: 21 = 14 + 7.",
+      "options": [
+        "3",
+        "5",
+        "7",
+        "9",
+        "14"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u5-c3-finding-the-unknown-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "x + y = 10 and x - y = 4. What is x?",
+      "answer": "7",
+      "explanation": "Adding the two: (x + y) + (x - y) = 14, so 2 x x = 14 and x = 7. Then y = 3. Check: 7 + 3 = 10 and 7 - 3 = 4.",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "7",
+        "10"
+      ],
+      "points": 5
+    }
+  ]
+}

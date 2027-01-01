@@ -1,0 +1,143 @@
+{
+  "id": "c5-u1-c4-add-subtract-large-numbers",
+  "class": 5,
+  "unit": 1,
+  "unitTitle": "Large Numbers and Operations",
+  "ncertReference": "We the Travellers (reference name only)",
+  "order": 4,
+  "title": "Adding and subtracting large numbers",
+  "explanation": "To add large numbers, line up the digits by place and add from the ones column to the left. If a column makes 10 or more, carry 1 to the next column. To subtract, also start from the ones. If the top digit is smaller, borrow 1 from the next place (it is worth 10 here). Always check by estimating with rounded numbers. 45,678 + 23,456 is about 46,000 + 23,000 = 69,000, and the exact answer is 69,134.",
+  "altExplanation": "Split each number into parts and add the parts. 45,678 + 23,456: add the ten thousands 40,000 + 20,000 = 60,000, the thousands 5,000 + 3,000 = 8,000, the hundreds 600 + 400 = 1,000, the rest 78 + 56 = 134. Total 60,000 + 8,000 + 1,000 + 134 = 69,134. For subtraction, you can check by adding the answer back.",
+  "example": "A school collected Rs 1,25,400 in the first year and Rs 98,750 in the second. Together: 125,400 + 98,750 = 2,24,150 rupees.",
+  "visual": {
+    "concrete": "Use play money notes. Put both amounts together, then swap 10 notes of one kind for 1 note of the next kind.",
+    "pictorial": "Write the two numbers one under the other in a place value chart. Draw little arrows for each carry.",
+    "abstract": "45,678 + 23,456: ones 8 + 6 = 14 (write 4, carry 1), and so on. Answer 69,134"
+  },
+  "why": {
+    "prompt": "Why do we start adding from the ones column and not from the left?",
+    "answer": "A carry moves to the left. If we start at the ones we already know every carry when we reach the next column."
+  },
+  "problems": [
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "23,400 + 12,300 = ? (no commas)",
+      "answer": "35700",
+      "explanation": "234 hundreds + 123 hundreds = 357 hundreds."
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "50,000 - 20,000 = ? (no commas)",
+      "answer": "30000",
+      "explanation": "5 ten thousands - 2 ten thousands = 3 ten thousands."
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "6,500 + 2,700 = ? (no commas)",
+      "answer": "9200",
+      "explanation": "65 hundreds + 27 hundreds = 92 hundreds."
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "45,678 + 23,456 = ? (no commas)",
+      "answer": "69134",
+      "explanation": "Ones 8+6=14, tens 7+5+1=13, hundreds 6+4+1=11, thousands 5+3+1=9, ten thousands 4+2=6. Answer 69134."
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "80,000 - 34,567 = ? (no commas)",
+      "answer": "45433",
+      "explanation": "80,000 - 34,567: 34,567 + 45,433 = 80,000."
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A school collected Rs 1,25,400 in the first year and Rs 98,750 in the second year. How many rupees in all? (no commas)",
+      "answer": "224150",
+      "explanation": "125400 + 98750 = 224150."
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "3,04,005 - 1,98,767 = ? (no commas)",
+      "answer": "105238",
+      "explanation": "Check by adding: 198767 + 105238 = 304005."
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sam writes 5,000 - 1,234 = 4,234 because he did 5 - 1 = 4, 2 - 0 = 2, 3 - 0 = 3 and 4 - 0 = 4. Spot the mistake.",
+      "answer": "He always took the smaller digit from the bigger one. 0 - 4 cannot be done, so he must borrow. The right answer is 3,766.",
+      "explanation": "5000 - 1234: 1234 + 3766 = 5000, so 3766 is correct."
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A village has 1,45,320 people. 28,765 people move away and 12,400 new people arrive. How many people live there now? (no commas)",
+      "answer": "128955",
+      "explanation": "145320 - 28765 = 116555. Then 116555 + 12400 = 128955."
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A + 3,000 = 12,500 + 7,500. What is A?",
+      "answer": "17,000",
+      "explanation": "12,500 + 7,500 = 20,000. A = 20,000 - 3,000 = 17,000.",
+      "options": [
+        "9,000",
+        "15,000",
+        "17,000",
+        "23,000",
+        "25,000"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Two numbers add up to 1,00,000. One of them is 64,250. What is the other one?",
+      "answer": "35,750",
+      "explanation": "1,00,000 - 64,250 = 35,750.",
+      "options": [
+        "34,750",
+        "35,750",
+        "35,850",
+        "36,750",
+        "45,750"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u1-c4-add-subtract-large-numbers-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "What is 1 + 2 + 3 + ... + 20?",
+      "answer": "210",
+      "explanation": "Pair up the numbers: 1 + 20, 2 + 19, 3 + 18 and so on. Each pair makes 21 and there are 10 pairs. 10 x 21 = 210.",
+      "options": [
+        "200",
+        "205",
+        "210",
+        "220",
+        "420"
+      ],
+      "points": 5
+    }
+  ]
+}

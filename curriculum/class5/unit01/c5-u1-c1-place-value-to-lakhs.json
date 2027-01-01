@@ -1,0 +1,143 @@
+{
+  "id": "c5-u1-c1-place-value-to-lakhs",
+  "class": 5,
+  "unit": 1,
+  "unitTitle": "Large Numbers and Operations",
+  "ncertReference": "We the Travellers (reference name only)",
+  "order": 1,
+  "title": "Place value up to lakhs",
+  "explanation": "A 6-digit number has six places: ones, tens, hundreds, thousands, ten thousands and lakhs. Ten tens make a hundred, ten hundreds make a thousand, ten thousands make a lakh. The number 4,56,328 has 4 lakhs, 5 ten thousands, 6 thousands, 3 hundreds, 2 tens and 8 ones. Each digit is worth the digit times the value of its place. Some countries put the commas differently and write the same number as 456,328. The number is the same, only the commas move.",
+  "altExplanation": "Think of money. A 1 lakh note pile is 100 piles of 1,000. In 4,56,328, the digit 5 sits in the ten thousands place, so it is worth 5 x 10,000 = 50,000. A zero in a place keeps the place filled. In 3,07,000 the zero says there are no ten thousands.",
+  "example": "A cricket ground sold 2,45,300 tickets in a season. That is 2 lakhs, 4 ten thousands, 5 thousands and 3 hundreds. The digit 4 is worth 40,000.",
+  "visual": {
+    "concrete": "Use play money: notes of 1,00,000, 10,000, 1,000, 100, 10 and 1. Build 3,24,105 by picking the notes.",
+    "pictorial": "Draw a place value chart with six columns: lakhs, ten thousands, thousands, hundreds, tens, ones. Write each digit in its column.",
+    "abstract": "3,24,105 = 3 x 1,00,000 + 2 x 10,000 + 4 x 1,000 + 1 x 100 + 0 x 10 + 5 x 1"
+  },
+  "why": {
+    "prompt": "Why does a zero matter in a number like 3,07,000?",
+    "answer": "The zero keeps the other digits in their correct places. Without it the 7 would slide into the ten thousands place and the number would become much smaller."
+  },
+  "problems": [
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many thousands make one lakh?",
+      "answer": "100",
+      "explanation": "10 thousands make a ten thousand and 10 ten thousands make a lakh, so 10 x 10 = 100 thousands."
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is the value of the digit 7 in 27,450?",
+      "answer": "7000",
+      "explanation": "7 is in the thousands place, so it is worth 7 x 1,000 = 7,000."
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write 5 lakhs 20 thousand in digits (no commas).",
+      "answer": "520000",
+      "explanation": "5 lakhs = 500000 and 20 thousand = 20000. 500000 + 20000 = 520000."
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is the value of the digit 6 in 3,46,218?",
+      "answer": "6000",
+      "explanation": "The places are 3 lakhs, 4 ten thousands, 6 thousands, so 6 is worth 6,000."
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many ten thousands are there in 3,40,000?",
+      "answer": "34",
+      "explanation": "3,40,000 = 340,000 and 340,000 / 10,000 = 34."
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A bus company sold 3 lakhs 8 thousand tickets in a year. Write that number in digits (no commas).",
+      "answer": "308000",
+      "explanation": "3 lakhs = 300000 and 8 thousand = 8000. 300000 + 8000 = 308000. There are no ten thousands, so a 0 goes there."
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Use each digit 4, 0, 7, 2, 9, 5 once. What is the smallest 6-digit number you can make?",
+      "answer": "204579",
+      "explanation": "Put the smallest digits first, but a 6-digit number cannot start with 0. So start with 2, then 0, then 4, 5, 7, 9: 204579."
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tara says, \"3,07,000 is the same as 37,000 because zeros do not matter.\" Spot the mistake.",
+      "answer": "The zero holds the ten thousands place. 3,07,000 is 3 lakhs and 7 thousand, which is 307000. 37000 is much smaller.",
+      "explanation": "Zeros hold places. Without the zero, every digit to its left moves one place to the right and is worth less."
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A ticket counter has given out 99,999 tickets. The next person gets the very next number. What number is on that ticket? Write it in digits (no commas).",
+      "answer": "100000",
+      "explanation": "One more than 99,999 is 1,00,000, which is one lakh."
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "In which number is the digit 5 worth exactly 50,000?",
+      "answer": "50,412",
+      "explanation": "In 50,412 the 5 is in the ten thousands place, so it is worth 50,000. In 5,04,120 it is worth 5,00,000. In 15,204 it is worth 5,000. In 2,05,400 it is worth 5,000. In 40,512 it is worth 500.",
+      "options": [
+        "5,04,120",
+        "15,204",
+        "2,05,400",
+        "40,512",
+        "50,412"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many 4-digit numbers can be made using only the digits 1 and 2, if a digit may repeat?",
+      "answer": "16",
+      "explanation": "Each of the 4 places can be 1 or 2. That is 2 x 2 x 2 x 2 = 16 numbers.",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "16",
+        "24"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u1-c1-place-value-to-lakhs-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The digits 1, 2, 3, 4, 5, 6 are each used once to make the largest and the smallest 6-digit numbers. What is the difference between them?",
+      "answer": "530865",
+      "explanation": "Largest is 654321 and smallest is 123456. 654321 - 123456 = 530865.",
+      "options": [
+        "530765",
+        "530855",
+        "530865",
+        "531865",
+        "540865"
+      ],
+      "points": 5
+    }
+  ]
+}

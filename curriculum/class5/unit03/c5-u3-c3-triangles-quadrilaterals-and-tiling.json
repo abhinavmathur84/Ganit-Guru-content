@@ -1,0 +1,143 @@
+{
+  "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling",
+  "class": 5,
+  "unit": 3,
+  "unitTitle": "Angles and Shapes",
+  "ncertReference": "Shapes and Patterns (reference name only)",
+  "order": 3,
+  "title": "Triangles, four-sided shapes and tiling patterns",
+  "explanation": "A triangle has 3 sides. If all sides are equal it is equilateral. If two sides are equal it is isosceles. If no sides are equal it is scalene. A shape with 4 sides is a quadrilateral. A rectangle has 4 right angles and opposite sides equal. A square has 4 right angles and 4 equal sides, so a square is a special rectangle. A rhombus has 4 equal sides but its angles need not be right angles. Shapes that fit together with no gaps make a tiling pattern.",
+  "altExplanation": "Look at how shapes cover a floor. Squares, equilateral triangles and regular hexagons (all sides and angles equal) all fit together with no gaps. Regular pentagons do not. To find a spot in a pattern such as triangle, square, pentagon that repeats, count how many shapes are in one group and divide.",
+  "example": "A floor pattern goes triangle, square, pentagon, triangle, square, pentagon. The pattern has 3 shapes. The 7th shape is the first of the third group, a triangle.",
+  "visual": {
+    "concrete": "Cut out squares, triangles and hexagons from paper. Try covering a table with each shape with no gaps.",
+    "pictorial": "Draw a row of the pattern triangle, square, pentagon three times and circle each group of three.",
+    "abstract": "The 20th shape: 20 = 6 groups of 3 (18) + 2, so it is the 2nd shape in a group"
+  },
+  "why": {
+    "prompt": "Why is a square also a rectangle?",
+    "answer": "A rectangle is a four-sided shape with four right angles and opposite sides equal. A square has all of these, so it is a special rectangle whose sides are all equal."
+  },
+  "problems": [
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many sides does a quadrilateral have?",
+      "answer": "4",
+      "explanation": "Quad means four."
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many equal sides does an equilateral triangle have?",
+      "answer": "3",
+      "explanation": "Equilateral means all sides are equal."
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many right angles does a rectangle have?",
+      "answer": "4",
+      "explanation": "All four corners of a rectangle are right angles."
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A triangle has sides of 5 cm, 5 cm and 8 cm. Is it equilateral, isosceles or scalene?",
+      "answer": "isosceles",
+      "explanation": "Two sides are equal (5 and 5), the third is different."
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many sides do a pentagon and a hexagon have in all?",
+      "answer": "11",
+      "explanation": "A pentagon has 5 sides and a hexagon has 6. 5 + 6 = 11."
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A floor tile is a regular hexagon with each side 4 cm. What is the distance all the way around the tile, in cm?",
+      "answer": "24",
+      "explanation": "A hexagon has 6 sides. 6 x 4 = 24 cm."
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A pattern goes triangle, square, pentagon and then repeats. What is the 20th shape? Write triangle, square or pentagon.",
+      "answer": "square",
+      "explanation": "Each group has 3 shapes. 20 = 6 x 3 + 2, so the 20th is the 2nd shape of a group, a square."
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p8",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Vik says, \"A square is not a rectangle because its sides are all equal.\" Spot the mistake.",
+      "answer": "A rectangle needs 4 right angles and opposite sides equal. A square has all of that, so it is a special rectangle.",
+      "explanation": "Having all sides equal does not stop a shape being a rectangle."
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p9",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A tiled wall has 5 rows. The first row has 1 tile, the second has 2, the third has 3, and so on. How many tiles are there in all?",
+      "answer": "15",
+      "explanation": "1 + 2 + 3 + 4 + 5 = 15."
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A shape has 4 equal sides and no right angles. Which shape could it be?",
+      "answer": "rhombus",
+      "explanation": "A square has right angles and a rectangle has unequal sides. A rhombus has 4 equal sides and slanted angles.",
+      "options": [
+        "square",
+        "rectangle",
+        "rhombus",
+        "triangle",
+        "pentagon"
+      ],
+      "points": 3
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A big square is made of 2 rows of 2 small squares. How many squares of all sizes can you find?",
+      "answer": "5",
+      "explanation": "There are 4 small squares and 1 big square made of all four. 4 + 1 = 5.",
+      "options": [
+        "4",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "points": 4
+    },
+    {
+      "id": "c5-u3-c3-triangles-quadrilaterals-and-tiling-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A big square is made of 3 rows of 3 small squares. How many squares of all sizes can you find?",
+      "answer": "14",
+      "explanation": "1 x 1 squares: 9. 2 x 2 squares: 4. 3 x 3 square: 1. 9 + 4 + 1 = 14.",
+      "options": [
+        "9",
+        "12",
+        "13",
+        "14",
+        "18"
+      ],
+      "points": 5
+    }
+  ]
+}
