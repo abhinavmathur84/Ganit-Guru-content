@@ -1,0 +1,143 @@
+{
+  "id": "c4-u2-c1-number-patterns-and-rules",
+  "class": 4,
+  "unit": 2,
+  "unitTitle": "Patterns",
+  "ncertReference": "Pattern Around Us (reference name only)",
+  "order": 1,
+  "title": "Number patterns and rules",
+  "explanation": "A number pattern is a list of numbers that follows a rule. To find the rule, look at how each number changes to the next one. In 5, 10, 15, 20 the rule is add 5. In 40, 35, 30, 25 the rule is take away 5. Some rules multiply, like 2, 4, 8, 16, where each number is doubled. Once you know the rule, you can find the next numbers and the missing ones.",
+  "example": "The pattern 3, 6, 9, 12 has the rule add 3. The next numbers are 15 and 18.",
+  "altExplanation": "Think of climbing stairs. If each jump goes up the same number of steps, you land on a pattern of numbers. Write down where you land each time. The jump size is the rule. To check a rule, try it on every pair of neighbours, not just the first pair.",
+  "visual": {
+    "concrete": "Put counters in a line. Start with 2 counters and keep adding 5 counters each time. Count the total after each addition and write it down.",
+    "pictorial": "Draw a number line. Draw the same jump again and again and mark each landing. Write the jump size above each arc.",
+    "abstract": "Start 3, rule +4: 3, 7, 11, 15, 19. Start 100, rule -10: 100, 90, 80, 70."
+  },
+  "why": {
+    "prompt": "Why must the rule work for every pair of neighbours in a pattern?",
+    "answer": "A rule is a promise about the whole pattern. If it fails for even one pair, it is not the true rule. So check it on all pairs before you trust it."
+  },
+  "problems": [
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What number comes next? 5, 10, 15, 20, ?",
+      "answer": "25",
+      "explanation": "The rule is add 5. 20 + 5 = 25."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What number comes next? 40, 35, 30, 25, ?",
+      "answer": "20",
+      "explanation": "The rule is take away 5. 25 - 5 = 20."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is the rule for 3, 6, 9, 12?",
+      "answer": "Add 3",
+      "explanation": "Each number is 3 more than the one before."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Find the next number: 12, 19, 26, 33, ?",
+      "answer": "40",
+      "explanation": "The rule is add 7. 33 + 7 = 40."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Find the missing number: 100, 90, 80, ?, 60",
+      "answer": "70",
+      "explanation": "The rule is take away 10. 80 - 10 = 70."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A plant is 4 cm tall in week 1. It grows 3 cm every week. How tall is it in week 4?",
+      "answer": "13 cm",
+      "explanation": "Week 1: 4. Week 2: 7. Week 3: 10. Week 4: 13."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Find the next number: 2, 4, 8, 16, ?",
+      "answer": "32",
+      "explanation": "Each number is double the one before. 16 doubled is 32."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Rani saves 5 rupees on day 1, 10 rupees on day 2 and 15 rupees on day 3. She keeps going in the same way. How much does she save on day 8?",
+      "answer": "40 rupees",
+      "explanation": "She saves 5 times the day number. 5 × 8 = 40."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tom says 2, 5, 8, 12 follows the rule add 3. Spot the mistake.",
+      "answer": "8 + 3 = 11, not 12. The rule add 3 does not work for the last pair, so it is not the right rule. With add 3 the next number after 8 is 11.",
+      "explanation": "A rule must work for every pair of neighbours."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number does not belong in this pattern? 4, 8, 12, 15, 20",
+      "options": [
+        "4",
+        "8",
+        "12",
+        "15",
+        "20"
+      ],
+      "points": 3,
+      "answer": "15",
+      "explanation": "The pattern adds 4 each time: 4, 8, 12, 16, 20. The number 15 should be 16."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A pattern starts 3, 7, 11, 15. Which of these numbers is in the same pattern?",
+      "options": [
+        "21",
+        "25",
+        "27",
+        "30",
+        "33"
+      ],
+      "points": 4,
+      "answer": "27",
+      "explanation": "The pattern adds 4: 3, 7, 11, 15, 19, 23, 27. None of the other numbers appear."
+    },
+    {
+      "id": "c4-u2-c1-number-patterns-and-rules-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A pattern starts at 2 and adds 5 each time. What is the 10th number?",
+      "options": [
+        "42",
+        "45",
+        "47",
+        "50",
+        "52"
+      ],
+      "points": 5,
+      "answer": "47",
+      "explanation": "The 10th number is the start plus 9 jumps of 5. 2 + 45 = 47."
+    }
+  ]
+}

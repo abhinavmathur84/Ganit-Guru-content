@@ -1,0 +1,143 @@
+{
+  "id": "c4-u2-c3-growing-patterns",
+  "class": 4,
+  "unit": 2,
+  "unitTitle": "Patterns",
+  "ncertReference": "Pattern Around Us (reference name only)",
+  "order": 3,
+  "title": "Growing patterns",
+  "explanation": "A growing pattern gets bigger by the same amount each step. Look at squares made from sticks in a row. One square needs 4 sticks. Two squares joined together need 7 sticks. Three squares need 10 sticks. Each new square adds 3 sticks. So the rule is start at 4 and add 3 each time. With a growing pattern you can tell how many things you need for a step far away without drawing it.",
+  "example": "Squares in a row: 4 sticks, 7 sticks, 10 sticks, 13 sticks. Each step adds 3 sticks.",
+  "altExplanation": "Imagine a row of tables in a hall. One table seats 6 children. When you push another table to the end, it adds 2 more seats. The first step is special and the later steps all add the same amount. Write down the numbers for the first few steps. Then find how much is added each time.",
+  "visual": {
+    "concrete": "Use real sticks or straws. Make one square. Then add one square at a time and count the total number of sticks each time.",
+    "pictorial": "Draw the first three steps. Write the number of sticks under each drawing and draw an arrow labelled +3 between them.",
+    "abstract": "Step 1: 4. Each next step adds 3. So step n has 4 + 3 × (n - 1) sticks."
+  },
+  "why": {
+    "prompt": "Why does each new square add only 3 sticks and not 4?",
+    "answer": "A new square is joined to the square before it, so they share one side. That side is already there, so only 3 new sticks are needed."
+  },
+  "problems": [
+    {
+      "id": "c4-u2-c3-growing-patterns-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What comes next? 1, 3, 5, 7, ?",
+      "answer": "9",
+      "explanation": "The rule is add 2."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A tower of blocks has 2, 4, 6, 8 blocks at steps 1 to 4. What is the rule?",
+      "answer": "Add 2",
+      "explanation": "Each step has 2 more blocks."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What comes next? 4, 7, 10, ?",
+      "answer": "13",
+      "explanation": "The rule is add 3."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Squares in a row use 4, 7, 10, 13 sticks for 1, 2, 3, 4 squares. How many sticks do 5 squares need?",
+      "answer": "16",
+      "explanation": "13 + 3 = 16."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A stair pattern uses 1, 3, 6, 10 blocks. The blocks added each step are 2, 3, 4. How many blocks does the next step use?",
+      "answer": "15",
+      "explanation": "The next step adds 5 blocks. 10 + 5 = 15."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "One table seats 6 children. Every table added to the row seats 2 more children. How many children can sit at a row of 6 tables?",
+      "answer": "16",
+      "explanation": "Step 1 is 6. Five more tables add 5 × 2 = 10. 6 + 10 = 16."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A row of triangles uses 3, 5, 7, 9 sticks for 1, 2, 3, 4 triangles. How many sticks do 10 triangles need?",
+      "answer": "21",
+      "explanation": "Start at 3 and add 2 nine times. 3 + 18 = 21."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Anu plants seeds. Row 1 has 2 seeds, row 2 has 5 seeds and row 3 has 8 seeds. The pattern keeps going. How many seeds are in row 6?",
+      "answer": "17",
+      "explanation": "The rule is add 3. Row 4 has 11, row 5 has 14 and row 6 has 17."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Ria says squares in a row use 4, 7, 10 sticks so 6 squares use 6 × 3 = 18 sticks. Spot the mistake.",
+      "answer": "6 squares use 4 + 5 × 3 = 19 sticks. The first square needs 4 sticks and only the 5 extra squares add 3 each.",
+      "explanation": "The first step is special, so you cannot just multiply by 3."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Each step adds the same number of dots. Step 2 has 11 dots and step 4 has 19 dots. How many dots does step 3 have?",
+      "options": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17"
+      ],
+      "points": 3,
+      "answer": "15",
+      "explanation": "From step 2 to step 4 is 8 dots in 2 steps, so 4 dots per step. 11 + 4 = 15."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Step 1 has 1 block, step 2 has 4 blocks and step 3 has 7 blocks. The pattern keeps going. Which step has 25 blocks?",
+      "options": [
+        "7th",
+        "8th",
+        "9th",
+        "10th",
+        "11th"
+      ],
+      "points": 4,
+      "answer": "9th",
+      "explanation": "Each step adds 3. 25 - 1 = 24 and 24 ÷ 3 = 8 steps after the first, so it is the 9th step."
+    },
+    {
+      "id": "c4-u2-c3-growing-patterns-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "One square needs 4 sticks. Each extra square joined in a row needs 3 more sticks. Mira has 40 sticks. How many squares can she make in one row?",
+      "options": [
+        "10",
+        "11",
+        "12",
+        "13",
+        "14"
+      ],
+      "points": 5,
+      "answer": "13",
+      "explanation": "13 squares need 4 + 12 × 3 = 40 sticks exactly. 14 squares would need 43 sticks."
+    }
+  ]
+}

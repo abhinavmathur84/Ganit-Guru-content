@@ -1,0 +1,143 @@
+{
+  "id": "c4-u1-c3-grid-positions",
+  "class": 4,
+  "unit": 1,
+  "unitTitle": "Shapes and Position",
+  "ncertReference": "Shapes Around Us; Hide and Seek (reference name only)",
+  "order": 3,
+  "title": "Positions on a grid",
+  "explanation": "A grid helps us say exactly where something is. We start at the corner marked 0. Lines go across and up. We write a position as two numbers in brackets, like (3, 2). The first number tells how many steps across. The second number tells how many steps up. So (3, 2) means 3 across and 2 up. The order matters: (3, 2) and (2, 3) are different places.",
+  "example": "On a map the library is at (4, 1). From the corner, walk 4 steps across and then 1 step up to reach the library.",
+  "altExplanation": "Think of going to the top shelf of a bookcase. First you walk along the wall to the right spot. Then you reach up to the right shelf. A grid position does the same. Go along first, then go up. Always say across before up.",
+  "visual": {
+    "concrete": "Make a grid on the floor with chalk or tape. Stand on the corner 0. Walk 3 squares across and 2 squares up. Say your position out loud.",
+    "pictorial": "Draw a grid with numbers along the bottom and up the side. Mark the point (3, 2) with a dot. Draw a line across to 3, then a line up to 2.",
+    "abstract": "(across, up). (3, 2) means 3 across and 2 up."
+  },
+  "why": {
+    "prompt": "Why are (2, 5) and (5, 2) two different places?",
+    "answer": "The first number is always across and the second is always up. (2, 5) is 2 across and 5 up. (5, 2) is 5 across and 2 up. They are in different spots, so the order matters."
+  },
+  "problems": [
+    {
+      "id": "c4-u1-c3-grid-positions-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "You move 3 across and 2 up from the corner 0. What is your position?",
+      "answer": "(3, 2)",
+      "explanation": "Write across first and up second."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "In the position (5, 1), how many steps across is it?",
+      "answer": "5",
+      "explanation": "The first number is across."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "In the position (2, 6), how many steps up is it?",
+      "answer": "6",
+      "explanation": "The second number is up."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A robot is at (1, 1). It moves 3 across and 2 up. Where is it now?",
+      "answer": "(4, 3)",
+      "explanation": "1 + 3 = 4 across and 1 + 2 = 3 up."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A robot is at (6, 4). It moves 2 steps left and 1 step down. Where is it now?",
+      "answer": "(4, 3)",
+      "explanation": "Left reduces across: 6 - 2 = 4. Down reduces up: 4 - 1 = 3."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "On a map the school is at (2, 5) and the park is at (2, 1). How many steps straight down is it from the school to the park?",
+      "answer": "4",
+      "explanation": "Both are 2 across. Only the up number changes: 5 - 1 = 4."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Three corners of a rectangle are (1, 1), (4, 1) and (4, 3). What is the fourth corner?",
+      "answer": "(1, 3)",
+      "explanation": "The fourth corner is 1 across like the first corner and 3 up like the third corner."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Sita walks from home at (0, 0) to the shop at (5, 2). She first goes across and then goes up. How many steps does she walk in all?",
+      "answer": "7",
+      "explanation": "5 steps across and 2 steps up. 5 + 2 = 7."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Leo says (2, 5) and (5, 2) are the same place because they use the same numbers. Spot the mistake.",
+      "answer": "The order matters. (2, 5) is 2 across and 5 up. (5, 2) is 5 across and 2 up.",
+      "explanation": "The first number is across and the second number is up, so the two places are different."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A ladybird is at (2, 3). It moves 1 step across and 2 steps up. Where is it now?",
+      "options": [
+        "(3, 5)",
+        "(4, 4)",
+        "(5, 3)",
+        "(3, 4)",
+        "(2, 5)"
+      ],
+      "points": 3,
+      "answer": "(3, 5)",
+      "explanation": "Across: 2 + 1 = 3. Up: 3 + 2 = 5."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Three corners of a square are (2, 2), (5, 2) and (5, 5). What is the fourth corner?",
+      "options": [
+        "(2, 5)",
+        "(5, 2)",
+        "(2, 3)",
+        "(3, 5)",
+        "(2, 2)"
+      ],
+      "points": 4,
+      "answer": "(2, 5)",
+      "explanation": "The side of the square is 3 long. The missing corner is 2 across and 5 up."
+    },
+    {
+      "id": "c4-u1-c3-grid-positions-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A frog starts at (0, 0). Every jump goes 2 across and 1 up. After 4 jumps where is it?",
+      "options": [
+        "(4, 8)",
+        "(8, 4)",
+        "(6, 3)",
+        "(8, 2)",
+        "(10, 5)"
+      ],
+      "points": 5,
+      "answer": "(8, 4)",
+      "explanation": "Across: 4 jumps of 2 is 8. Up: 4 jumps of 1 is 4."
+    }
+  ]
+}

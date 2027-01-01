@@ -1,0 +1,143 @@
+{
+  "id": "c4-u5-c3-weight-grams-and-kilograms",
+  "class": 4,
+  "unit": 5,
+  "unitTitle": "Measuring",
+  "ncertReference": "Measuring Length; Weigh it, Pour it (reference name only)",
+  "order": 3,
+  "title": "Weight: grams and kilograms",
+  "explanation": "We measure how heavy something is with weight. A gram (g) is a very small weight. A kilogram (kg) is bigger. 1 kg = 1,000 g. We weigh small things like a pencil or an apple in grams, and heavier things like a bag of rice in kilograms. To change kilograms to grams, multiply by 1,000. 3 kg 500 g = 3,000 g + 500 g = 3,500 g. To add or subtract weights, change them to the same unit first, or work with grams and kilograms separately.",
+  "example": "A mother buys 2 kg of rice and 750 g of lentils. In all she buys 2 kg 750 g.",
+  "altExplanation": "Picture a market scale. A small packet of tea might be 250 g. Four such packets make 1,000 g, which is 1 kg. When you are not sure which unit to use, ask whether you could hold it in one hand. If yes, use grams. If you need two hands or a bag, use kilograms.",
+  "visual": {
+    "concrete": "Use a kitchen scale. Weigh an apple in grams. Put 4 apples on and see how close you get to 1 kg.",
+    "pictorial": "Draw a balance. On one side put a 1 kg weight. On the other side draw 1,000 1-gram weights, or write 1,000 g.",
+    "abstract": "1 kg = 1,000 g. 3 kg 500 g = 3,500 g. 4,250 g = 4 kg 250 g."
+  },
+  "why": {
+    "prompt": "Why do 1 kg of cotton and 1 kg of iron weigh the same?",
+    "answer": "Both weigh 1 kg by measurement. The cotton just takes up much more space because it is light and fluffy. The iron takes up little space because it is packed tightly."
+  },
+  "problems": [
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many grams make 1 kg?",
+      "answer": "1,000",
+      "explanation": "1 kg = 1,000 g."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many grams are in 2 kg?",
+      "answer": "2,000",
+      "explanation": "2 × 1,000 = 2,000."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which unit is best for the weight of an apple: g or kg?",
+      "answer": "g",
+      "explanation": "An apple is small and light."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 3 kg 500 g in grams.",
+      "answer": "3,500 g",
+      "explanation": "3,000 + 500 = 3,500."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write 4,250 g in kilograms and grams.",
+      "answer": "4 kg 250 g",
+      "explanation": "4,000 g = 4 kg and 250 g are left."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A mother buys 2 kg of rice and 750 g of lentils. What is the total weight?",
+      "answer": "2 kg 750 g",
+      "explanation": "The kilograms and grams can stay in separate parts: 2 kg and 750 g."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A bag has 5 kg of sugar. 1 kg 200 g is used. How much sugar is left?",
+      "answer": "3 kg 800 g",
+      "explanation": "5,000 - 1,200 = 3,800 g."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Each mango weighs 250 g. How many mangoes weigh 2 kg altogether?",
+      "answer": "8",
+      "explanation": "2 kg = 2,000 g. 2,000 ÷ 250 = 8."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Kabir says 1 kg of cotton is lighter than 1 kg of iron because cotton is soft. Spot the mistake.",
+      "answer": "Both weigh 1 kg, so they weigh the same. The cotton just takes up more space.",
+      "explanation": "The weight is the same if the measure is the same."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which is the heaviest?",
+      "options": [
+        "900 g",
+        "1 kg",
+        "1,100 g",
+        "1 kg 50 g",
+        "999 g"
+      ],
+      "points": 3,
+      "answer": "1,100 g",
+      "explanation": "Change to grams: 900, 1,000, 1,100, 1,050 and 999. The biggest is 1,100."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "4 equal apples weigh 1 kg. An empty bag weighs 100 g. How much does the bag weigh with 8 of these apples in it?",
+      "options": [
+        "2,000 g",
+        "2,100 g",
+        "2,400 g",
+        "2,500 g",
+        "1,100 g"
+      ],
+      "points": 4,
+      "answer": "2,100 g",
+      "explanation": "8 apples are double 4 apples, so 2 kg = 2,000 g. Add the bag: 2,000 + 100 = 2,100 g."
+    },
+    {
+      "id": "c4-u5-c3-weight-grams-and-kilograms-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "On a balance, a melon weighs the same as 4 bricks and one 500 g weight. Each brick weighs 750 g. How much does the melon weigh?",
+      "options": [
+        "3 kg",
+        "3 kg 500 g",
+        "3 kg 750 g",
+        "4 kg",
+        "4 kg 500 g"
+      ],
+      "points": 5,
+      "answer": "3 kg 500 g",
+      "explanation": "4 × 750 = 3,000 g. 3,000 + 500 = 3,500 g = 3 kg 500 g."
+    }
+  ]
+}

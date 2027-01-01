@@ -1,0 +1,143 @@
+{
+  "id": "c4-u4-c5-fractions-of-a-whole",
+  "class": 4,
+  "unit": 4,
+  "unitTitle": "Sharing and Equal Groups",
+  "ncertReference": "Sharing and Measuring; Equal Groups (reference name only)",
+  "order": 5,
+  "title": "Fractions of a whole",
+  "explanation": "A fraction is a part of a whole that has been cut into equal parts. If a pizza is cut into 4 equal slices and you eat 1 slice, you ate one quarter, written 1/4. The bottom number tells how many equal parts there are. The top number tells how many parts we take. 3/5 means 3 out of 5 equal parts. The parts must be equal. A fraction can also be part of a group. 1/4 of 12 is 3, because 12 shared into 4 equal groups gives 3 in each group.",
+  "example": "A chocolate bar has 8 equal pieces. Asha eats 3 pieces. She ate 3/8 of the bar.",
+  "altExplanation": "Fold a paper into equal parts, like folding a chapati in half and then in half again. Each part is one quarter. If you share 12 counters into 4 equal groups, one group is one quarter of the counters. Fractions are just equal sharing with a name.",
+  "visual": {
+    "concrete": "Fold a strip of paper into 4 equal parts and colour 1 part. Then share 12 counters into 4 equal groups and look at one group.",
+    "pictorial": "Draw a rectangle and divide it into 4 equal parts. Shade 1 part and write 1/4 under it. Draw 12 dots in 4 circles and shade one circle.",
+    "abstract": "1/4 of 12 = 12 ÷ 4 = 3. 3/4 of 12 = 3 × 3 = 9."
+  },
+  "why": {
+    "prompt": "Why must the parts be equal when we write a fraction?",
+    "answer": "A fraction says how big each part is compared with the whole. If the parts are different sizes, one part could be bigger than another, and the name would not tell us the size."
+  },
+  "problems": [
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A pizza is cut into 4 equal slices. You eat 1 slice. What fraction of the pizza did you eat?",
+      "answer": "1/4",
+      "explanation": "1 part out of 4 equal parts."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is half of 10?",
+      "answer": "5",
+      "explanation": "10 ÷ 2 = 5."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A shape has 5 equal parts and 3 are shaded. What fraction is shaded?",
+      "answer": "3/5",
+      "explanation": "3 parts out of 5 equal parts."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 1/3 of 12?",
+      "answer": "4",
+      "explanation": "12 ÷ 3 = 4."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Which fraction is equal to 2/4?",
+      "answer": "1/2",
+      "explanation": "2 of 4 equal parts is the same as half."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Rahul has 20 marbles. He gives 1/5 of them to his sister. How many marbles does he give her?",
+      "answer": "4",
+      "explanation": "20 ÷ 5 = 4."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "What is 3/4 of 20?",
+      "answer": "15",
+      "explanation": "20 ÷ 4 = 5 for one quarter. 3 × 5 = 15."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A ribbon is 24 cm long. Anu uses 3/8 of it. How many centimetres does she use?",
+      "answer": "9 cm",
+      "explanation": "24 ÷ 8 = 3 for one eighth. 3 × 3 = 9."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Zed cuts a square into 3 pieces of different sizes. He says each piece is 1/3. Spot the mistake.",
+      "answer": "A fraction needs equal parts. If the pieces are different sizes, they are not thirds.",
+      "explanation": "Equal parts are needed to name the fraction."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which fraction is the greatest? All of them are parts of the same whole.",
+      "options": [
+        "1/2",
+        "1/3",
+        "1/4",
+        "1/5",
+        "1/6"
+      ],
+      "points": 3,
+      "answer": "1/2",
+      "explanation": "When the top number is 1, fewer parts means bigger parts. Halves are the biggest."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Ria ate 2/8 of a pizza. Sam ate 1/4 of the same pizza. Who ate more?",
+      "options": [
+        "Ria ate more",
+        "Sam ate more",
+        "They ate the same amount",
+        "Ria ate twice as much",
+        "It cannot be told"
+      ],
+      "points": 4,
+      "answer": "They ate the same amount",
+      "explanation": "2/8 is the same as 1/4. Fold a strip into 8 equal parts and you can see that 2 parts are the same as 1 of 4."
+    },
+    {
+      "id": "c4-u4-c5-fractions-of-a-whole-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A bag has 24 sweets. Half are red and one third are green. The rest are yellow. How many sweets are yellow?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "points": 5,
+      "answer": "4",
+      "explanation": "Half of 24 is 12. One third of 24 is 8. 12 + 8 = 20 and 24 - 20 = 4."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "c4-u2-c4-unknown-box",
+  "class": 4,
+  "unit": 2,
+  "unitTitle": "Patterns",
+  "ncertReference": "Pattern Around Us (reference name only)",
+  "order": 4,
+  "title": "Finding the unknown number in a box",
+  "explanation": "Sometimes a number is hidden. We draw a box to stand for it. In □ + 4 = 9 the box is the missing number. To find it, think of what goes in the box to make the sentence true. Use the opposite action. For □ + 4 = 9, take away 4 from 9 to get 5. For 10 - □ = 6, ask what you take from 10 to get 6. The answer is 4. Always put the answer back in the box to check.",
+  "example": "□ + 7 = 15. Take away 7 from 15 to get 8. Check: 8 + 7 = 15.",
+  "altExplanation": "Think of a closed lunch box with some sweets inside. You know that after putting in 4 more, there are 9 sweets. How many were inside at first? Go backwards: 9 take away 4 is 5. Going backwards with the opposite action is the secret of finding the box.",
+  "visual": {
+    "concrete": "Put 9 counters under a cup. Take 4 away and show them to a friend. Ask your friend how many are still under the cup.",
+    "pictorial": "Draw a bar with 15 squares. Colour 7 of them and leave the rest with a question box. Count the uncoloured ones.",
+    "abstract": "□ + 7 = 15, so □ = 15 - 7 = 8. □ - 5 = 12, so □ = 12 + 5 = 17."
+  },
+  "why": {
+    "prompt": "Why can we find the box in □ + 7 = 15 by taking 7 away from 15?",
+    "answer": "Adding 7 and taking away 7 undo each other. If something plus 7 is 15, then taking 7 back off 15 gives the number we started with."
+  },
+  "problems": [
+    {
+      "id": "c4-u2-c4-unknown-box-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Find the box: □ + 4 = 9",
+      "answer": "5",
+      "explanation": "9 - 4 = 5."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Find the box: 10 - □ = 6",
+      "answer": "4",
+      "explanation": "10 - 4 = 6."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Find the box: □ × 3 = 12",
+      "answer": "4",
+      "explanation": "4 × 3 = 12."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Find the box: 25 + □ = 60",
+      "answer": "35",
+      "explanation": "60 - 25 = 35."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Find the box: □ - 18 = 30",
+      "answer": "48",
+      "explanation": "30 + 18 = 48."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Ben had some marbles. His friend gave him 9 more and now he has 24. How many marbles did Ben have to begin with?",
+      "answer": "15",
+      "explanation": "24 - 9 = 15."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Find the number in the box: 3 × □ + 2 = 20",
+      "answer": "6",
+      "explanation": "20 - 2 = 18 and 18 ÷ 3 = 6. Check: 3 × 6 + 2 = 20."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Asha had 50 rupees. She spent 12 rupees on a pen and some rupees on a book. She has 9 rupees left. How much did the book cost?",
+      "answer": "29 rupees",
+      "explanation": "50 - 12 = 38. 38 - 9 = 29."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Kim solves □ + 6 = 15 and writes □ = 21. Spot the mistake.",
+      "answer": "Kim added 6 to 15. You should take 6 away from 15. 15 - 6 = 9, so □ = 9.",
+      "explanation": "Use the opposite action to get back to the box, then check."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Three boxes all hold the same number. □ + □ + □ = 27. What is in each box?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "points": 3,
+      "answer": "9",
+      "explanation": "27 ÷ 3 = 9. Check: 9 + 9 + 9 = 27."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A number plus 6 is the same as double the number. What is the number?",
+      "options": [
+        "3",
+        "4",
+        "6",
+        "8",
+        "12"
+      ],
+      "points": 4,
+      "answer": "6",
+      "explanation": "6 + 6 = 12 and double 6 is 12. Try the others and they do not work."
+    },
+    {
+      "id": "c4-u2-c4-unknown-box-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The red box and the blue box add up to 10. The red box is 4 more than the blue box. What number is in the red box?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "points": 5,
+      "answer": "7",
+      "explanation": "Try blue = 3, then red = 7 and 7 + 3 = 10. So the red box is 7."
+    }
+  ]
+}

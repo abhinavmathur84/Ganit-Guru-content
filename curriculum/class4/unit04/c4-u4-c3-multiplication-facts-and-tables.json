@@ -1,0 +1,143 @@
+{
+  "id": "c4-u4-c3-multiplication-facts-and-tables",
+  "class": 4,
+  "unit": 4,
+  "unitTitle": "Sharing and Equal Groups",
+  "ncertReference": "Sharing and Measuring; Equal Groups (reference name only)",
+  "order": 3,
+  "title": "Multiplication facts and tables to 10",
+  "explanation": "Multiplication is repeated addition of equal groups. 6 × 7 means 6 groups of 7, or 7 + 7 + 7 + 7 + 7 + 7 = 42. The tables from 1 to 10 are the facts we should know well. Order does not matter, so 6 × 7 = 7 × 6. Tricks help. The digits of the answers in the 9 times table add up to 9. The 5 times table ends in 0 or 5. If you forget a fact, build it from one you know, such as 6 × 8 = 5 × 8 + 8.",
+  "example": "A box holds 6 eggs. 9 boxes hold 6 × 9 = 54 eggs.",
+  "altExplanation": "Picture an array of rows and columns, like windows on a building. 6 rows with 8 windows each make 48 windows. Split the array into two parts, 5 rows and 1 row. 5 × 8 = 40 and 1 × 8 = 8, so the total is 40 + 8 = 48. Splitting makes hard facts easy.",
+  "visual": {
+    "concrete": "Make arrays with counters. Make 6 rows of 8 counters. Cover one row with your hand to see 5 × 8. Then add the covered row.",
+    "pictorial": "Draw a grid of dots with 6 rows and 8 columns. Draw a line after the 5th row. Label the two parts 5 × 8 and 1 × 8.",
+    "abstract": "6 × 8 = 5 × 8 + 1 × 8 = 40 + 8 = 48. 9 × 7 = 63, and 6 + 3 = 9."
+  },
+  "why": {
+    "prompt": "Why is 6 × 8 the same as 5 × 8 plus one more 8?",
+    "answer": "6 groups of 8 is 5 groups of 8 with one more group of 8 added. Adding the extra group is the same as adding 8."
+  },
+  "problems": [
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 5 × 6?",
+      "answer": "30",
+      "explanation": "5 groups of 6 is 30."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 3 × 9?",
+      "answer": "27",
+      "explanation": "9 + 9 + 9 = 27."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 4 × 8?",
+      "answer": "32",
+      "explanation": "8 + 8 + 8 + 8 = 32."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 7 × 8?",
+      "answer": "56",
+      "explanation": "7 × 8 = 56."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 9 × 6?",
+      "answer": "54",
+      "explanation": "The digits of 54 add up to 9."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A box holds 6 eggs. How many eggs are in 9 boxes?",
+      "answer": "54",
+      "explanation": "6 × 9 = 54."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Use 5 × 8 = 40 to work out 6 × 8.",
+      "answer": "48",
+      "explanation": "One more group of 8 is 8 more. 40 + 8 = 48."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A cinema has 9 rows of 8 seats. 15 seats are empty. How many seats have people in them?",
+      "answer": "57",
+      "explanation": "9 × 8 = 72 seats in all. 72 - 15 = 57."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Pam says 7 × 8 = 54. Use 7 × 7 = 49 to check her answer and spot the mistake.",
+      "answer": "7 × 8 is one more group of 7 than 7 × 7. 49 + 7 = 56, so the answer is 56, not 54.",
+      "explanation": "Build from a fact you know."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which product is the greatest?",
+      "options": [
+        "6 × 8",
+        "7 × 7",
+        "9 × 5",
+        "4 × 10",
+        "3 × 9"
+      ],
+      "points": 3,
+      "answer": "7 × 7",
+      "explanation": "6 × 8 = 48, 7 × 7 = 49, 9 × 5 = 45, 4 × 10 = 40 and 3 × 9 = 27. The greatest is 49."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these numbers is NOT in the 8 times table?",
+      "options": [
+        "24",
+        "40",
+        "54",
+        "64",
+        "72"
+      ],
+      "points": 4,
+      "answer": "54",
+      "explanation": "8, 16, 24, 32, 40, 48, 56, 64, 72. The number 54 is missing from the list."
+    },
+    {
+      "id": "c4-u4-c3-multiplication-facts-and-tables-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Sara has 6 bags with 8 marbles each and 4 bags with 9 marbles each. How many marbles does she have in all?",
+      "options": [
+        "72",
+        "78",
+        "84",
+        "90",
+        "96"
+      ],
+      "points": 5,
+      "answer": "84",
+      "explanation": "6 × 8 = 48 and 4 × 9 = 36. 48 + 36 = 84."
+    }
+  ]
+}

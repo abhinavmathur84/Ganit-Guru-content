@@ -1,0 +1,143 @@
+{
+  "id": "c4-u4-c1-division-as-sharing",
+  "class": 4,
+  "unit": 4,
+  "unitTitle": "Sharing and Equal Groups",
+  "ncertReference": "Sharing and Measuring; Equal Groups (reference name only)",
+  "order": 1,
+  "title": "Division as equal sharing",
+  "explanation": "Division means sharing into equal parts. If 12 sweets are shared equally among 3 children, each child gets 4 sweets. We write this as 12 ÷ 3 = 4. The first number is the total. The number after the sign is how many share. The answer is how many each one gets. Equal means everyone gets the same amount, with none left out. Division is also the opposite of multiplication, because 4 × 3 = 12.",
+  "example": "24 mangoes are shared equally among 4 friends. 24 ÷ 4 = 6, so each friend gets 6 mangoes.",
+  "altExplanation": "Deal cards one at a time to each player, like dealing in a card game. Keep going round until the cards are finished. Then count how many cards one player has. That is the answer to the division. You can also think of it as asking, what number times the number of players gives the total?",
+  "visual": {
+    "concrete": "Take 12 counters and 3 paper plates. Put one counter on each plate in turn until you run out. Count the counters on one plate.",
+    "pictorial": "Draw 3 circles for plates. Draw dots one by one into the circles. Then write the number sentence 12 ÷ 3 = 4.",
+    "abstract": "12 ÷ 3 = 4 because 4 × 3 = 12. Total ÷ number of shares = size of each share."
+  },
+  "why": {
+    "prompt": "Why does 12 ÷ 3 = 4 mean the same as 4 × 3 = 12?",
+    "answer": "If each of 3 children gets 4 sweets, then 3 groups of 4 make 12 sweets in all. So sharing 12 into 3 and putting 3 groups of 4 together are opposite actions."
+  },
+  "problems": [
+    {
+      "id": "c4-u4-c1-division-as-sharing-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "12 sweets are shared equally among 3 children. How many sweets does each child get?",
+      "answer": "4",
+      "explanation": "12 ÷ 3 = 4."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 20 ÷ 5?",
+      "answer": "4",
+      "explanation": "5 × 4 = 20."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is 18 ÷ 2?",
+      "answer": "9",
+      "explanation": "2 × 9 = 18."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 35 ÷ 5?",
+      "answer": "7",
+      "explanation": "5 × 7 = 35."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "What is 48 ÷ 6?",
+      "answer": "8",
+      "explanation": "6 × 8 = 48."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "24 mangoes are shared equally among 4 friends. How many mangoes does each friend get?",
+      "answer": "6",
+      "explanation": "24 ÷ 4 = 6."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "What is 56 ÷ 7?",
+      "answer": "8",
+      "explanation": "7 × 8 = 56."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Rohan shares 42 stickers equally among himself and his 5 cousins. How many stickers does each person get?",
+      "answer": "7",
+      "explanation": "There are 6 people in all. 42 ÷ 6 = 7."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tara says 20 ÷ 4 = 80 because 20 × 4 = 80. Spot the mistake.",
+      "answer": "Division is the opposite of multiplication. 20 ÷ 4 = 5 because 5 × 4 = 20.",
+      "explanation": "Check a division answer by multiplying it back."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number sentence shows 15 things shared equally among 3?",
+      "options": [
+        "15 × 3",
+        "15 - 3",
+        "15 ÷ 3",
+        "15 + 3",
+        "3 ÷ 15"
+      ],
+      "points": 3,
+      "answer": "15 ÷ 3",
+      "explanation": "The total comes first. Sharing is division."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A box of sweets can be shared equally among 3 children, or among 4 children, or among 6 children, with none left over. How many sweets could be in the box?",
+      "options": [
+        "16",
+        "18",
+        "20",
+        "24",
+        "30"
+      ],
+      "points": 4,
+      "answer": "24",
+      "explanation": "The number must be in the 3, 4 and 6 times tables. 24 = 3 × 8 = 4 × 6 = 6 × 4. The other numbers fail for 4 or 6."
+    },
+    {
+      "id": "c4-u4-c1-division-as-sharing-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "12 children share 60 cards equally. Then every child gives 2 cards to charity. How many cards do the children have left in all?",
+      "options": [
+        "24",
+        "30",
+        "36",
+        "40",
+        "48"
+      ],
+      "points": 5,
+      "answer": "36",
+      "explanation": "60 ÷ 12 = 5 cards each. After giving 2 away each child has 3. 3 × 12 = 36."
+    }
+  ]
+}
