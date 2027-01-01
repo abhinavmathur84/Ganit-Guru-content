@@ -1,0 +1,135 @@
+{
+  "id": "c2-u10-c1-coins-and-notes",
+  "class": 2,
+  "unit": 10,
+  "unitTitle": "Money and Data",
+  "ncertReference": "Fun at the Fair (reference name only)",
+  "order": 1,
+  "title": "Coins and notes",
+  "explanation": "We pay for things with coins and notes. In India we have 1, 2, 5 and 10 rupee coins, and notes of 10, 20, 50 and 100 rupees. Other countries use dollars. To find the total, add the values. A 10-rupee note and a 5-rupee coin together are worth 15 rupees. Count the big notes first, then the coins.",
+  "altExplanation": "Think of the money in your piggy bank. Sort it first: notes in one pile, coins in another. Add the notes, then add the coins on top. Two 10-rupee notes are 20. Add a 5-rupee coin and it is 25. Add two 1-rupee coins and it is 27.",
+  "example": "Rita wants to pay 17 rupees. She uses a 10-rupee note, a 5-rupee coin and two 1-rupee coins. 10 + 5 + 2 = 17.",
+  "visual": {
+    "concrete": "Use play money. Make 17 rupees with a note and coins.",
+    "pictorial": "Draw a 10-rupee note and a 5-rupee coin and a 2-rupee coin. Write their values and add them.",
+    "abstract": "10 + 5 + 2 = 17"
+  },
+  "why": {
+    "prompt": "Why do we start with the note that has the biggest value?",
+    "answer": "Big values are easier to add in tens, and we do not lose count. Then the small coins are added at the end, as the ones."
+  },
+  "problems": [
+    {
+      "id": "c2-u10-c1-coins-and-notes-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "2 coins of 5 rupees each. How many rupees is that?",
+      "answer": "10",
+      "explanation": "5 + 5 = 10."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "5 rupees + 2 rupees = ?",
+      "answer": "7",
+      "explanation": "5 + 2 = 7."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p3",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which is worth more: a 10-rupee note or a 5-rupee coin?",
+      "answer": "the 10-rupee note",
+      "explanation": "10 is more than 5."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "10 + 5 + __ = 17",
+      "answer": "2",
+      "explanation": "10 + 5 = 15. 15 + 2 = 17."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A 20-rupee note and a 10-rupee note together are worth how many rupees?",
+      "answer": "30",
+      "explanation": "20 + 10 = 30."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Sam has 3 dollars and Mia has 5 dollars. How many dollars do they have together?",
+      "answer": "8 dollars",
+      "explanation": "3 + 5 = 8."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Leo says that 2 coins of 5 rupees are worth 7 rupees. Spot the mistake.",
+      "answer": "Each coin is 5 rupees, so the two coins are 5 + 5 = 10 rupees. Leo added 5 + 2",
+      "explanation": "The number 2 tells us how many coins, not their value."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A toy costs 25 rupees. Rita has two 10-rupee notes. How many 5-rupee coins does she need to add to pay for it?",
+      "answer": "1",
+      "explanation": "Two notes are 20 rupees. 25 - 20 = 5, which is one 5-rupee coin."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which set of money is worth exactly 15 rupees?",
+      "options": [
+        "10 + 2 + 2",
+        "10 + 5",
+        "5 + 5 + 2",
+        "10 + 2 + 1",
+        "5 + 2 + 2"
+      ],
+      "points": 3,
+      "answer": "10 + 5",
+      "explanation": "10 + 5 = 15. The others are 14, 12, 13 and 9."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Ali has two 10-rupee notes, one 5-rupee coin and three 1-rupee coins. How many rupees does he have?",
+      "options": [
+        "25",
+        "26",
+        "28",
+        "30",
+        "38"
+      ],
+      "points": 4,
+      "answer": "28",
+      "explanation": "20 + 5 + 3 = 28."
+    },
+    {
+      "id": "c2-u10-c1-coins-and-notes-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Ria has exactly 50 rupees. It is made of 3 notes of 10 rupees and some 5-rupee coins. How many 5-rupee coins does she have?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "10"
+      ],
+      "points": 5,
+      "answer": "4",
+      "explanation": "3 notes are 30 rupees. 50 - 30 = 20. 20 is four 5-rupee coins."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "c2-u7-c3-weight-and-capacity",
+  "class": 2,
+  "unit": 7,
+  "unitTitle": "Measurement",
+  "ncertReference": "Rani's Gift (reference name only)",
+  "order": 3,
+  "title": "Weight and capacity",
+  "explanation": "Weight tells us how heavy something is. We can compare with our hands or with a balance: the heavier side goes down. Big things are not always heavier. We measure heavy things in kilograms, written kg. Capacity tells us how much a container can hold. We measure it in litres, written L. A bucket holds more than a cup.",
+  "altExplanation": "A balance is like a see-saw. Put an apple on one side and a melon on the other. The side with the melon goes down, so it is heavier. Now think of filling a cup and a bucket with water. The bucket holds more water, so its capacity is bigger.",
+  "example": "Tara buys 4 kg of apples and 3 kg of oranges. 4 + 3 = 7, so she buys 7 kg of fruit.",
+  "visual": {
+    "concrete": "Use a balance or a see-saw with two objects. See which side goes down. Fill a cup and a jug with water to compare.",
+    "pictorial": "Draw a balance with one side lower. Draw a cup and a jug and write which holds more.",
+    "abstract": "2 kg + 3 kg = 5 kg. 2 L + 3 L = 5 L"
+  },
+  "why": {
+    "prompt": "Why is a big balloon lighter than a small stone?",
+    "answer": "A balloon is filled with air, which weighs very little. A stone is packed tight. How heavy something is depends on what is inside, not only how big it is."
+  },
+  "problems": [
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p1",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which is heavier: an elephant or a cat?",
+      "answer": "an elephant",
+      "explanation": "An elephant weighs much more."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p2",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which holds more water: a bucket or a cup?",
+      "answer": "a bucket",
+      "explanation": "A bucket is bigger inside."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p3",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which unit measures weight: kg or cm?",
+      "answer": "kg",
+      "explanation": "Kilograms measure weight. Centimetres measure length."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "2 kg of rice and 3 kg of rice together weigh how many kg?",
+      "answer": "5 kg",
+      "explanation": "2 + 3 = 5."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A jug holds 2 litres. How many litres do 3 jugs hold?",
+      "answer": "6 litres",
+      "explanation": "2 + 2 + 2 = 6."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Tara buys 4 kg of apples and 3 kg of oranges. How many kg of fruit does she buy?",
+      "answer": "7 kg",
+      "explanation": "4 + 3 = 7."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sam says a big balloon is heavier than a small stone because it is bigger. Spot the mistake.",
+      "answer": "Size does not decide weight. A balloon is full of air, so it is light. We should use a balance to check",
+      "explanation": "A stone is packed tight, so it can be heavier even though it is smaller."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A bucket holds 10 litres of water. 4 litres are used. How many litres are left?",
+      "answer": "6 litres",
+      "explanation": "10 - 4 = 6."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "On a balance, the side with a melon goes down and the side with an apple goes up. Which is heavier?",
+      "options": [
+        "the apple",
+        "the melon",
+        "they weigh the same",
+        "the apple, because it is round",
+        "cannot tell"
+      ],
+      "points": 3,
+      "answer": "the melon",
+      "explanation": "The heavier side goes down. The melon is on the side that goes down."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which is true about 1 kg of cotton and 1 kg of iron?",
+      "options": [
+        "the cotton is heavier",
+        "the iron is heavier",
+        "they weigh the same",
+        "the cotton is lighter because it is soft",
+        "none of these"
+      ],
+      "points": 4,
+      "answer": "they weigh the same",
+      "explanation": "Both are 1 kg, so they weigh the same. Cotton just takes up more space."
+    },
+    {
+      "id": "c2-u7-c3-weight-and-capacity-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A jug holds 5 litres of water. Mia pours 2 litres into a bucket. Then she pours 1 more litre into the bucket. How many litres are left in the jug?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "8"
+      ],
+      "points": 5,
+      "answer": "2",
+      "explanation": "2 + 1 = 3 litres poured out. 5 - 3 = 2 litres left."
+    }
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "id": "c2-u2-c1-counting-to-100",
+  "class": 2,
+  "unit": 2,
+  "unitTitle": "Numbers to 100",
+  "ncertReference": "Fun with Numbers (reference name only)",
+  "order": 1,
+  "title": "Counting and reading numbers to 100",
+  "explanation": "We count 1, 2, 3 and keep going up to 100. After 9 comes 10, after 19 comes 20, after 99 comes 100. Each number is 1 more than the one before it, and 1 less than the one after it. A hundred chart puts the numbers in rows of ten, so you can see the order.",
+  "altExplanation": "Think of a long staircase with 100 steps. Each step has a number. Going up, the numbers get bigger by 1. Going down, they get smaller by 1. The step just before step 50 is 49 and the step just after is 51.",
+  "example": "Nina reads a book with 100 pages. She stops at page 64. The next page she reads is page 65.",
+  "visual": {
+    "concrete": "Use a number line on the floor from 1 to 100. Hop on numbers and say each one. Hop back too.",
+    "pictorial": "Draw a row of boxes: 47, 48, __, 50, 51. Write the missing number in the empty box.",
+    "abstract": "before 70 is 69, after 70 is 71"
+  },
+  "why": {
+    "prompt": "Why does 70 come right after 69 and not 610?",
+    "answer": "69 has 9 ones. One more makes 10 ones, which is a new ten. So the tens digit goes up to 7 and the ones become 0. That gives 70."
+  },
+  "problems": [
+    {
+      "id": "c2-u2-c1-counting-to-100-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What number comes after 39?",
+      "answer": "40",
+      "explanation": "39 + 1 = 40."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What number comes before 70?",
+      "answer": "69",
+      "explanation": "70 - 1 = 69."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write in numbers: fifty-six",
+      "answer": "56",
+      "explanation": "Fifty is 5 tens and six is 6 ones, so 56."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Fill the gap: 47, 48, __, 50",
+      "answer": "49",
+      "explanation": "48 + 1 = 49."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Count backwards: 83, 82, 81, __",
+      "answer": "80",
+      "explanation": "81 - 1 = 80."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A book has 100 pages. Nina has read up to page 64. Which page does she read next?",
+      "answer": "65",
+      "explanation": "64 + 1 = 65."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sam says, 'The number after 69 is 610.' Spot the mistake and give the right number.",
+      "answer": "70",
+      "explanation": "69 + 1 = 70. 9 ones and 1 more make a new ten, so the number is 70."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Bus seats are numbered 1 to 100. Ali sits on the seat just after seat 89. Bo sits on the seat just before seat 89. Which seat numbers do Ali and Bo have?",
+      "answer": "Ali 90, Bo 88",
+      "explanation": "Just after 89 is 90. Just before 89 is 88."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number is between 86 and 88?",
+      "options": [
+        "85",
+        "86",
+        "87",
+        "88",
+        "89"
+      ],
+      "points": 3,
+      "answer": "87",
+      "explanation": "86, 87, 88. The number between them is 87."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A row of numbers is 94, 95, 96, __, 98, __. Which pair fills the gaps in order?",
+      "options": [
+        "97 and 99",
+        "96 and 99",
+        "97 and 100",
+        "98 and 99",
+        "97 and 98"
+      ],
+      "points": 4,
+      "answer": "97 and 99",
+      "explanation": "After 96 comes 97. After 98 comes 99."
+    },
+    {
+      "id": "c2-u2-c1-counting-to-100-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Mina counts from 47 to 53 and says every number, including 47 and 53. How many numbers does she say?",
+      "options": [
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "points": 5,
+      "answer": "7",
+      "explanation": "47, 48, 49, 50, 51, 52, 53. That is 7 numbers."
+    }
+  ]
+}

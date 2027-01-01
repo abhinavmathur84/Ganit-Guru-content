@@ -1,0 +1,135 @@
+{
+  "id": "c2-u3-c3-faces-edges-corners",
+  "class": 2,
+  "unit": 3,
+  "unitTitle": "Solid Shapes",
+  "ncertReference": "Shapes Around Us (reference name only)",
+  "order": 3,
+  "title": "Faces, edges and corners of solid shapes",
+  "explanation": "A flat side of a solid shape is called a face. Where two faces meet we get an edge. Where edges meet we get a corner. A cube has 6 faces, 12 edges and 8 corners. A cylinder has 2 flat faces and 1 curved surface. A cone has 1 flat face and 1 curved surface. A sphere has no flat faces.",
+  "altExplanation": "Think of a dice. Each of its 6 sides, with the dots on, is a face. The lines where two sides meet are edges. The pointy places you can feel with your finger are the corners. A tin can has a flat top and a flat bottom, but its side is curved, so it has 2 flat faces.",
+  "example": "Rohit paints every flat face of a cube-shaped box. A cube has 6 faces, so he paints 6 faces.",
+  "visual": {
+    "concrete": "Hold a dice. Touch each flat face and count up to 6. Then count the corners: 8.",
+    "pictorial": "Draw a cube. Put a dot on each corner and a colour on each face you can see.",
+    "abstract": "cube: 6 faces, 12 edges, 8 corners"
+  },
+  "why": {
+    "prompt": "Why does a tin can have 2 flat faces but a cube has 6?",
+    "answer": "A tin can has a flat top and a flat bottom, and a curved side that is not flat. A cube has 6 flat squares, so it has 6 flat faces."
+  },
+  "problems": [
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many flat faces does a cube have?",
+      "answer": "6",
+      "explanation": "A cube has 6 square faces."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many flat faces does a sphere have?",
+      "answer": "0",
+      "explanation": "A sphere is curved all over."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many corners does a cube have?",
+      "answer": "8",
+      "explanation": "A cube has 4 corners on top and 4 at the bottom, which is 8."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many flat faces does a cylinder have?",
+      "answer": "2",
+      "explanation": "It has a flat top and a flat bottom."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many flat faces does a cone have?",
+      "answer": "1",
+      "explanation": "Only the round bottom is flat."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Rohit paints every face of a cube-shaped box red. How many faces does he paint?",
+      "answer": "6",
+      "explanation": "A cube has 6 faces."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Lara says a cylinder has 3 flat faces. Spot the mistake.",
+      "answer": "A cylinder has 2 flat faces, the top and bottom. The side is curved, not flat",
+      "explanation": "The curved side is not a flat face, so there are only 2 flat faces."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Two cube-shaped boxes are on a table. How many flat faces do both boxes have together?",
+      "answer": "12",
+      "explanation": "Each cube has 6 faces. 6 + 6 = 12."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which shape has exactly 1 flat face?",
+      "options": [
+        "cube",
+        "cylinder",
+        "cone",
+        "sphere",
+        "cuboid"
+      ],
+      "points": 3,
+      "answer": "cone",
+      "explanation": "A cone has just 1 flat face, its round bottom."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many flat faces do a cylinder and a cone have together?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "points": 4,
+      "answer": "3",
+      "explanation": "A cylinder has 2 and a cone has 1. 2 + 1 = 3."
+    },
+    {
+      "id": "c2-u3-c3-faces-edges-corners-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Two cubes are joined face to face to make a longer box. How many square faces can you still see?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "11",
+        "12"
+      ],
+      "points": 5,
+      "answer": "10",
+      "explanation": "Two cubes have 12 square faces. The 2 faces that touch are hidden. 12 - 2 = 10."
+    }
+  ]
+}

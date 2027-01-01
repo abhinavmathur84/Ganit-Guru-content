@@ -1,0 +1,135 @@
+{
+  "id": "c2-u8-c3-sharing-equally",
+  "class": 2,
+  "unit": 8,
+  "unitTitle": "Equal Groups and Sharing",
+  "ncertReference": "Grouping and Sharing (reference name only)",
+  "order": 3,
+  "title": "Sharing equally",
+  "explanation": "Sharing equally means giving each person the same number. If 12 sweets are shared equally among 3 children, each child gets 4. You can deal them out one by one, like dealing cards. We can also make groups: how many groups of 2 can we make from 10? We can make 5 groups.",
+  "altExplanation": "Think of dealing cards to 3 friends. Give one card to each friend, again and again, until the cards are finished. When every friend has the same number, the sharing is fair. If one friend has more, the sharing is not equal and must be done again.",
+  "example": "20 stickers are shared equally among 4 children. Deal them out 1 at a time. Each child gets 5 stickers.",
+  "visual": {
+    "concrete": "Deal 12 counters one by one into 3 cups. Count what is in each cup.",
+    "pictorial": "Draw 3 circles and share 12 dots among them, one by one. Write how many dots are in each circle.",
+    "abstract": "12 shared by 3 is 4, because 3 × 4 = 12"
+  },
+  "why": {
+    "prompt": "Why can we check a sharing answer with multiplication?",
+    "answer": "If 12 sweets are shared among 3 children and each gets 4, then 3 groups of 4 give back 12. Sharing and grouping are partners of multiplication."
+  },
+  "problems": [
+    {
+      "id": "c2-u8-c3-sharing-equally-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Share 6 sweets equally between 2 children. How many sweets does each child get?",
+      "answer": "3",
+      "explanation": "3 + 3 = 6."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Share 10 pencils equally among 5 children. How many does each child get?",
+      "answer": "2",
+      "explanation": "2 + 2 + 2 + 2 + 2 = 10."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Share 4 apples equally between 2 children. How many does each child get?",
+      "answer": "2",
+      "explanation": "2 + 2 = 4."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "12 sweets are shared equally among 3 friends. How many sweets does each friend get?",
+      "answer": "4",
+      "explanation": "3 × 4 = 12."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "15 marbles are put in groups of 5. How many groups are there?",
+      "answer": "3",
+      "explanation": "5, 10, 15. That is 3 groups."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "20 stickers are shared equally among 4 children. How many stickers does each child get?",
+      "answer": "5",
+      "explanation": "4 × 5 = 20."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Raj shares 10 sweets between 2 friends. He gives one friend 7 and the other 3. He says it is equal. Spot the mistake.",
+      "answer": "7 and 3 are not the same. Equal sharing gives 5 each, because 5 + 5 = 10",
+      "explanation": "Equal means the same number for each friend."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A teacher has 18 pencils. She puts 3 pencils in each box. How many boxes does she fill?",
+      "answer": "6",
+      "explanation": "3, 6, 9, 12, 15, 18. That is 6 boxes."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "12 sweets are shared equally by 4 children. How many sweets does each child get?",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "6",
+        "8"
+      ],
+      "points": 3,
+      "answer": "3",
+      "explanation": "4 × 3 = 12, so each child gets 3."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "14 sweets are shared equally between 2 children. Then one child eats 3 of the sweets. How many sweets does that child have now?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "7",
+        "11"
+      ],
+      "points": 4,
+      "answer": "4",
+      "explanation": "14 shared between 2 is 7 each. 7 - 3 = 4."
+    },
+    {
+      "id": "c2-u8-c3-sharing-equally-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "3 children share 15 marbles equally. Then each of them gives 2 marbles to a fourth child. How many marbles does the fourth child get?",
+      "options": [
+        "2",
+        "4",
+        "5",
+        "6",
+        "9"
+      ],
+      "points": 5,
+      "answer": "6",
+      "explanation": "Each of the 3 children gives 2 marbles. 2 + 2 + 2 = 6."
+    }
+  ]
+}

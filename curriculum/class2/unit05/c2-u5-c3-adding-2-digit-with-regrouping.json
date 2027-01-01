@@ -1,0 +1,135 @@
+{
+  "id": "c2-u5-c3-adding-2-digit-with-regrouping",
+  "class": 2,
+  "unit": 5,
+  "unitTitle": "Addition",
+  "ncertReference": "Decoration for Festival (reference name only)",
+  "order": 3,
+  "title": "Adding 2-digit numbers (with regrouping)",
+  "explanation": "Sometimes the ones add up to 10 or more. Then we make a new ten. For 38 + 25: ones are 8 + 5 = 13. That is 1 ten and 3 ones. Write 3 in the ones place and add the 1 ten to the tens. Tens are 3 + 2 + 1 = 6. The answer is 63. This is called regrouping.",
+  "altExplanation": "Think of coins. 8 one-rupee coins and 5 one-rupee coins make 13 coins. But 10 coins can be swapped for one 10-rupee note. So we swap 10 coins for 1 note, and 3 coins are left. Count the notes again. It is a new ten.",
+  "example": "Lena has 39 beads. She gets 24 more. Ones: 9 + 4 = 13. Write 3 and carry 1 ten. Tens: 3 + 2 + 1 = 6. She has 63 beads.",
+  "visual": {
+    "concrete": "Show 38 and 25 with ten-sticks and cubes. Join the cubes: 13 cubes. Swap 10 cubes for a new ten-stick.",
+    "pictorial": "Draw bars and dots. When there are 10 dots or more, circle 10 dots and turn them into one bar.",
+    "abstract": "38 + 25: 8 + 5 = 13, write 3 and carry 1. 3 + 2 + 1 = 6. Answer 63"
+  },
+  "why": {
+    "prompt": "Why do we carry 1 to the tens column?",
+    "answer": "13 ones is 1 ten and 3 ones. The new ten belongs in the tens column, so we add it with the other tens."
+  },
+  "problems": [
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "8 + 5 = ?",
+      "answer": "13",
+      "explanation": "8 + 2 = 10 and 10 + 3 = 13."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p2",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "13 ones make how many tens and how many ones?",
+      "answer": "1 ten and 3 ones",
+      "explanation": "10 ones make a ten. 3 ones are left."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "15 + 5 = ?",
+      "answer": "20",
+      "explanation": "5 + 5 = 10 ones, which is a new ten. 1 ten + 1 ten = 2 tens."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "27 + 16 = ?",
+      "answer": "43",
+      "explanation": "Ones: 7 + 6 = 13, write 3 carry 1. Tens: 2 + 1 + 1 = 4. Answer 43."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "48 + 35 = ?",
+      "answer": "83",
+      "explanation": "Ones: 8 + 5 = 13, write 3 carry 1. Tens: 4 + 3 + 1 = 8. Answer 83."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Lena has 39 beads. She gets 24 more. How many beads does she have now?",
+      "answer": "63",
+      "explanation": "9 + 4 = 13, write 3 carry 1. 3 + 2 + 1 = 6. Answer 63."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Omar says, '29 + 14 = 313.' He wrote 2 + 1 = 3 and 9 + 4 = 13 side by side. Spot the mistake and fix it.",
+      "answer": "13 ones is 1 ten and 3 ones. The new ten must be added to the tens: 2 + 1 + 1 = 4. The answer is 43",
+      "explanation": "Tens and ones cannot be written side by side. The ones give 3 and one new ten. 40 + 3 = 43."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A school has 47 boys and 38 girls. How many children does it have?",
+      "answer": "85",
+      "explanation": "Ones: 7 + 8 = 15, write 5 carry 1. Tens: 4 + 3 + 1 = 8. Answer 85."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number is 19 + 6?",
+      "options": [
+        "13",
+        "15",
+        "24",
+        "25",
+        "26"
+      ],
+      "points": 3,
+      "answer": "25",
+      "explanation": "9 + 6 = 15. That is 1 ten and 5 ones. 1 ten + 1 ten = 2 tens. 25."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "56 + 27 = ?",
+      "options": [
+        "73",
+        "82",
+        "83",
+        "84",
+        "93"
+      ],
+      "points": 4,
+      "answer": "83",
+      "explanation": "Ones: 6 + 7 = 13, write 3 carry 1. Tens: 5 + 2 + 1 = 8. Answer 83."
+    },
+    {
+      "id": "c2-u5-c3-adding-2-digit-with-regrouping-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Sia adds 38 and 47. Then she adds 15 more. What is her total?",
+      "options": [
+        "90",
+        "95",
+        "99",
+        "100",
+        "105"
+      ],
+      "points": 5,
+      "answer": "100",
+      "explanation": "38 + 47 = 85. Then 85 + 15 = 100."
+    }
+  ]
+}

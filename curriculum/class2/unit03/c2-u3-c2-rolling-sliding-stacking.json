@@ -1,0 +1,135 @@
+{
+  "id": "c2-u3-c2-rolling-sliding-stacking",
+  "class": 2,
+  "unit": 3,
+  "unitTitle": "Solid Shapes",
+  "ncertReference": "Shapes Around Us (reference name only)",
+  "order": 2,
+  "title": "Rolling, sliding and stacking",
+  "explanation": "Shapes with flat faces can slide. Shapes with flat faces can also be stacked, one on top of another. Shapes with curved parts can roll. A sphere rolls in every direction and cannot be stacked. A cube slides and stacks but does not roll. A cylinder can roll on its side and stack on its flat ends.",
+  "altExplanation": "Imagine pushing a ball and a dice across the floor. The ball rolls away and is hard to stop. The dice only slides and stops soon. Now try to build a tower. Dice stack well. The ball keeps rolling off. The shape decides what it can do.",
+  "example": "Pia wants to build a tall tower. She picks cubes and cuboids because they have flat faces and stack well. A ball would roll off.",
+  "visual": {
+    "concrete": "Try to stack a ball, a dice and a tin can. Push each one on the floor. Note which ones roll, slide or stack.",
+    "pictorial": "Draw a table with three columns: rolls, slides, stacks. Draw each object in the right columns.",
+    "abstract": "sphere: rolls. cube: slides, stacks. cylinder: rolls and stacks."
+  },
+  "why": {
+    "prompt": "Why can a cube be stacked but a sphere cannot?",
+    "answer": "A cube has flat faces, so another shape can sit on top and stay still. A sphere is curved all over, so it rolls away."
+  },
+  "problems": [
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p1",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Which shape rolls in every direction?",
+      "answer": "sphere",
+      "explanation": "A sphere is curved all over."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p2",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Can you stack cubes to make a tower? Write yes or no.",
+      "answer": "yes",
+      "explanation": "Cubes have flat faces so they stay on top of each other."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p3",
+      "level": "warmup",
+      "type": "word",
+      "prompt": "Can you easily stack balls? Write yes or no.",
+      "answer": "no",
+      "explanation": "Balls roll away because they have no flat face."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p4",
+      "level": "core",
+      "type": "word",
+      "prompt": "Which shape can roll and also be stacked: cube, sphere or cylinder?",
+      "answer": "cylinder",
+      "explanation": "A cylinder rolls on its curved side and stacks on its flat ends."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Which one slides without rolling: cube or sphere?",
+      "answer": "cube",
+      "explanation": "A cube has only flat faces, so it slides."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Mira wants to build a tall tower. Should she use cubes or balls?",
+      "answer": "cubes",
+      "explanation": "Cubes have flat faces so they stack. Balls roll away."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Dan says a ball is best for building a tower because it rolls fast. Spot the mistake.",
+      "answer": "A tower needs shapes that stay still. A ball rolls away because it has no flat face",
+      "explanation": "To build a tower we need to stack. Flat faces help. Rolling is the opposite of staying in place."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Pia has a cube, a sphere and a cuboid. Which one is sure to roll when she pushes it?",
+      "answer": "sphere",
+      "explanation": "Cubes and cuboids have only flat faces. The sphere is curved all over, so it rolls."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which object will roll the farthest in every direction?",
+      "options": [
+        "a dice",
+        "a brick",
+        "a football",
+        "a shoe box",
+        "a book"
+      ],
+      "points": 3,
+      "answer": "a football",
+      "explanation": "A football is a sphere. The others are cubes or cuboids with flat faces."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which object can both roll and be stacked?",
+      "options": [
+        "a dice",
+        "a football",
+        "a tin can",
+        "a brick",
+        "a tissue box"
+      ],
+      "points": 4,
+      "answer": "a tin can",
+      "explanation": "A tin can rolls on its side and can stand on its flat end for stacking."
+    },
+    {
+      "id": "c2-u3-c2-rolling-sliding-stacking-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Tia stacks 3 cubes. Raj puts 2 more cubes on top. Then Tia takes 1 cube away. How many cubes are in the tower now?",
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "points": 5,
+      "answer": "4",
+      "explanation": "3 + 2 = 5 cubes. Then 5 - 1 = 4 cubes."
+    }
+  ]
+}

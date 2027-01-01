@@ -1,0 +1,135 @@
+{
+  "id": "c2-u1-c1-grouping-in-tens",
+  "class": 2,
+  "unit": 1,
+  "unitTitle": "Counting in Groups",
+  "ncertReference": "A Day at the Beach (reference name only)",
+  "order": 1,
+  "title": "Counting by grouping in tens",
+  "explanation": "When there are many things, counting one by one is slow and easy to get wrong. Put them in groups of 10 instead. Count the full groups of ten first, then count the few that are left over. 3 groups of ten and 4 left over is 30 and 4 more, which is 34.",
+  "altExplanation": "Imagine packing eggs into trays that each hold 10. You do not count every egg again and again. You count the full trays: 1 tray is 10, 2 trays are 20, 3 trays are 30. Then you add the eggs that did not fit in a tray. Full trays first, loose ones last.",
+  "example": "Asha picks up 27 shells on the beach. She makes 2 groups of 10 shells. She has 7 shells left over. 20 and 7 more is 27.",
+  "visual": {
+    "concrete": "Put 23 counters on the table. Move them into piles of 10. You get 2 full piles and 3 counters left over.",
+    "pictorial": "Draw 23 dots. Circle every 10 dots. You draw 2 circles and 3 dots outside the circles.",
+    "abstract": "23 = 10 + 10 + 3 = 20 + 3"
+  },
+  "why": {
+    "prompt": "Why do we count the groups of ten first and the leftovers last?",
+    "answer": "Groups of ten are big and easy to count in tens (10, 20, 30). The leftovers are few, so we can add them at the end. It is quicker and we make fewer mistakes."
+  },
+  "problems": [
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A bundle of 10 sticks and 2 loose sticks. How many sticks are there in all?",
+      "answer": "12",
+      "explanation": "10 and 2 more is 12."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many tens are in 50?",
+      "answer": "5",
+      "explanation": "10, 20, 30, 40, 50. That is 5 tens."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "4 groups of 10 marbles. How many marbles in all?",
+      "answer": "40",
+      "explanation": "10, 20, 30, 40."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p4",
+      "level": "core",
+      "type": "word",
+      "prompt": "Asha has 3 full groups of 10 shells and 6 shells left over. How many shells does she have?",
+      "answer": "36",
+      "explanation": "3 groups of 10 is 30. 30 and 6 more is 36."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "7 tens and 2 ones make which number?",
+      "answer": "72",
+      "explanation": "7 tens is 70. 70 and 2 is 72."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p6",
+      "level": "core",
+      "type": "number",
+      "prompt": "Tom has 45 beads. He puts them in groups of 10. How many full groups does he make and how many beads are left over?",
+      "answer": "4 groups, 5 left over",
+      "explanation": "40 beads make 4 groups. 45 - 40 = 5 are left over."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Ravi has 2 groups of 10 and 7 left over. He says, 'That is 2 + 7 = 9.' Spot the mistake and give the right number.",
+      "answer": "2 groups of 10 is 20, not 2. 20 + 7 = 27",
+      "explanation": "Each group is worth 10. So 2 groups are 20, and 20 + 7 = 27."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Sam has 58 stickers. He wants to make 6 full groups of 10. How many more stickers does he need?",
+      "answer": "2",
+      "explanation": "6 groups of 10 is 60. 58 needs 2 more to reach 60."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A box holds 10 pencils. How many pencils are in 3 full boxes and 5 loose pencils?",
+      "options": [
+        "8",
+        "30",
+        "35",
+        "53",
+        "305"
+      ],
+      "points": 3,
+      "answer": "35",
+      "explanation": "3 boxes are 30 pencils. 30 and 5 more is 35."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Priya puts 64 buttons in groups of 10. How many buttons are left over?",
+      "options": [
+        "0",
+        "4",
+        "6",
+        "10",
+        "60"
+      ],
+      "points": 4,
+      "answer": "4",
+      "explanation": "6 groups use 60 buttons. 64 - 60 = 4 are left over."
+    },
+    {
+      "id": "c2-u1-c1-grouping-in-tens-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "You have 3 full bags of 10 marbles and 13 loose marbles. How many marbles do you have?",
+      "options": [
+        "16",
+        "33",
+        "43",
+        "46",
+        "313"
+      ],
+      "points": 5,
+      "answer": "43",
+      "explanation": "3 bags are 30. 13 loose marbles are 1 more ten and 3 ones. 30 + 13 = 43."
+    }
+  ]
+}

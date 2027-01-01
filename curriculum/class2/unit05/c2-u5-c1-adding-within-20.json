@@ -1,0 +1,135 @@
+{
+  "id": "c2-u5-c1-adding-within-20",
+  "class": 2,
+  "unit": 5,
+  "unitTitle": "Addition",
+  "ncertReference": "Decoration for Festival (reference name only)",
+  "order": 1,
+  "title": "Adding within 20 by making ten",
+  "explanation": "To add two small numbers, we can make a ten first. For 8 + 5, 8 needs 2 more to make 10. Split 5 into 2 and 3. Then 8 + 2 = 10 and 10 + 3 = 13. Knowing which numbers make 10 (1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5) makes adding quick.",
+  "altExplanation": "Picture an egg tray that holds 10 eggs. It has 8 eggs in it, and you hold 5 eggs. Put 2 eggs in to fill the tray. Now the tray is full, which is 10, and 3 eggs are still in your hand. So 8 + 5 is a full tray and 3 more, which is 13.",
+  "example": "Rohan has 7 red marbles and 6 blue marbles. He moves 3 blue marbles next to the red ones to make 10. Then 3 blue marbles are left over. 7 + 6 = 10 + 3 = 13.",
+  "visual": {
+    "concrete": "Fill a ten frame with 8 counters. Add 5 more counters, filling the frame first. See what is left over.",
+    "pictorial": "Draw a ten frame with 8 dots. Draw 2 more dots inside it, then 3 dots outside.",
+    "abstract": "8 + 5 = 8 + 2 + 3 = 10 + 3 = 13"
+  },
+  "why": {
+    "prompt": "Why is it easy to add when we make a ten first?",
+    "answer": "Adding to 10 is easy, and adding a small number to 10 is easy too. We just put the small number next to the 1 ten."
+  },
+  "problems": [
+    {
+      "id": "c2-u5-c1-adding-within-20-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "7 + 3 = ?",
+      "answer": "10",
+      "explanation": "7 and 3 make 10."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "9 + 1 = ?",
+      "answer": "10",
+      "explanation": "9 and 1 make 10."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "8 + 2 = ?",
+      "answer": "10",
+      "explanation": "8 and 2 make 10."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Use make-ten to find 9 + 4. Fill in: 9 + 1 + __",
+      "answer": "9 + 1 + 3 = 13",
+      "explanation": "Split 4 into 1 and 3. 9 + 1 = 10 and 10 + 3 = 13."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Use make-ten to find 8 + 7.",
+      "answer": "15",
+      "explanation": "Split 7 into 2 and 5. 8 + 2 = 10 and 10 + 5 = 15."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Rohan has 7 red marbles and 6 blue marbles. How many marbles does he have?",
+      "answer": "13",
+      "explanation": "Split 6 into 3 and 3. 7 + 3 = 10 and 10 + 3 = 13."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Ken says, 'For 7 + 6 I take 2 from the 6 to make ten with the 7.' Spot the mistake and find 7 + 6.",
+      "answer": "7 needs 3 to make ten, not 2. 7 + 3 + 3 = 13",
+      "explanation": "7 and 3 make 10. So take 3 from the 6. The other 3 left over gives 10 + 3 = 13."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A shop has 8 red pens and 5 yellow pens. Then it gets 2 more pens. How many pens does it have now?",
+      "answer": "15",
+      "explanation": "8 + 2 = 10. Then 10 + 5 = 15."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which pair of numbers makes 10?",
+      "options": [
+        "6 and 3",
+        "7 and 3",
+        "5 and 6",
+        "8 and 3",
+        "9 and 2"
+      ],
+      "points": 3,
+      "answer": "7 and 3",
+      "explanation": "7 + 3 = 10. 6 + 3 = 9, 5 + 6 = 11, 8 + 3 = 11 and 9 + 2 = 11."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "8 + 6 = 10 + __",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "14",
+        "18"
+      ],
+      "points": 4,
+      "answer": "4",
+      "explanation": "8 needs 2 to make 10. 6 - 2 = 4 is left. So 8 + 6 = 10 + 4."
+    },
+    {
+      "id": "c2-u5-c1-adding-within-20-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Two numbers add up to 12. One of them is 4 more than the other. What is the bigger number?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "points": 5,
+      "answer": "8",
+      "explanation": "If we take away the extra 4, 8 is left to share equally, so the smaller number is 4. The bigger number is 4 + 4 = 8. Check: 4 + 8 = 12."
+    }
+  ]
+}

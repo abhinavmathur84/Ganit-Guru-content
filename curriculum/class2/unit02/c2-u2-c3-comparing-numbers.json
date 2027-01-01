@@ -1,0 +1,135 @@
+{
+  "id": "c2-u2-c3-comparing-numbers",
+  "class": 2,
+  "unit": 2,
+  "unitTitle": "Numbers to 100",
+  "ncertReference": "Fun with Numbers (reference name only)",
+  "order": 3,
+  "title": "Comparing and ordering numbers",
+  "explanation": "To compare two numbers, look at the tens first. The number with more tens is bigger. If the tens are the same, look at the ones. We use > for greater than, < for less than, and = for equal. 54 > 45 because 5 tens is more than 4 tens. To put numbers in order, find the smallest first, then the next smallest, and so on.",
+  "altExplanation": "Think of two piles of coins. One pile has 3 stacks of ten and 9 extra. The other has 4 stacks of ten and 1 extra. You can see right away that the second pile is taller, because 4 stacks beat 3 stacks. You only look at the extras when the stacks are the same.",
+  "example": "Ria has 58 stickers and Sam has 85. Compare the tens: 5 tens is less than 8 tens, so 58 < 85. Sam has more.",
+  "visual": {
+    "concrete": "Make 38 and 41 with ten-sticks and cubes. Line them up and see which set is longer.",
+    "pictorial": "Draw 3 bars and 8 dots for 38, and 4 bars and 1 dot for 41. Compare the bars first.",
+    "abstract": "38 < 41 because 3 tens < 4 tens"
+  },
+  "why": {
+    "prompt": "Why do we look at the tens first and not the ones?",
+    "answer": "A ten is worth more than any number of ones up to 9. So the number with more tens is always bigger, even if its ones digit is small."
+  },
+  "problems": [
+    {
+      "id": "c2-u2-c3-comparing-numbers-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is bigger: 45 or 54?",
+      "answer": "54",
+      "explanation": "5 tens is more than 4 tens, so 54 is bigger."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Write > or < in the blank: 30 __ 29",
+      "answer": "30 > 29",
+      "explanation": "3 tens is more than 2 tens."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which is the smallest: 12, 8 or 20?",
+      "answer": "8",
+      "explanation": "8 has no tens, so it is the smallest."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write in order, smallest first: 47, 74, 40",
+      "answer": "40, 47, 74",
+      "explanation": "40 and 47 both have 4 tens. 40 has fewer ones. 74 has 7 tens, so it is the biggest."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Write > or < in the blank: 63 __ 36",
+      "answer": "63 > 36",
+      "explanation": "6 tens is more than 3 tens."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Ria has 58 stickers. Sam has 85 stickers. Who has more stickers?",
+      "answer": "Sam",
+      "explanation": "8 tens is more than 5 tens, so 85 > 58."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Tina says, '29 is bigger than 31 because 9 is bigger than 3.' Spot the mistake and say which is bigger.",
+      "answer": "31 is bigger. Compare the tens first: 3 tens is more than 2 tens",
+      "explanation": "The tens decide. 2 tens is less than 3 tens, so 29 < 31, even though 9 ones is more than 1 one."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Arun collected 46 shells, Bela collected 64 shells and Chen collected 40 shells. Who collected the most shells and who collected the fewest?",
+      "answer": "Bela the most, Chen the fewest",
+      "explanation": "The tens are 4, 6 and 4. 64 has the most tens. 46 and 40 both have 4 tens, and 40 has fewer ones than 46."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number is the biggest?",
+      "options": [
+        "39",
+        "93",
+        "19",
+        "91",
+        "13"
+      ],
+      "points": 3,
+      "answer": "93",
+      "explanation": "93 and 91 have 9 tens. 93 has more ones, so 93 is the biggest."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number can go in the blank? 56 < __ < 59",
+      "options": [
+        "55",
+        "56",
+        "57",
+        "59",
+        "60"
+      ],
+      "points": 4,
+      "answer": "57",
+      "explanation": "The number must be more than 56 and less than 59. Only 57 fits."
+    },
+    {
+      "id": "c2-u2-c3-comparing-numbers-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number has 6 tens and is smaller than 63?",
+      "options": [
+        "59",
+        "60",
+        "63",
+        "64",
+        "70"
+      ],
+      "points": 5,
+      "answer": "60",
+      "explanation": "59 has only 5 tens. 63 is not smaller than itself. 64 and 70 are bigger than 63. 60 has 6 tens and 60 < 63."
+    }
+  ]
+}

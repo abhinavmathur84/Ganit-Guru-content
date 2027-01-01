@@ -1,0 +1,135 @@
+{
+  "id": "c2-u1-c3-counting-in-fives-and-tens",
+  "class": 2,
+  "unit": 1,
+  "unitTitle": "Counting in Groups",
+  "ncertReference": "A Day at the Beach (reference name only)",
+  "order": 3,
+  "title": "Counting in fives and tens",
+  "explanation": "When we count in fives we jump 5 each time: 5, 10, 15, 20, 25. When we count in tens we jump 10 each time: 10, 20, 30, 40. One hand has 5 fingers, so counting fingers on hands is counting in fives. Two hands are 10 fingers, so counting fingers on pairs of hands is counting in tens.",
+  "altExplanation": "Picture a shop selling pencils in packets of 5. One packet has 5 pencils. Two packets have 10. Three packets have 15. Count the packets and say the numbers, 5, 10, 15. A big box holds 10 pencils. Three boxes have 10, 20, 30.",
+  "example": "Dev saves 10 rupees every day. After 4 days he counts 10, 20, 30, 40. He has 40 rupees.",
+  "visual": {
+    "concrete": "Hold up your hands. Count fingers one hand at a time: 5, 10. Use a friend's hands too: 15, 20.",
+    "pictorial": "Draw 4 hands. Under each hand write the fingers so far: 5, 10, 15, 20.",
+    "abstract": "5, 10, 15, 20 (add 5 each time) and 10, 20, 30, 40 (add 10 each time)"
+  },
+  "why": {
+    "prompt": "Why do numbers we say when counting in fives always end in 5 or 0?",
+    "answer": "Each jump adds 5. 5 + 5 is 10, which ends in 0. Then 10 + 5 is 15, which ends in 5. The last digit keeps switching between 5 and 0."
+  },
+  "problems": [
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Count in fives: 5, 10, 15, __",
+      "answer": "20",
+      "explanation": "15 + 5 = 20."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many fingers are on 4 hands?",
+      "answer": "20",
+      "explanation": "Count in fives: 5, 10, 15, 20."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Count in tens: 10, 20, 30, __",
+      "answer": "40",
+      "explanation": "30 + 10 = 40."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Count in fives: 35, 40, 45, __, __",
+      "answer": "50, 55",
+      "explanation": "45 + 5 = 50 and 50 + 5 = 55."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Count in tens from 10. What is the 6th number you say?",
+      "answer": "60",
+      "explanation": "10, 20, 30, 40, 50, 60. The 6th number is 60."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A packet has 5 stickers. Tara buys 7 packets. How many stickers does she have?",
+      "answer": "35",
+      "explanation": "Count in fives seven times: 5, 10, 15, 20, 25, 30, 35."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p7",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Omar counts in fives: 5, 10, 15, 25, 30. Spot the mistake and write the right list.",
+      "answer": "20 is missing. The list is 5, 10, 15, 20, 25, 30",
+      "explanation": "15 + 5 = 20, not 25. Omar jumped 10 instead of 5."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Dev saves 10 rupees every day. After how many days will he have 70 rupees?",
+      "answer": "7 days",
+      "explanation": "Count in tens: 10, 20, 30, 40, 50, 60, 70. That is 7 numbers, so 7 days."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p9",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number do you say when you count in tens from 10?",
+      "options": [
+        "15",
+        "25",
+        "40",
+        "45",
+        "55"
+      ],
+      "points": 3,
+      "answer": "40",
+      "explanation": "10, 20, 30, 40. Only 40 is in the list."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "You count in fives from 5. Which number do you NOT say?",
+      "options": [
+        "25",
+        "30",
+        "35",
+        "40",
+        "42"
+      ],
+      "points": 4,
+      "answer": "42",
+      "explanation": "All numbers that end in 0 or 5 are said when counting in fives. 42 ends in 2, so it is not said."
+    },
+    {
+      "id": "c2-u1-c3-counting-in-fives-and-tens-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number between 5 and 15 is said when we count in twos AND when we count in fives?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "15"
+      ],
+      "points": 5,
+      "answer": "10",
+      "explanation": "Twos: 6, 8, 10, 12, 14. Fives: 10. Only 10 is in both lists. 15 is not said when counting in twos."
+    }
+  ]
+}
