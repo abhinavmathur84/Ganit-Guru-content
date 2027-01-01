@@ -1,0 +1,143 @@
+{
+  "id": "c5-u8-c3-reading-bar-graphs",
+  "class": 5,
+  "unit": 8,
+  "unitTitle": "Maps and Data",
+  "ncertReference": "Data Through Pictures (reference name only)",
+  "order": 3,
+  "title": "Reading bar graphs",
+  "explanation": "A bar graph uses bars to show how big each amount is. The longer the bar, the bigger the number. Read the label under each bar to know what it is about, and read the numbers on the side to know how much. Check the scale first, because one step on the side can stand for 1, 2, 5 or 10.",
+  "altExplanation": "Think of each bar as a tower of blocks. A taller tower has more blocks. To compare two towers, find the difference in their heights. To find the total, add up all the towers.",
+  "example": "A graph shows books read in a week: Mon 4, Tue 6, Wed 3, Thu 5, Fri 7. Friday has the tallest bar. Altogether 4 + 6 + 3 + 5 + 7 = 25 books.",
+  "visual": {
+    "concrete": "Build towers of blocks, one tower for each day, with one block for each book read.",
+    "pictorial": "Draw the towers as bars on squared paper and label each bar.",
+    "abstract": "Read the value at the top of each bar, then add, subtract or compare."
+  },
+  "why": {
+    "prompt": "Why must you look at the scale on the side before reading a bar?",
+    "answer": "A bar that reaches the line marked 5 means different amounts if one step is 1 or if one step is 10. The scale tells the true number."
+  },
+  "problems": [
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A bar graph shows books read: Mon 4, Tue 6, Wed 3, Thu 5, Fri 7. On which day were the most books read?",
+      "answer": "Friday",
+      "explanation": "7 is the biggest number."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A bar graph shows books read: Mon 4, Tue 6, Wed 3, Thu 5, Fri 7. How many books were read on Wednesday?",
+      "answer": "3",
+      "explanation": "Read the bar for Wednesday."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A bar graph shows books read: Mon 4, Tue 6, Wed 3, Thu 5, Fri 7. How many more books were read on Friday than on Wednesday?",
+      "answer": "4",
+      "explanation": "7 - 3 = 4."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "A bar graph shows books read: Mon 4, Tue 6, Wed 3, Thu 5, Fri 7. How many books were read in the whole week?",
+      "answer": "25",
+      "explanation": "4 + 6 + 3 + 5 + 7 = 25."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A bar graph shows books read: Mon 4, Tue 6, Wed 3, Thu 5, Fri 7. What is the difference between the highest bar and the lowest bar?",
+      "answer": "4",
+      "explanation": "7 - 3 = 4."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A shop sold 12 mangoes, 9 bananas, 15 apples and 6 bunches of grapes. A bar graph has one bar for each fruit. How many items were sold altogether?",
+      "answer": "42",
+      "explanation": "12 + 9 = 21, 21 + 15 = 36, 36 + 6 = 42."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "On a bar graph the side scale counts 5 children for each step. The bar for cricket reaches step 6. How many children chose cricket?",
+      "answer": "30",
+      "explanation": "6 x 5 = 30."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Three bars show 4, 6 and 8. If the bars were made equal in height without changing the total, how tall would each be?",
+      "answer": "6",
+      "explanation": "The total is 4 + 6 + 8 = 18. 18 divided by 3 is 6."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "A bar graph shows 8, 5 and 7. Ravi says the total is 8 because the tallest bar is 8. Spot the mistake.",
+      "answer": "The tallest bar only shows the biggest number. The total is all the bars added: 8 + 5 + 7 = 20.",
+      "explanation": "Add every bar to find the total."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A bar graph has bars of height 6, 9, 4, 9 and 2. How many bars are taller than 5?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "points": 3,
+      "answer": "3",
+      "explanation": "The bars 6, 9 and 9 are taller than 5."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Four bars add up to 50. The first bar is 12, the second is twice the first, and the third is 6. What is the fourth bar?",
+      "options": [
+        "6",
+        "8",
+        "10",
+        "12",
+        "14"
+      ],
+      "points": 4,
+      "answer": "8",
+      "explanation": "The second is 24. 12 + 24 + 6 = 42. 50 - 42 = 8."
+    },
+    {
+      "id": "c5-u8-c3-reading-bar-graphs-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Five bars are all different whole numbers bigger than 0, and they add up to 40. What is the greatest height the tallest bar could have?",
+      "options": [
+        "10",
+        "26",
+        "30",
+        "34",
+        "36"
+      ],
+      "points": 5,
+      "answer": "30",
+      "explanation": "The other four bars must be at least 1, 2, 3 and 4, which add to 10. The tallest is at most 40 - 10 = 30."
+    }
+  ]
+}

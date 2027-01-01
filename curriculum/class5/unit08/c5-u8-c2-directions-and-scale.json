@@ -1,0 +1,143 @@
+{
+  "id": "c5-u8-c2-directions-and-scale",
+  "class": 5,
+  "unit": 8,
+  "unitTitle": "Maps and Data",
+  "ncertReference": "Maps and Locations (reference name only)",
+  "order": 2,
+  "title": "Directions and map scale",
+  "explanation": "The four main directions are north, east, south and west. On most maps north is at the top. A map scale tells how real distance is shrunk. If 1 cm on the map stands for 5 km, then 4 cm on the map means 4 x 5 = 20 km in real life. To go from real distance back to the map, divide.",
+  "altExplanation": "The scale is a recipe for shrinking. If every 1 cm hides 5 km, you just count how many centimetres there are and collect 5 km for each one. Count the cm, then multiply by the scale.",
+  "example": "The scale is 1 cm = 10 km. Two towns are 3 cm apart on the map. The real distance is 3 x 10 = 30 km.",
+  "visual": {
+    "concrete": "Walk 5 big steps forward, then turn right and walk 3 more steps, saying the directions aloud.",
+    "pictorial": "Draw a compass with N at the top, then E, S and W. Draw a path on a grid.",
+    "abstract": "Real distance = map distance x scale."
+  },
+  "why": {
+    "prompt": "Why do we multiply the map distance by the scale and not add it?",
+    "answer": "The scale says every 1 cm is the same real length. Many equal amounts are found by multiplying."
+  },
+  "problems": [
+    {
+      "id": "c5-u8-c2-directions-and-scale-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "You face north and turn right. Which way are you facing now?",
+      "answer": "East",
+      "explanation": "From north, a quarter turn to the right points east."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What direction is opposite to east?",
+      "answer": "West",
+      "explanation": "East and west point in opposite ways."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "On a map 1 cm stands for 2 km. Two villages are 3 cm apart on the map. How far apart are they in real life?",
+      "answer": "6 km",
+      "explanation": "3 x 2 = 6."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "On a map 1 cm stands for 3 km. A river is 8 cm long on the map. How long is the real river?",
+      "answer": "24 km",
+      "explanation": "8 x 3 = 24."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "On a map 1 cm stands for 10 km. Two cities are 30 km apart. How far apart are they on the map?",
+      "answer": "3 cm",
+      "explanation": "30 divided by 10 is 3."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "On a map 1 cm stands for 5 km. Aman's home and his aunt's home are 6 cm apart on the map. He cycles 10 km in each hour. How long does the ride take?",
+      "answer": "3 hours",
+      "explanation": "The real distance is 6 x 5 = 30 km. 30 divided by 10 is 3 hours."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Starting at the school, Isha walks 3 squares north, then 2 squares east, then 3 squares south. Where is she compared with the school?",
+      "answer": "2 squares east of the school",
+      "explanation": "She goes north 3 and south 3, which cancel. Only the 2 squares east are left."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "You face east. You turn left, then you turn right, and then you turn right again. Which way do you face now?",
+      "answer": "South",
+      "explanation": "Facing east, your left is north. Facing north, your right is east. Facing east, your right is south."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Ira says that on a map with scale 1 cm = 3 km, a road that is 5 cm long is 8 km long in real life because 3 + 5 = 8. Spot the mistake.",
+      "answer": "She added. Each of the 5 cm stands for 3 km, so multiply: 5 x 3 = 15 km.",
+      "explanation": "Scale means equal groups, so multiply."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "You face west and turn right. Which way are you facing?",
+      "options": [
+        "North",
+        "South",
+        "East",
+        "West",
+        "Up"
+      ],
+      "points": 3,
+      "answer": "North",
+      "explanation": "Facing west, your right hand points north."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "On a map 1 cm stands for 4 km. Two villages are 7 cm apart on the map. A well is exactly halfway between them on a straight road. How far is the well from each village in real life?",
+      "options": [
+        "7 km",
+        "14 km",
+        "28 km",
+        "3.5 km",
+        "11 km"
+      ],
+      "points": 4,
+      "answer": "14 km",
+      "explanation": "The whole road is 7 x 4 = 28 km. Half of 28 is 14."
+    },
+    {
+      "id": "c5-u8-c2-directions-and-scale-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Tara walks 5 km north, then 4 km east, then 2 km south and then 4 km west. Where is she compared with where she started?",
+      "options": [
+        "3 km north",
+        "3 km south",
+        "7 km north",
+        "1 km east",
+        "Back at the start"
+      ],
+      "points": 5,
+      "answer": "3 km north",
+      "explanation": "East 4 and west 4 cancel. North 5 and south 2 leave 3 km north."
+    }
+  ]
+}

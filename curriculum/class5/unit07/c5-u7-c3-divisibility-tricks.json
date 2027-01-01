@@ -1,0 +1,143 @@
+{
+  "id": "c5-u7-c3-divisibility-tricks",
+  "class": 5,
+  "unit": 7,
+  "unitTitle": "Number Patterns",
+  "ncertReference": "Animal Jumps (reference name only)",
+  "order": 3,
+  "title": "Divisibility tricks",
+  "explanation": "You can check if a number divides exactly without dividing. A number is divisible by 2 if its last digit is 0, 2, 4, 6 or 8. It is divisible by 5 if it ends in 0 or 5, and by 10 if it ends in 0. It is divisible by 3 if the sum of its digits is in the 3 times table, and by 9 if the sum of its digits is in the 9 times table.",
+  "altExplanation": "For 3 and 9, add up the digits and look only at the small number. 252 has digits 2 + 5 + 2 = 9, so 252 is divisible by 9 and also by 3. For 2, 5 and 10 only the last digit matters.",
+  "example": "Is 441 divisible by 3? Add the digits: 4 + 4 + 1 = 9. 9 is in the 3 times table, so yes. It is also in the 9 times table, so 441 is divisible by 9 too.",
+  "visual": {
+    "concrete": "Share 12 counters into 3 equal groups, then try 13 counters and see one is left.",
+    "pictorial": "Write the digits of 441 in boxes and add them.",
+    "abstract": "Rule for 3: digit sum divisible by 3. Rule for 9: digit sum divisible by 9."
+  },
+  "why": {
+    "prompt": "Why can you only look at the last digit to test for 2 and 5 but you must use all the digits for 3?",
+    "answer": "Every 10 is made of 2 x 5, so the tens, hundreds and so on never change the answer for 2 or 5. Only the ones digit matters. For 3 the other digits do matter, and adding them gives a quick check."
+  },
+  "problems": [
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Is 348 divisible by 2?",
+      "answer": "Yes",
+      "explanation": "It ends in 8, an even digit."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Is 275 divisible by 5?",
+      "answer": "Yes",
+      "explanation": "It ends in 5."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "What is the sum of the digits of 456?",
+      "answer": "15",
+      "explanation": "4 + 5 + 6 = 15."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "Is 231 divisible by 3?",
+      "answer": "Yes",
+      "explanation": "2 + 3 + 1 = 6, and 6 is in the 3 times table."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "Is 432 divisible by 9?",
+      "answer": "Yes",
+      "explanation": "4 + 3 + 2 = 9."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Can 135 marbles be shared equally among 5 children with none left over? If yes, how many does each child get?",
+      "answer": "Yes, 27 each",
+      "explanation": "135 ends in 5, so it is divisible by 5. 135 divided by 5 is 27."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "The number 7_4 has a missing middle digit. What is the smallest digit that makes the number divisible by 3?",
+      "answer": "1",
+      "explanation": "7 + 4 = 11, so we need a digit that makes the sum 12, 15 or 18. The smallest is 1: 714 has digit sum 12. The digit 0 gives sum 11, which does not work."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p8",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "Which of 70, 85, 120 and 64 are divisible by both 2 and 5?",
+      "answer": "70 and 120",
+      "explanation": "They are even and end in 0. 85 is odd and 64 does not end in 0 or 5."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Mo says 124 is divisible by 3 because 1 + 2 + 4 = 7 and 7 is odd. Spot the mistake.",
+      "answer": "The rule is about the digit sum being in the 3 times table, not about odd or even. 7 is not in the 3 times table, so 124 is not divisible by 3.",
+      "explanation": "3 x 41 = 123 and 3 x 42 = 126, so 124 is skipped."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which number is divisible by 9?",
+      "options": [
+        "123",
+        "124",
+        "234",
+        "345",
+        "456"
+      ],
+      "points": 3,
+      "answer": "234",
+      "explanation": "2 + 3 + 4 = 9. The digit sums of the others are 6, 7, 12 and 15."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "The number 3_5 is divisible by 9. Which digit goes in the blank?",
+      "options": [
+        "0",
+        "1",
+        "4",
+        "7",
+        "9"
+      ],
+      "points": 4,
+      "answer": "1",
+      "explanation": "3 + 5 = 8, and we need a digit sum of 9, so the missing digit is 1. Check: 315 = 9 x 35."
+    },
+    {
+      "id": "c5-u7-c3-divisibility-tricks-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many numbers from 1 to 50 are divisible by both 2 and 3?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "points": 5,
+      "answer": "8",
+      "explanation": "Divisible by 2 and 3 means a multiple of 6: 6, 12, 18, 24, 30, 36, 42, 48. That is 8 numbers."
+    }
+  ]
+}
