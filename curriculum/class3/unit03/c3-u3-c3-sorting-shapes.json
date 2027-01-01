@@ -54,7 +54,7 @@
     {
       "id": "c3-u3-c3-sorting-shapes-p5",
       "level": "core",
-      "type": "number",
+      "type": "explain",
       "prompt": "Sort these solid shapes into 'can roll' and 'cannot roll': ball, dice, tin can lying on its side, brick.",
       "answer": "Can roll: ball and tin can. Cannot roll: dice and brick",
       "explanation": "The ball and tin can have curved parts. The dice and brick only have flat faces."
@@ -86,7 +86,7 @@
     {
       "id": "c3-u3-c3-sorting-shapes-p9",
       "level": "challenge",
-      "type": "number",
+      "type": "explain",
       "prompt": "Make a rule that puts a square and a rectangle in one group, and a triangle and a circle in the other.",
       "answer": "The rule: the shape has 4 straight sides",
       "explanation": "A square and a rectangle have 4 straight sides. A triangle has 3 and a circle has none."

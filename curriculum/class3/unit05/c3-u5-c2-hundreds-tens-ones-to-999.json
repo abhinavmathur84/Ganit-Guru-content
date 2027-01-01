@@ -48,8 +48,8 @@
       "level": "core",
       "type": "number",
       "prompt": "Break 805 into hundreds, tens and ones.",
-      "answer": "8 hundreds, 0 tens and 5 ones. 805 = 800 + 5",
-      "explanation": "There are no tens, so the tens place holds a 0."
+      "answer": "8 hundreds, 0 tens and 5 ones",
+      "explanation": "There are no tens, so the tens place holds a 0. 805 = 800 + 5."
     },
     {
       "id": "c3-u5-c2-hundreds-tens-ones-to-999-p5",

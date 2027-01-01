@@ -23,8 +23,8 @@
       "id": "c3-u3-c1-flat-and-solid-shapes-p1",
       "level": "warmup",
       "type": "number",
-      "prompt": "Is a ball a flat shape or a solid shape? Name its solid shape.",
-      "answer": "A solid shape. It is a sphere",
+      "prompt": "A ball is a solid shape. What is the name of its solid shape?",
+      "answer": "sphere",
       "explanation": "You can hold a ball and it takes up space, so it is solid. Its name is sphere."
     },
     {
@@ -46,7 +46,7 @@
     {
       "id": "c3-u3-c1-flat-and-solid-shapes-p4",
       "level": "core",
-      "type": "number",
+      "type": "explain",
       "prompt": "Match each object to its solid shape: dice, ball, tin can, party hat.",
       "answer": "Dice is a cube, ball is a sphere, tin can is a cylinder, party hat is a cone",
       "explanation": "Each object looks like one of the five solid shapes."

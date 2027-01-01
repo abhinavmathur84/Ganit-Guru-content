@@ -38,10 +38,14 @@
     {
       "id": "c5-u2-c2-comparing-fractions-p3",
       "level": "warmup",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Fill in with > or <: 3/7 ? 1/2. Write the sign.",
       "answer": "<",
-      "explanation": "Half of 7 is 3.5, so 3/7 is a little less than half."
+      "explanation": "Half of 7 is 3.5, so 3/7 is a little less than half.",
+      "options": [
+        "<",
+        ">"
+      ]
     },
     {
       "id": "c5-u2-c2-comparing-fractions-p4",

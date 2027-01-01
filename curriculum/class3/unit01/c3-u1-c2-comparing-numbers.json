@@ -30,10 +30,15 @@
     {
       "id": "c3-u1-c2-comparing-numbers-p2",
       "level": "warmup",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Write <, > or = in the blank: 35 __ 53",
       "answer": "<",
-      "explanation": "35 has 3 tens, 53 has 5 tens, so 35 < 53."
+      "explanation": "35 has 3 tens, 53 has 5 tens, so 35 < 53.",
+      "options": [
+        "<",
+        ">",
+        "="
+      ]
     },
     {
       "id": "c3-u1-c2-comparing-numbers-p3",
@@ -46,10 +51,15 @@
     {
       "id": "c3-u1-c2-comparing-numbers-p4",
       "level": "core",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Write <, > or = in the blank: 81 __ 79",
       "answer": ">",
-      "explanation": "81 has 8 tens and 79 has 7 tens, so 81 > 79."
+      "explanation": "81 has 8 tens and 79 has 7 tens, so 81 > 79.",
+      "options": [
+        "<",
+        ">",
+        "="
+      ]
     },
     {
       "id": "c3-u1-c2-comparing-numbers-p5",
@@ -63,8 +73,8 @@
       "id": "c3-u1-c2-comparing-numbers-p6",
       "level": "core",
       "type": "word",
-      "prompt": "Meena has 64 stickers and Rohan has 46. Who has more, and how many more?",
-      "answer": "Meena has 18 more",
+      "prompt": "Meena has 64 stickers and Rohan has 46. Who has more, and how many more? Write like: Rohan 5.",
+      "answer": "Meena 18",
       "explanation": "64 > 46. 64 - 46 = 18."
     },
     {

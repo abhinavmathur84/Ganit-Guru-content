@@ -62,10 +62,14 @@
     {
       "id": "c2-u4-c2-straight-and-curved-lines-p6",
       "level": "core",
-      "type": "word",
+      "type": "multipleChoice",
       "prompt": "Nia draws a wavy line by hand and a line with a ruler. Which line is straight?",
       "answer": "the line drawn with the ruler",
-      "explanation": "The ruler keeps the line from bending."
+      "explanation": "The ruler keeps the line from bending.",
+      "options": [
+        "the wavy line drawn by hand",
+        "the line drawn with the ruler"
+      ]
     },
     {
       "id": "c2-u4-c2-straight-and-curved-lines-p7",

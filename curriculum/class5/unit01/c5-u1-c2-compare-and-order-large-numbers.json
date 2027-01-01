@@ -38,10 +38,14 @@
     {
       "id": "c5-u1-c2-compare-and-order-large-numbers-p3",
       "level": "warmup",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Fill in with > or <: 2,00,000 ? 99,999. Write the sign.",
       "answer": ">",
-      "explanation": "2,00,000 has 6 digits and 99,999 has only 5 digits, so 2,00,000 is greater."
+      "explanation": "2,00,000 has 6 digits and 99,999 has only 5 digits, so 2,00,000 is greater.",
+      "options": [
+        "<",
+        ">"
+      ]
     },
     {
       "id": "c5-u1-c2-compare-and-order-large-numbers-p4",

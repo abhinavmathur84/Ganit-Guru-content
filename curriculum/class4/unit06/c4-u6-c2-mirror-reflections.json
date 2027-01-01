@@ -56,7 +56,7 @@
       "level": "core",
       "type": "number",
       "prompt": "On a grid, the mirror line goes up and down in the middle. A dot is 2 squares to the left of the line. Where is its reflection?",
-      "answer": "2 squares to the right of the line",
+      "answer": "2 squares right",
       "explanation": "The reflection is the same distance from the line, on the other side."
     },
     {

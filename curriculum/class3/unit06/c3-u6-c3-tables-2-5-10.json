@@ -87,8 +87,8 @@
       "id": "c3-u6-c3-tables-2-5-10-p9",
       "level": "challenge",
       "type": "number",
-      "prompt": "Is 35 in the 2 table, the 5 table or the 10 table? Which multiplication gives it?",
-      "answer": "The 5 table: 7 × 5 = 35",
+      "prompt": "Is 35 in the 2 table, the 5 table or the 10 table? Which multiplication gives it? Write the multiplication, like 3 × 4 = 12.",
+      "answer": "7 × 5 = 35",
       "explanation": "35 ends in 5 so it is in the 5 table only. It is odd, so not in the 2 table, and it does not end in 0."
     },
     {

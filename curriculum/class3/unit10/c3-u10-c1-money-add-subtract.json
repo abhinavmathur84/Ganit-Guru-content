@@ -79,7 +79,7 @@
       "id": "c3-u10-c1-money-add-subtract-p8",
       "level": "challenge",
       "type": "number",
-      "prompt": "You have coins of {cur}1, {cur}2 and {cur}5. Which three coins make exactly {cur}9?",
+      "prompt": "You have coins of {cur}1, {cur}2 and {cur}5. Which three coins make exactly {cur}9? Write the biggest coin first.",
       "answer": "{cur}5, {cur}2 and {cur}2",
       "explanation": "5 + 2 + 2 = 9. Try others: 5 + 5 is already 10, and 5 + 2 + 1 is only 8."
     },

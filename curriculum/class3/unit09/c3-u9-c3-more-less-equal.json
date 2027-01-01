@@ -22,18 +22,28 @@
     {
       "id": "c3-u9-c3-more-less-equal-p1",
       "level": "warmup",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Write more, less or equal. 5 litres is __ than 3 litres.",
       "answer": "more",
-      "explanation": "5 is bigger than 3."
+      "explanation": "5 is bigger than 3.",
+      "options": [
+        "more",
+        "less",
+        "equal"
+      ]
     },
     {
       "id": "c3-u9-c3-more-less-equal-p2",
       "level": "warmup",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Write >, < or =. 4 kg __ 4 kg",
       "answer": "=",
-      "explanation": "Both are the same amount."
+      "explanation": "Both are the same amount.",
+      "options": [
+        "<",
+        ">",
+        "="
+      ]
     },
     {
       "id": "c3-u9-c3-more-less-equal-p3",
@@ -46,10 +56,15 @@
     {
       "id": "c3-u9-c3-more-less-equal-p4",
       "level": "core",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Write >, < or =. 2 kg __ 5 kg",
       "answer": "<",
-      "explanation": "2 is smaller than 5."
+      "explanation": "2 is smaller than 5.",
+      "options": [
+        "<",
+        ">",
+        "="
+      ]
     },
     {
       "id": "c3-u9-c3-more-less-equal-p5",
@@ -70,17 +85,21 @@
     {
       "id": "c3-u9-c3-more-less-equal-p7",
       "level": "challenge",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Bottle A holds 3 half litres. Bottle B holds 1 litre. Which holds more?",
       "answer": "Bottle A",
-      "explanation": "3 half litres is 1 litre and a half. That is more than 1 litre."
+      "explanation": "3 half litres is 1 litre and a half. That is more than 1 litre.",
+      "options": [
+        "Bottle A",
+        "Bottle B"
+      ]
     },
     {
       "id": "c3-u9-c3-more-less-equal-p8",
       "level": "challenge",
       "type": "word",
-      "prompt": "Ravi has 3 bottles with 2 litres of juice in each. Nisha has 5 bottles with 1 litre in each. Who has more juice and how much more?",
-      "answer": "Ravi has 1 litre more",
+      "prompt": "Ravi has 3 bottles with 2 litres of juice in each. Nisha has 5 bottles with 1 litre in each. Who has more juice and how much more? Write like: Nisha 2 litres.",
+      "answer": "Ravi 1 litre",
       "explanation": "Ravi has 2 + 2 + 2 = 6 litres. Nisha has 5 litres. 6 - 5 = 1."
     },
     {

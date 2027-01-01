@@ -70,7 +70,7 @@
     {
       "id": "c5-u6-c2-mirror-images-p7",
       "level": "challenge",
-      "type": "number",
+      "type": "explain",
       "prompt": "A dot is 3 squares left of a vertical mirror line and 2 squares above the bottom row. Where is its image?",
       "answer": "3 squares right of the line and 2 squares above the bottom row",
       "explanation": "A vertical mirror only swaps left and right. The height stays the same."
