@@ -1,0 +1,143 @@
+{
+  "id": "c4-u6-c3-symmetry-in-letters-and-shapes",
+  "class": 4,
+  "unit": 6,
+  "unitTitle": "Symmetry",
+  "ncertReference": "Fun with Symmetry (reference name only)",
+  "order": 3,
+  "title": "Symmetry in letters and shapes",
+  "explanation": "Many letters and shapes have lines of symmetry. A vertical line goes up and down. A horizontal line goes across. The letter A has one vertical line. The letter H has both a vertical and a horizontal line, so it has 2 lines. A circle has lines through its centre that never stop. A shape with all sides and angles equal has as many lines of symmetry as it has sides: triangle 3, square 4, pentagon 5, hexagon 6.",
+  "example": "The letter H: fold it left to right, and the halves match. Fold it top to bottom, and they match again. So H has 2 lines of symmetry.",
+  "altExplanation": "To test a letter, imagine folding it left to right, and then top to bottom. If the parts match, you found a line. Count them. Letters like F and R have no line, because no fold makes the halves match.",
+  "visual": {
+    "concrete": "Cut letters from paper and fold them in different ways.",
+    "pictorial": "Draw a regular hexagon and draw a dotted line for each fold that matches.",
+    "abstract": "A regular shape with n equal sides has n lines of symmetry."
+  },
+  "why": {
+    "prompt": "Why does a square have more lines of symmetry than a rectangle?",
+    "answer": "All 4 sides of a square are equal, so folding corner to corner also matches. In a rectangle the sides are different lengths, so a corner-to-corner fold leaves parts sticking out."
+  },
+  "problems": [
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Does the letter A have a line of symmetry that goes up and down? Answer yes or no.",
+      "answer": "Yes",
+      "explanation": "Fold A along the up-and-down line and the left half matches the right half."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many lines of symmetry does the letter H have?",
+      "answer": "2",
+      "explanation": "H has one up-and-down line and one across line."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Which has more lines of symmetry: a square or a rectangle that is not a square?",
+      "answer": "A square",
+      "explanation": "A square has 4 lines. The rectangle has 2."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many lines of symmetry does a regular hexagon (6 equal sides and 6 equal angles) have?",
+      "answer": "6",
+      "explanation": "A regular shape has one line for each side."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "How many lines of symmetry does a regular pentagon (5 equal sides) have?",
+      "answer": "5",
+      "explanation": "The number of lines equals the number of sides."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A sign painter paints the letters T, U, F and E. He wants letters that have an up-and-down line of symmetry. Which letters can he use?",
+      "answer": "T and U",
+      "explanation": "T and U match left to right. F and E do not."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "How many of the letters H, I, O, X, A have both an up-and-down line and an across line of symmetry?",
+      "answer": "4",
+      "explanation": "H, I, O and X have both kinds of line. A has only the up-and-down line."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A tile maker makes a regular hexagon tile, a square tile and a triangle tile with all 3 sides equal. She marks every line of symmetry on each. How many lines does she mark in all?",
+      "answer": "13",
+      "explanation": "6 + 4 + 3 = 13."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Rohan says a rectangle has 4 lines of symmetry, just like a square. Spot the mistake.",
+      "answer": "A rectangle that is not a square has only 2 lines. Folding corner to corner does not make the halves match.",
+      "explanation": "Only the two lines through the middles of opposite sides work."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Which of these letters has NO line of symmetry?",
+      "options": [
+        "A",
+        "H",
+        "O",
+        "T",
+        "F"
+      ],
+      "points": 3,
+      "answer": "F",
+      "explanation": "A, H, O and T all have an up-and-down line. F has none."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A regular shape has 8 equal sides. How many lines of symmetry does it have?",
+      "options": [
+        "2",
+        "4",
+        "6",
+        "8",
+        "16"
+      ],
+      "points": 4,
+      "answer": "8",
+      "explanation": "A regular shape has as many lines of symmetry as sides."
+    },
+    {
+      "id": "c4-u6-c3-symmetry-in-letters-and-shapes-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How many of the capital letters in the word COMPUTE have an across line of symmetry (top half matches bottom half)?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "points": 5,
+      "answer": "3",
+      "explanation": "C, O and E match top to bottom. M, P, U and T do not."
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "c4-u8-c2-bar-models",
+  "class": 4,
+  "unit": 8,
+  "unitTitle": "Using Maths in Life",
+  "ncertReference": "The Cleanest Village; Elephants, Tigers, and Leopards; The Transport Museum; Data Handling (reference name only)",
+  "order": 2,
+  "title": "Bar models",
+  "explanation": "A bar model is a drawing that shows a problem with bars. In a part-whole model, two short bars join to make one long bar. If you know the parts, add to find the whole. If you know the whole and one part, subtract to find the other part. In a comparison model, two bars sit one above the other, and the gap is the difference. Ravi has 27 marbles and Sia has 15. The gap is 27 - 15 = 12.",
+  "example": "A rope is 45 m long and Dev cuts off 18 m. Draw one long bar for 45 and mark off 18. The rest is 45 - 18 = 27 m.",
+  "altExplanation": "Think of bars as strips of paper. You can lay strips end to end to make a longer strip, or lay them side by side to see which is longer. If you are looking for the whole, put the parts together. If you are looking for a part, cut the known part from the whole.",
+  "visual": {
+    "concrete": "Use strips of paper to show the numbers in a problem.",
+    "pictorial": "Draw bars, and write a number inside each. Put a question mark on the unknown bar.",
+    "abstract": "Unknown whole: add the parts. Unknown part: subtract the known part from the whole."
+  },
+  "why": {
+    "prompt": "Why does a bar model help us choose between adding and subtracting?",
+    "answer": "The picture shows us whether the unknown is the whole or a part. If the unknown is the whole, we add. If it is a part, we subtract."
+  },
+  "problems": [
+    {
+      "id": "c4-u8-c2-bar-models-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "In a part-whole bar model the parts are 14 and 9. What is the whole?",
+      "answer": "23",
+      "explanation": "14 + 9 = 23."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A whole bar is 30 and one part is 18. What is the other part?",
+      "answer": "12",
+      "explanation": "30 - 18 = 12."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "Bar A is 20 long and bar B is 13 long. What is the difference?",
+      "answer": "7",
+      "explanation": "20 - 13 = 7."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p4",
+      "level": "core",
+      "type": "word",
+      "prompt": "Ravi has 27 marbles and Sia has 15 marbles. How many more marbles does Ravi have?",
+      "answer": "12",
+      "explanation": "The gap between the bars is 27 - 15 = 12."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p5",
+      "level": "core",
+      "type": "word",
+      "prompt": "Ria read 34 pages on Monday and 29 pages on Tuesday. How many pages did she read in all?",
+      "answer": "63",
+      "explanation": "The parts are 34 and 29. 34 + 29 = 63."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "A rope is 45 m long. Dev cuts off 18 m. How much rope is left?",
+      "answer": "27 m",
+      "explanation": "45 - 18 = 27."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p7",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "Kofi and Lea have 50 stickers together. Kofi has 32. How many stickers does Lea have?",
+      "answer": "18",
+      "explanation": "50 - 32 = 18."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A red ribbon is 35 cm long. A blue ribbon is 12 cm longer than the red one. How long are the two ribbons together?",
+      "answer": "82 cm",
+      "explanation": "Blue is 35 + 12 = 47 cm. Together 35 + 47 = 82 cm."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Mia says: Tom has 40 cards, which is 14 fewer than Jo. So Jo has 40 - 14 = 26 cards. Spot the mistake.",
+      "answer": "Tom has fewer than Jo, so Jo has more. Jo has 40 + 14 = 54 cards.",
+      "explanation": "Tom's bar is the shorter bar. Jo's bar is longer."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "In a part-whole bar model the whole is 64 and one part is 29. What is the other part?",
+      "options": [
+        "25",
+        "33",
+        "35",
+        "45",
+        "93"
+      ],
+      "points": 3,
+      "answer": "35",
+      "explanation": "64 - 29 = 35."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Amit has 18 more marbles than Bela. Together they have 70 marbles. How many marbles does Bela have?",
+      "options": [
+        "18",
+        "22",
+        "26",
+        "34",
+        "44"
+      ],
+      "points": 4,
+      "answer": "26",
+      "explanation": "If we take away Amit's extra 18, 70 - 18 = 52 is shared equally. Each has 26, so Bela has 26 and Amit has 44."
+    },
+    {
+      "id": "c4-u8-c2-bar-models-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Three friends have 100 stickers in all. Asha has 35. Beth has 12 more than Asha. How many stickers does Carl have?",
+      "options": [
+        "12",
+        "18",
+        "23",
+        "35",
+        "53"
+      ],
+      "points": 5,
+      "answer": "18",
+      "explanation": "Beth has 35 + 12 = 47. Asha and Beth have 35 + 47 = 82. Carl has 100 - 82 = 18."
+    }
+  ]
+}

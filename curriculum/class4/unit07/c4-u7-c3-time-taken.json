@@ -1,0 +1,143 @@
+{
+  "id": "c4-u7-c3-time-taken",
+  "class": 4,
+  "unit": 7,
+  "unitTitle": "Time",
+  "ncertReference": "Ticking Clocks and Turning Calendar (reference name only)",
+  "order": 3,
+  "title": "How long does it take?",
+  "explanation": "To find the time taken, count from the start time to the end time. First count up to the next full hour. Then count the whole hours. Then add the leftover minutes. Remember that 1 hour is 60 minutes. A film that starts at 4:15 and ends at 6:45 takes 2 hours from 4:15 to 6:15, and then 30 minutes more, so 2 hours 30 minutes.",
+  "example": "A walk starts at 5:40 and ends at 6:15. 5:40 to 6:00 is 20 minutes. 6:00 to 6:15 is 15 minutes. 20 + 15 = 35 minutes.",
+  "altExplanation": "Draw a number line with the two times on it. Make jumps: first to the next full hour, then by whole hours, then the last bit of minutes. Add up the jumps. To find an end time instead, jump forward from the start time the same way.",
+  "visual": {
+    "concrete": "Use a toy clock. Start at 3:00, move the long hand around and count the minutes.",
+    "pictorial": "Draw a time line with jumps of 20 minutes and 15 minutes.",
+    "abstract": "Time taken = end time - start time."
+  },
+  "why": {
+    "prompt": "Why is it easier to jump to the next full hour first?",
+    "answer": "A full hour is an easy number to work with. After that we only need whole hours and the leftover minutes, so the sum is simpler."
+  },
+  "problems": [
+    {
+      "id": "c4-u7-c3-time-taken-p1",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A game starts at 3:00 and ends at 3:40. For how many minutes does it last?",
+      "answer": "40",
+      "explanation": "From 3:00 to 3:40 is 40 minutes."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p2",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "How many minutes are in 2 hours?",
+      "answer": "120",
+      "explanation": "60 + 60 = 120."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p3",
+      "level": "warmup",
+      "type": "number",
+      "prompt": "A walk starts at 5:10 and ends at 6:10. How long is the walk?",
+      "answer": "1 hour",
+      "explanation": "The clock moves one whole hour."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p4",
+      "level": "core",
+      "type": "number",
+      "prompt": "School starts at 8:30. Lunch is at 12:00. How long is it from the start of school to lunch?",
+      "answer": "3 hours 30 minutes",
+      "explanation": "8:30 to 11:30 is 3 hours, and 11:30 to 12:00 is 30 minutes."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p5",
+      "level": "core",
+      "type": "number",
+      "prompt": "A bus leaves at 9:45 and arrives at 11:15. How long is the journey?",
+      "answer": "1 hour 30 minutes",
+      "explanation": "9:45 to 10:00 is 15 minutes. 10:00 to 11:00 is 1 hour. 11:00 to 11:15 is 15 minutes. 15 minutes + 1 hour + 15 minutes = 1 hour 30 minutes."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p6",
+      "level": "core",
+      "type": "word",
+      "prompt": "Priya starts her homework at 4:20 p.m. and finishes at 5:05 p.m. For how many minutes does she work?",
+      "answer": "45",
+      "explanation": "4:20 to 5:00 is 40 minutes. 5:00 to 5:05 is 5 minutes. 40 + 5 = 45."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p7",
+      "level": "challenge",
+      "type": "number",
+      "prompt": "A film begins at 6:40 p.m. and lasts 2 hours 35 minutes. When does it end?",
+      "answer": "9:15 p.m.",
+      "explanation": "6:40 + 2 hours = 8:40. 8:40 + 35 minutes = 9:15."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p8",
+      "level": "challenge",
+      "type": "word",
+      "prompt": "A cake needs to bake for 1 hour 20 minutes. Kiran puts it in the oven at 2:50 p.m. At what time should he take it out?",
+      "answer": "4:10 p.m.",
+      "explanation": "2:50 + 1 hour = 3:50. 3:50 + 20 minutes = 4:10."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p9",
+      "level": "challenge",
+      "type": "explain",
+      "prompt": "Sam says the time from 1:50 to 2:20 is 70 minutes, because 50 + 20 = 70. Spot the mistake.",
+      "answer": "1:50 to 2:00 is 10 minutes and 2:00 to 2:20 is 20 minutes. The time is 30 minutes.",
+      "explanation": "Count up to the next hour first. Do not add the two minute numbers."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p10",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "How long is it from 7:25 a.m. to 8:10 a.m.?",
+      "options": [
+        "35 minutes",
+        "40 minutes",
+        "45 minutes",
+        "50 minutes",
+        "55 minutes"
+      ],
+      "points": 3,
+      "answer": "45 minutes",
+      "explanation": "7:25 to 8:00 is 35 minutes. 8:00 to 8:10 is 10 minutes. 35 + 10 = 45."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p11",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "A train journey takes 3 hours 45 minutes and the train arrives at 1:10 p.m. When did it leave?",
+      "options": [
+        "8:25 a.m.",
+        "9:15 a.m.",
+        "9:25 a.m.",
+        "9:35 a.m.",
+        "10:25 a.m."
+      ],
+      "points": 4,
+      "answer": "9:25 a.m.",
+      "explanation": "1:10 p.m. minus 3 hours is 10:10 a.m. Then minus 45 minutes is 9:25 a.m."
+    },
+    {
+      "id": "c4-u7-c3-time-taken-p12",
+      "level": "olympiad",
+      "type": "multipleChoice",
+      "prompt": "Lina has 3 piano classes. Each class is 45 minutes long and there is a 10-minute break between classes. The first class starts at 4:00 p.m. When does the third class end?",
+      "options": [
+        "6:15 p.m.",
+        "6:25 p.m.",
+        "6:35 p.m.",
+        "6:45 p.m.",
+        "6:55 p.m."
+      ],
+      "points": 5,
+      "answer": "6:35 p.m.",
+      "explanation": "Class 1: 4:00 to 4:45. Class 2: 4:55 to 5:40. Class 3: 5:50 to 6:35."
+    }
+  ]
+}
