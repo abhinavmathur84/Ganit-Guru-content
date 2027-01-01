@@ -78,10 +78,15 @@
     {
       "id": "c5-u6-c3-area-counting-squares-p8",
       "level": "challenge",
-      "type": "word",
+      "type": "multipleChoice",
       "prompt": "Shape A is a rectangle 6 squares by 2 squares. Shape B is a rectangle 3 squares by 4 squares. Which one has the larger area?",
-      "answer": "Neither. Both have an area of 12 square units",
-      "explanation": "6 x 2 = 12 and 3 x 4 = 12."
+      "answer": "Neither, they are equal",
+      "explanation": "6 x 2 = 12 and 3 x 4 = 12.",
+      "options": [
+        "Shape A",
+        "Shape B",
+        "Neither, they are equal"
+      ]
     },
     {
       "id": "c5-u6-c3-area-counting-squares-p9",

@@ -88,7 +88,7 @@
       "level": "challenge",
       "type": "number",
       "prompt": "Is 2 × 6 the same as 6 × 2? Add to check both.",
-      "answer": "Yes, both are 12",
+      "answer": "Yes, 12",
       "explanation": "2 × 6 is 6 + 6 = 12. 6 × 2 is 2 + 2 + 2 + 2 + 2 + 2 = 12."
     },
     {

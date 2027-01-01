@@ -30,10 +30,15 @@
     {
       "id": "c3-u5-c3-compare-and-order-3-digit-numbers-p2",
       "level": "warmup",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Fill in <, > or =: 380 __ 308",
-      "answer": "380 > 308",
-      "explanation": "The hundreds are the same. 8 tens is more than 0 tens."
+      "answer": ">",
+      "explanation": "The hundreds are the same. 8 tens is more than 0 tens.",
+      "options": [
+        "<",
+        ">",
+        "="
+      ]
     },
     {
       "id": "c3-u5-c3-compare-and-order-3-digit-numbers-p3",
@@ -54,10 +59,15 @@
     {
       "id": "c3-u5-c3-compare-and-order-3-digit-numbers-p5",
       "level": "core",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Fill in <, > or =: 478 __ 487",
-      "answer": "478 < 487",
-      "explanation": "The hundreds match. 7 tens is less than 8 tens."
+      "answer": "<",
+      "explanation": "The hundreds match. 7 tens is less than 8 tens.",
+      "options": [
+        "<",
+        ">",
+        "="
+      ]
     },
     {
       "id": "c3-u5-c3-compare-and-order-3-digit-numbers-p6",

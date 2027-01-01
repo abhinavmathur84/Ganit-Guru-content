@@ -30,10 +30,14 @@
     {
       "id": "c2-u2-c3-comparing-numbers-p2",
       "level": "warmup",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Write > or < in the blank: 30 __ 29",
-      "answer": "30 > 29",
-      "explanation": "3 tens is more than 2 tens."
+      "answer": ">",
+      "explanation": "3 tens is more than 2 tens.",
+      "options": [
+        "<",
+        ">"
+      ]
     },
     {
       "id": "c2-u2-c3-comparing-numbers-p3",
@@ -54,10 +58,14 @@
     {
       "id": "c2-u2-c3-comparing-numbers-p5",
       "level": "core",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Write > or < in the blank: 63 __ 36",
-      "answer": "63 > 36",
-      "explanation": "6 tens is more than 3 tens."
+      "answer": ">",
+      "explanation": "6 tens is more than 3 tens.",
+      "options": [
+        "<",
+        ">"
+      ]
     },
     {
       "id": "c2-u2-c3-comparing-numbers-p6",
@@ -79,8 +87,8 @@
       "id": "c2-u2-c3-comparing-numbers-p8",
       "level": "challenge",
       "type": "word",
-      "prompt": "Arun collected 46 shells, Bela collected 64 shells and Chen collected 40 shells. Who collected the most shells and who collected the fewest?",
-      "answer": "Bela the most, Chen the fewest",
+      "prompt": "Arun collected 46 shells, Bela collected 64 shells and Chen collected 40 shells. Who collected the most shells and who collected the fewest? Write like: Arun, Bela.",
+      "answer": "Bela, Chen",
       "explanation": "The tens are 4, 6 and 4. 64 has the most tens. 46 and 40 both have 4 tens, and 40 has fewer ones than 46."
     },
     {

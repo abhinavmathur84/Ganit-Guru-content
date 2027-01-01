@@ -63,16 +63,16 @@
       "id": "c3-u1-c1-tally-marks-p6",
       "level": "core",
       "type": "word",
-      "prompt": "In a class vote, Mango got 12 tally marks and Banana got 9. Which fruit won and by how many votes?",
-      "answer": "Mango won by 3 votes",
+      "prompt": "In a class vote, Mango got 12 tally marks and Banana got 9. Which fruit won and by how many votes? Write like: Apple 2.",
+      "answer": "Mango 3",
       "explanation": "12 is more than 9. 12 - 9 = 3."
     },
     {
       "id": "c3-u1-c1-tally-marks-p7",
       "level": "challenge",
       "type": "word",
-      "prompt": "Red cars: 4 bundles of 5 and 2 single lines. Blue cars: 3 bundles of 5 and 8 single lines. Which colour has more cars and by how many?",
-      "answer": "Blue has 1 more car",
+      "prompt": "Red cars: 4 bundles of 5 and 2 single lines. Blue cars: 3 bundles of 5 and 8 single lines. Which colour has more cars and by how many? Write like: Red 2.",
+      "answer": "Blue 1",
       "explanation": "Red is 20 + 2 = 22. Blue is 15 + 8 = 23. 23 is 1 more than 22."
     },
     {

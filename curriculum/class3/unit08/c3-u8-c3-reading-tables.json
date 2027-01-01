@@ -70,7 +70,7 @@
     {
       "id": "c3-u8-c3-reading-tables-p7",
       "level": "challenge",
-      "type": "number",
+      "type": "explain",
       "prompt": "In the fruit table, how many kg of fruit were sold on each day? Which day sold the most?",
       "answer": "Mon 10, Tue 13, Wed 10. Tuesday sold the most.",
       "explanation": "Add the apples and mangoes in each row: 6 + 4, 5 + 8, 7 + 3."

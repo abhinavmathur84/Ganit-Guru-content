@@ -30,10 +30,14 @@
     {
       "id": "c3-u9-c2-kilogram-half-kilogram-p2",
       "level": "warmup",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "A bag of rice weighs 2 kg and a bag of dal weighs 1 kg. Which bag is heavier?",
       "answer": "The bag of rice",
-      "explanation": "2 kg is more than 1 kg."
+      "explanation": "2 kg is more than 1 kg.",
+      "options": [
+        "The bag of rice",
+        "The bag of dal"
+      ]
     },
     {
       "id": "c3-u9-c2-kilogram-half-kilogram-p3",
@@ -46,10 +50,15 @@
     {
       "id": "c3-u9-c2-kilogram-half-kilogram-p4",
       "level": "core",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Which is heavier: 1 kg of cotton or 1 kg of iron?",
       "answer": "They weigh the same",
-      "explanation": "Both are 1 kg."
+      "explanation": "Both are 1 kg.",
+      "options": [
+        "The cotton",
+        "The iron",
+        "They weigh the same"
+      ]
     },
     {
       "id": "c3-u9-c2-kilogram-half-kilogram-p5",

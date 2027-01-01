@@ -48,8 +48,8 @@
       "level": "core",
       "type": "number",
       "prompt": "A clock hand moves from 12 to 3. What part of a turn is this?",
-      "answer": "A quarter turn, or 1 right angle",
-      "explanation": "12 to 3 is one quarter of the way around the clock."
+      "answer": "A quarter turn",
+      "explanation": "12 to 3 is one quarter of the way around the clock. A quarter turn is also 1 right angle."
     },
     {
       "id": "c4-u1-c2-angles-and-turns-p5",

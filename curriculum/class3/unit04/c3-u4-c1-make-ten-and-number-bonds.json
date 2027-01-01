@@ -48,7 +48,7 @@
       "level": "core",
       "type": "number",
       "prompt": "Use make-ten to find 9 + 6. Fill in: 9 + __ + 5.",
-      "answer": "9 + 1 + 5 = 15",
+      "answer": "1",
       "explanation": "6 is split into 1 and 5. 9 + 1 = 10 and 10 + 5 = 15."
     },
     {

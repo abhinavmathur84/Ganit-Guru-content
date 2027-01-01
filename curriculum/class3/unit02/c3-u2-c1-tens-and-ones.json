@@ -71,9 +71,9 @@
       "id": "c3-u2-c1-tens-and-ones-p7",
       "level": "challenge",
       "type": "word",
-      "prompt": "Raju has 35 marbles. He wins 10 more. Which digit changes and what is the new number?",
-      "answer": "The tens digit changes from 3 to 4. The new number is 45",
-      "explanation": "10 more is one more ten."
+      "prompt": "Raju has 35 marbles. He wins 10 more. What is the new number?",
+      "answer": "45",
+      "explanation": "10 more is one more ten. The tens digit changes from 3 to 4."
     },
     {
       "id": "c3-u2-c1-tens-and-ones-p8",
@@ -86,7 +86,7 @@
     {
       "id": "c3-u2-c1-tens-and-ones-p9",
       "level": "challenge",
-      "type": "number",
+      "type": "explain",
       "prompt": "Use the digits 6 and 2 to make two different numbers. Say the tens and ones of each.",
       "answer": "62 is 6 tens and 2 ones. 26 is 2 tens and 6 ones",
       "explanation": "Each digit can be in either place."

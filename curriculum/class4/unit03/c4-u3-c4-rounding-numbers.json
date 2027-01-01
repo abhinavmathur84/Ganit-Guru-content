@@ -80,7 +80,7 @@
       "level": "challenge",
       "type": "word",
       "prompt": "A school has 1,248 books. The librarian says there are about 1,200 books. Was the number rounded to the nearest 10, 100 or 1,000?",
-      "answer": "Nearest 100",
+      "answer": "100",
       "explanation": "1,248 to 1,200 changes the tens and ones. The tens digit 4 is less than 5, so it stays at 1,200."
     },
     {

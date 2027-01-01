@@ -30,10 +30,14 @@
     {
       "id": "c4-u3-c3-comparing-and-ordering-numbers-p2",
       "level": "warmup",
-      "type": "number",
+      "type": "multipleChoice",
       "prompt": "Write > or < : 3,210 ? 3,201",
-      "answer": "3,210 > 3,201",
-      "explanation": "Hundreds are the same. 1 ten is more than 0 tens."
+      "answer": ">",
+      "explanation": "Hundreds are the same. 1 ten is more than 0 tens.",
+      "options": [
+        "<",
+        ">"
+      ]
     },
     {
       "id": "c4-u3-c3-comparing-and-ordering-numbers-p3",
@@ -63,8 +67,8 @@
       "id": "c4-u3-c3-comparing-and-ordering-numbers-p6",
       "level": "core",
       "type": "word",
-      "prompt": "Three villages have 6,450, 6,054 and 6,540 people. Which village has the most people?",
-      "answer": "The village with 6,540 people",
+      "prompt": "Three villages have 6,450, 6,054 and 6,540 people. How many people live in the village with the most people?",
+      "answer": "6,540",
       "explanation": "Thousands are the same. The hundreds are 4, 0 and 5, and 5 is the biggest."
     },
     {

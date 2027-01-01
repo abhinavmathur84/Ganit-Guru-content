@@ -56,7 +56,7 @@
       "level": "core",
       "type": "number",
       "prompt": "Break 73 into tens and ones. Fill in: 73 = __ + 3",
-      "answer": "73 = 70 + 3",
+      "answer": "70",
       "explanation": "7 tens is 70."
     },
     {

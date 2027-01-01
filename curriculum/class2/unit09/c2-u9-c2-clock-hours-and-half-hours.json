@@ -54,10 +54,14 @@
     {
       "id": "c2-u9-c2-clock-hours-and-half-hours-p5",
       "level": "core",
-      "type": "word",
+      "type": "multipleChoice",
       "prompt": "Which hand of the clock is the short one: the hour hand or the minute hand?",
       "answer": "the hour hand",
-      "explanation": "The hour hand is short and the minute hand is long."
+      "explanation": "The hour hand is short and the minute hand is long.",
+      "options": [
+        "the hour hand",
+        "the minute hand"
+      ]
     },
     {
       "id": "c2-u9-c2-clock-hours-and-half-hours-p6",
