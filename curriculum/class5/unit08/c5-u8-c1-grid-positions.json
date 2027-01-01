@@ -95,7 +95,7 @@
       "id": "c5-u8-c1-grid-positions-p10",
       "level": "olympiad",
       "type": "multipleChoice",
-      "prompt": "A is at B2. Move 1 square right and 2 squares up. Where are you?",
+      "prompt": "You are standing at B2. Move 1 square right and 2 squares up. Where are you now?",
       "options": [
         "C3",
         "C4",

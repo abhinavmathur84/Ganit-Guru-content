@@ -47,9 +47,9 @@
       "id": "c5-u8-c2-directions-and-scale-p4",
       "level": "core",
       "type": "number",
-      "prompt": "On a map 1 cm stands for 5 km. A road is 4 cm long on the map. How long is the real road?",
-      "answer": "20 km",
-      "explanation": "4 x 5 = 20."
+      "prompt": "On a map 1 cm stands for 3 km. A river is 8 cm long on the map. How long is the real river?",
+      "answer": "24 km",
+      "explanation": "8 x 3 = 24."
     },
     {
       "id": "c5-u8-c2-directions-and-scale-p5",
@@ -79,9 +79,9 @@
       "id": "c5-u8-c2-directions-and-scale-p8",
       "level": "challenge",
       "type": "number",
-      "prompt": "You face south. You turn left. Then you turn left again. Which way do you face now?",
-      "answer": "North",
-      "explanation": "Facing south, your left hand points east. Facing east, your left hand points north."
+      "prompt": "You face east. You turn left, then you turn right, and then you turn right again. Which way do you face now?",
+      "answer": "South",
+      "explanation": "Facing east, your left is north. Facing north, your right is east. Facing east, your right is south."
     },
     {
       "id": "c5-u8-c2-directions-and-scale-p9",

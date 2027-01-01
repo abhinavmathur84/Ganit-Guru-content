@@ -87,9 +87,9 @@
       "id": "c5-u7-c4-growing-patterns-p9",
       "level": "challenge",
       "type": "explain",
-      "prompt": "Zoya says the pattern 2, 4, 8 has the rule add 2, so the next number is 10. Spot the mistake.",
-      "answer": "The gaps are 2 then 4, so the rule is not add 2. The numbers double each time, so the next is 16.",
-      "explanation": "Always check every neighbouring pair of numbers."
+      "prompt": "Zoya says the pattern 2, 4, 8, 16 has the rule add 2, so the next number is 18. Spot the mistake.",
+      "answer": "The gaps are 2, 4 and 8, which are not the same, so the rule is not add 2. Each number is double the one before, so the next is 32.",
+      "explanation": "Always check every neighbouring pair of numbers: 2 x 2 = 4, 4 x 2 = 8, 8 x 2 = 16, and 16 x 2 = 32."
     },
     {
       "id": "c5-u7-c4-growing-patterns-p10",

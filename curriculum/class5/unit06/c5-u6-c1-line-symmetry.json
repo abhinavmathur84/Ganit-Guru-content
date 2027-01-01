@@ -63,9 +63,9 @@
       "id": "c5-u6-c1-line-symmetry-p6",
       "level": "core",
       "type": "word",
-      "prompt": "Ravi folds a paper in half and draws half a flower with 3 petals on one side, away from the fold. He cuts along the drawing and opens the paper. How many petals does the flower have?",
+      "prompt": "Ravi folds a paper in half. On the folded paper he draws 3 petal shapes, none touching the fold. He cuts out all 3 petals through both layers of paper and then opens the paper out. How many petal shapes does he have in all?",
       "answer": "6",
-      "explanation": "Each petal is copied on the other side: 3 + 3 = 6."
+      "explanation": "Cutting through two layers makes two copies of each petal: 3 + 3 = 6 petal shapes."
     },
     {
       "id": "c5-u6-c1-line-symmetry-p7",
@@ -81,7 +81,7 @@
       "type": "word",
       "prompt": "Look at the plain capital letters H, A, F, X, Z and M. How many of them have at least one line of symmetry?",
       "answer": "4",
-      "explanation": "H, A, X and M have one. F and Z have none."
+      "explanation": "H, A, X and M each have at least one line of symmetry. F and Z have none."
     },
     {
       "id": "c5-u6-c1-line-symmetry-p9",
